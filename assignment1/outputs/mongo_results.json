@@ -1,0 +1,77 @@
+{
+  "count_customers": 200,
+  "count_products": 60,
+  "count_orders": 600,
+  "count_reviews": 279,
+  "embedded_items": 1143,
+  "embedded_addresses": 252,
+  "status_counts": {
+    "Cancelled": 55,
+    "Shipped": 37,
+    "Delivered": 431,
+    "Placed": 32,
+    "Returned": 45
+  },
+  "f1_electronics": 10,
+  "f3": 0,
+  "f4": 36,
+  "f8_bengaluru": 117,
+  "f9_p0055": 27,
+  "f10_elemmatch": 44,
+  "f10_nonelem": 67,
+  "f11_no_delivered_date": 124,
+  "l2_category_revenue": {
+    "Home & Kitchen": {
+      "units": 196,
+      "revenue_inr": 447930.35
+    },
+    "Beauty": {
+      "units": 207,
+      "revenue_inr": 95929.05
+    },
+    "Sports": {
+      "units": 174,
+      "revenue_inr": 323518.15
+    },
+    "Electronics": {
+      "units": 179,
+      "revenue_inr": 544202.05
+    },
+    "Fashion": {
+      "units": 206,
+      "revenue_inr": 291187.25
+    },
+    "Books": {
+      "units": 198,
+      "revenue_inr": 93475.45
+    }
+  },
+  "total_order_value_inr": 2476276.55,
+  "l4_top": [
+    {
+      "_id": "P0047",
+      "reviews": 5,
+      "avg_rating": 5
+    },
+    {
+      "_id": "P0029",
+      "reviews": 5,
+      "avg_rating": 4.8
+    },
+    {
+      "_id": "P0020",
+      "reviews": 5,
+      "avg_rating": 4.6
+    },
+    {
+      "_id": "P0024",
+      "reviews": 5,
+      "avg_rating": 4.6
+    },
+    {
+      "_id": "P0060",
+      "reviews": 5,
+      "avg_rating": 4.6
+    }
+  ]
+}

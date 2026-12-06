@@ -1,0 +1,22 @@
+PASS  count_customers: python=200  mongodb=200
+PASS  count_products: python=60  mongodb=60
+PASS  count_orders: python=600  mongodb=600
+PASS  count_reviews: python=279  mongodb=279
+PASS  embedded_items: python=1143  mongodb=1143
+PASS  embedded_addresses: python=252  mongodb=252
+PASS  status_counts: python={'Delivered': 431, 'Cancelled': 55, 'Returned': 45, 'Placed': 32, 'Shipped': 37}  mongodb={'Cancelled': 55, 'Shipped': 37, 'Delivered': 431, 'Placed': 32, 'Returned': 45}
+PASS  f1_electronics: python=10  mongodb=10
+PASS  f3: python=0  mongodb=0
+PASS  f4: python=36  mongodb=36
+PASS  f8_bengaluru: python=117  mongodb=117
+PASS  f9_p0055: python=27  mongodb=27
+PASS  f10_elemmatch: python=44  mongodb=44
+PASS  f10_nonelem: python=67  mongodb=67
+PASS  f11_no_delivered_date: python=124  mongodb=124
+PASS  l2_category_revenue: python={'Home & Kitchen': {'units': 196, 'revenue_inr': 447930.35}, 'Electronics': {'units': 179, 'revenue_inr': 544202.05}, 'Books': {'units': 198, 'revenue_inr': 93475.45}, 'Beauty': {'units': 207, 'revenue_inr': 95929.05}, 'Fashion': {'units': 206, 'revenue_inr': 291187.25}, 'Sports': {'units': 174, 'revenue_inr': 323518.15}}  mongodb={'Home & Kitchen': {'units': 196, 'revenue_inr': 447930.35}, 'Beauty': {'units': 207, 'revenue_inr': 95929.05}, 'Sports': {'units': 174, 'revenue_inr': 323518.15}, 'Electronics': {'units': 179, 'revenue_inr': 544202.05}, 'Fashion': {'units': 206, 'revenue_inr': 291187.25}, 'Books': {'units': 198, 'revenue_inr': 93475.45}}
+PASS  total_order_value_inr: python=2476276.55  mongodb=2476276.55
+PASS  l4_top: python=[('P0047', 5, 5.0), ('P0029', 5, 4.8), ('P0020', 5, 4.6), ('P0024', 5, 4.6), ('P0060', 5, 4.6)]  mongodb=[('P0047', 5, 5), ('P0029', 5, 4.8), ('P0020', 5, 4.6), ('P0024', 5, 4.6), ('P0060', 5, 4.6)]
+INFO  sum of delivered line totals by category = 1796242.3
+INFO  sum of delivered order total_amount (incl. shipping) = 1801338.3
+INFO  delivered shipping fees = 5096.0  (difference between the two lines above should equal this)
+RESULT 18/18 comparisons passed

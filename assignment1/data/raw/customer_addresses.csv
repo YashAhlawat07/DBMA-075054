@@ -1,0 +1,253 @@
+customer_id,label,line1,city,state,pincode,is_default
+C0001,Home,210 Market Road,Kolkata,West Bengal,700655,true
+C0002,Home,18 Gandhi Nagar,Pune,Maharashtra,411683,true
+C0003,Home,92 Lake View Road,Mumbai,Maharashtra,400943,true
+C0004,Home,169 Civil Lines,Hyderabad,Telangana,500614,true
+C0004,Work,153 Gandhi Nagar,Bengaluru,Karnataka,560542,false
+C0005,Home,210 Residency Road,Delhi,Delhi,110148,true
+C0006,Home,247 Gandhi Nagar,Bengaluru,Karnataka,560543,true
+C0006,Work,85 Lake View Road,Bengaluru,Karnataka,560814,false
+C0007,Home,109 Market Road,Chandigarh,Chandigarh,160633,true
+C0007,Work,120 Park Street,Kolkata,West Bengal,700888,false
+C0008,Home,178 Park Street,Delhi,Delhi,110168,true
+C0009,Home,21 Ring Road,Kolkata,West Bengal,700008,true
+C0010,Home,271 Residency Road,Mumbai,Maharashtra,400427,true
+C0011,Home,10 Residency Road,Kolkata,West Bengal,700506,true
+C0012,Home,155 Lake View Road,Jaipur,Rajasthan,302609,true
+C0013,Home,198 Market Road,Delhi,Delhi,110329,true
+C0014,Home,277 Residency Road,Delhi,Delhi,110374,true
+C0015,Home,53 Ring Road,Hyderabad,Telangana,500542,true
+C0016,Home,108 Nehru Place,Lucknow,Uttar Pradesh,226941,true
+C0017,Home,149 Nehru Place,Pune,Maharashtra,411724,true
+C0018,Home,99 Nehru Place,Bengaluru,Karnataka,560853,true
+C0019,Home,163 Market Road,Bengaluru,Karnataka,560956,true
+C0020,Home,185 Residency Road,Hyderabad,Telangana,500914,true
+C0021,Home,221 Park Street,Mumbai,Maharashtra,400643,true
+C0022,Home,34 Park Street,Delhi,Delhi,110613,true
+C0023,Home,249 Civil Lines,Delhi,Delhi,110870,true
+C0024,Home,59 Civil Lines,Lucknow,Uttar Pradesh,226635,true
+C0025,Home,89 Station Road,Delhi,Delhi,110465,true
+C0026,Home,81 Civil Lines,Kochi,Kerala,682746,true
+C0026,Work,202 Park Street,Jaipur,Rajasthan,302265,false
+C0027,Home,290 Gandhi Nagar,Mumbai,Maharashtra,400053,true
+C0028,Home,257 Market Road,Pune,Maharashtra,411004,true
+C0029,Home,167 Lake View Road,Hyderabad,Telangana,500491,true
+C0030,Home,19 Ring Road,Bengaluru,Karnataka,560570,true
+C0031,Home,272 Station Road,Kolkata,West Bengal,700916,true
+C0032,Home,67 Market Road,Bengaluru,Karnataka,560142,true
+C0033,Home,297 Nehru Place,Delhi,Delhi,110543,true
+C0034,Home,12 Lake View Road,Mumbai,Maharashtra,400997,true
+C0035,Home,139 MG Road,Mumbai,Maharashtra,400203,true
+C0035,Work,161 Lake View Road,Mumbai,Maharashtra,400914,false
+C0036,Home,111 MG Road,Kochi,Kerala,682418,true
+C0036,Work,92 Residency Road,Hyderabad,Telangana,500743,false
+C0037,Home,226 Nehru Place,Mumbai,Maharashtra,400627,true
+C0038,Home,32 Lake View Road,Delhi,Delhi,110015,true
+C0039,Home,171 Station Road,Lucknow,Uttar Pradesh,226897,true
+C0040,Home,105 Civil Lines,Delhi,Delhi,110767,true
+C0041,Home,261 Residency Road,Delhi,Delhi,110000,true
+C0041,Work,100 Park Street,Chandigarh,Chandigarh,160290,false
+C0042,Home,278 Station Road,Bengaluru,Karnataka,560262,true
+C0042,Work,195 Market Road,Kochi,Kerala,682240,false
+C0043,Home,254 Residency Road,Mumbai,Maharashtra,400940,true
+C0044,Home,264 Gandhi Nagar,Hyderabad,Telangana,500566,true
+C0045,Home,6 Residency Road,Mumbai,Maharashtra,400229,true
+C0046,Home,254 Civil Lines,Delhi,Delhi,110764,true
+C0047,Home,47 Station Road,Lucknow,Uttar Pradesh,226548,true
+C0048,Home,115 Park Street,Hyderabad,Telangana,500631,true
+C0049,Home,121 Ring Road,Chennai,Tamil Nadu,600293,true
+C0049,Work,165 Station Road,Mumbai,Maharashtra,400791,false
+C0050,Home,81 Ring Road,Chennai,Tamil Nadu,600145,true
+C0050,Work,244 Gandhi Nagar,Mumbai,Maharashtra,400443,false
+C0051,Home,186 Market Road,Mumbai,Maharashtra,400949,true
+C0052,Home,126 Market Road,Kochi,Kerala,682318,true
+C0053,Home,62 Market Road,Hyderabad,Telangana,500690,true
+C0053,Work,49 Market Road,Bengaluru,Karnataka,560531,false
+C0054,Home,273 Civil Lines,Kolkata,West Bengal,700956,true
+C0055,Home,293 Ring Road,Hyderabad,Telangana,500953,true
+C0056,Home,58 Park Street,Kolkata,West Bengal,700047,true
+C0056,Work,236 MG Road,Ahmedabad,Gujarat,380832,false
+C0057,Home,152 Market Road,Bengaluru,Karnataka,560943,true
+C0058,Home,106 Nehru Place,Pune,Maharashtra,411579,true
+C0058,Work,225 Ring Road,Mumbai,Maharashtra,400921,false
+C0059,Home,137 Gandhi Nagar,Mumbai,Maharashtra,400777,true
+C0060,Home,272 MG Road,Lucknow,Uttar Pradesh,226283,true
+C0061,Home,29 Civil Lines,Delhi,Delhi,110766,true
+C0061,Work,133 Gandhi Nagar,Lucknow,Uttar Pradesh,226024,false
+C0062,Home,60 Ring Road,Bengaluru,Karnataka,560214,true
+C0063,Home,165 Nehru Place,Delhi,Delhi,110531,true
+C0064,Home,223 Ring Road,Pune,Maharashtra,411006,true
+C0065,Home,29 MG Road,Delhi,Delhi,110704,true
+C0066,Home,142 Residency Road,Hyderabad,Telangana,500349,true
+C0067,Home,179 Station Road,Bengaluru,Karnataka,560808,true
+C0068,Home,259 Gandhi Nagar,Jaipur,Rajasthan,302931,true
+C0069,Home,117 Station Road,Bengaluru,Karnataka,560460,true
+C0069,Work,204 Civil Lines,Mumbai,Maharashtra,400841,false
+C0070,Home,75 Civil Lines,Mumbai,Maharashtra,400616,true
+C0071,Home,153 Park Street,Bengaluru,Karnataka,560487,true
+C0072,Home,264 MG Road,Hyderabad,Telangana,500980,true
+C0072,Work,147 Station Road,Chennai,Tamil Nadu,600256,false
+C0073,Home,104 Ring Road,Bengaluru,Karnataka,560661,true
+C0074,Home,92 Market Road,Delhi,Delhi,110400,true
+C0075,Home,81 Residency Road,Chennai,Tamil Nadu,600507,true
+C0076,Home,131 MG Road,Mumbai,Maharashtra,400903,true
+C0077,Home,167 MG Road,Bengaluru,Karnataka,560551,true
+C0077,Work,90 Residency Road,Delhi,Delhi,110561,false
+C0078,Home,254 MG Road,Mumbai,Maharashtra,400286,true
+C0079,Home,104 Station Road,Delhi,Delhi,110008,true
+C0080,Home,121 Nehru Place,Jaipur,Rajasthan,302344,true
+C0081,Home,3 Park Street,Pune,Maharashtra,411190,true
+C0082,Home,79 Ring Road,Mumbai,Maharashtra,400926,true
+C0083,Home,115 MG Road,Jaipur,Rajasthan,302382,true
+C0083,Work,270 Lake View Road,Delhi,Delhi,110000,false
+C0084,Home,16 Civil Lines,Delhi,Delhi,110617,true
+C0084,Work,115 Market Road,Chennai,Tamil Nadu,600461,false
+C0085,Home,111 Market Road,Pune,Maharashtra,411573,true
+C0086,Home,266 Market Road,Hyderabad,Telangana,500436,true
+C0087,Home,222 Lake View Road,Delhi,Delhi,110246,true
+C0088,Home,251 Civil Lines,Chennai,Tamil Nadu,600135,true
+C0088,Work,103 Nehru Place,Hyderabad,Telangana,500631,false
+C0089,Home,250 Gandhi Nagar,Delhi,Delhi,110325,true
+C0090,Home,222 Nehru Place,Bengaluru,Karnataka,560808,true
+C0090,Work,16 Ring Road,Lucknow,Uttar Pradesh,226900,false
+C0091,Home,295 Station Road,Hyderabad,Telangana,500355,true
+C0092,Home,298 MG Road,Jaipur,Rajasthan,302953,true
+C0093,Home,294 Residency Road,Kolkata,West Bengal,700129,true
+C0093,Work,287 Station Road,Bengaluru,Karnataka,560140,false
+C0094,Home,281 Civil Lines,Jaipur,Rajasthan,302497,true
+C0095,Home,287 MG Road,Kolkata,West Bengal,700309,true
+C0096,Home,100 MG Road,Kochi,Kerala,682744,true
+C0097,Home,13 Lake View Road,Pune,Maharashtra,411678,true
+C0098,Home,100 Residency Road,Kochi,Kerala,682000,true
+C0099,Home,265 Nehru Place,Mumbai,Maharashtra,400101,true
+C0099,Work,190 Station Road,Delhi,Delhi,110155,false
+C0100,Home,21 Station Road,Pune,Maharashtra,411988,true
+C0101,Home,219 MG Road,Bengaluru,Karnataka,560338,true
+C0102,Home,164 Residency Road,Pune,Maharashtra,411753,true
+C0103,Home,79 Residency Road,Hyderabad,Telangana,500576,true
+C0104,Home,281 Station Road,Mumbai,Maharashtra,400950,true
+C0104,Work,264 Station Road,Hyderabad,Telangana,500634,false
+C0105,Home,193 Civil Lines,Kolkata,West Bengal,700452,true
+C0106,Home,272 Lake View Road,Lucknow,Uttar Pradesh,226935,true
+C0106,Work,138 Market Road,Pune,Maharashtra,411695,false
+C0107,Home,157 Gandhi Nagar,Delhi,Delhi,110712,true
+C0108,Home,291 Market Road,Bengaluru,Karnataka,560799,true
+C0108,Work,178 Ring Road,Mumbai,Maharashtra,400821,false
+C0109,Home,74 Lake View Road,Mumbai,Maharashtra,400326,true
+C0110,Home,196 Gandhi Nagar,Bengaluru,Karnataka,560414,true
+C0111,Home,18 Residency Road,Bengaluru,Karnataka,560899,true
+C0111,Work,102 Ring Road,Pune,Maharashtra,411101,false
+C0112,Home,28 Lake View Road,Delhi,Delhi,110171,true
+C0112,Work,183 Station Road,Delhi,Delhi,110088,false
+C0113,Home,249 Lake View Road,Bengaluru,Karnataka,560328,true
+C0114,Home,186 Residency Road,Chennai,Tamil Nadu,600037,true
+C0115,Home,160 Market Road,Bengaluru,Karnataka,560102,true
+C0115,Work,139 Park Street,Kolkata,West Bengal,700713,false
+C0116,Home,276 Civil Lines,Lucknow,Uttar Pradesh,226520,true
+C0117,Home,161 Gandhi Nagar,Pune,Maharashtra,411374,true
+C0118,Home,193 Station Road,Pune,Maharashtra,411358,true
+C0119,Home,187 Lake View Road,Mumbai,Maharashtra,400405,true
+C0120,Home,210 Nehru Place,Hyderabad,Telangana,500612,true
+C0121,Home,67 Civil Lines,Delhi,Delhi,110791,true
+C0122,Home,286 Market Road,Pune,Maharashtra,411448,true
+C0123,Home,237 Market Road,Kochi,Kerala,682970,true
+C0124,Home,12 Residency Road,Kolkata,West Bengal,700645,true
+C0125,Home,51 Station Road,Delhi,Delhi,110841,true
+C0126,Home,35 Nehru Place,Hyderabad,Telangana,500328,true
+C0127,Home,289 Nehru Place,Delhi,Delhi,110394,true
+C0128,Home,263 Market Road,Delhi,Delhi,110745,true
+C0129,Home,141 Market Road,Delhi,Delhi,110558,true
+C0130,Home,293 Civil Lines,Hyderabad,Telangana,500226,true
+C0130,Work,146 Nehru Place,Kochi,Kerala,682086,false
+C0131,Home,279 Station Road,Chennai,Tamil Nadu,600674,true
+C0132,Home,197 MG Road,Kolkata,West Bengal,700711,true
+C0133,Home,85 Station Road,Hyderabad,Telangana,500961,true
+C0134,Home,10 Gandhi Nagar,Delhi,Delhi,110841,true
+C0134,Work,111 Civil Lines,Bengaluru,Karnataka,560473,false
+C0135,Home,24 Ring Road,Hyderabad,Telangana,500517,true
+C0136,Home,156 MG Road,Mumbai,Maharashtra,400395,true
+C0137,Home,117 MG Road,Bengaluru,Karnataka,560765,true
+C0138,Home,185 Lake View Road,Hyderabad,Telangana,500744,true
+C0138,Work,112 Park Street,Mumbai,Maharashtra,400940,false
+C0139,Home,140 Lake View Road,Bengaluru,Karnataka,560302,true
+C0140,Home,285 Park Street,Mumbai,Maharashtra,400864,true
+C0141,Home,177 Nehru Place,Delhi,Delhi,110281,true
+C0141,Work,184 Lake View Road,Bengaluru,Karnataka,560136,false
+C0142,Home,222 Nehru Place,Delhi,Delhi,110524,true
+C0143,Home,157 Residency Road,Delhi,Delhi,110125,true
+C0143,Work,69 MG Road,Mumbai,Maharashtra,400084,false
+C0144,Home,163 Nehru Place,Ahmedabad,Gujarat,380127,true
+C0144,Work,226 Residency Road,Kolkata,West Bengal,700737,false
+C0145,Home,282 Park Street,Chennai,Tamil Nadu,600839,true
+C0146,Home,197 Civil Lines,Chennai,Tamil Nadu,600399,true
+C0146,Work,13 Civil Lines,Bengaluru,Karnataka,560319,false
+C0147,Home,205 Park Street,Chennai,Tamil Nadu,600545,true
+C0147,Work,224 Ring Road,Bengaluru,Karnataka,560756,false
+C0148,Home,121 MG Road,Kochi,Kerala,682185,true
+C0149,Home,115 Civil Lines,Pune,Maharashtra,411541,true
+C0150,Home,25 Park Street,Pune,Maharashtra,411625,true
+C0151,Home,97 Gandhi Nagar,Kolkata,West Bengal,700499,true
+C0152,Home,182 Gandhi Nagar,Bengaluru,Karnataka,560163,true
+C0153,Home,85 Gandhi Nagar,Pune,Maharashtra,411342,true
+C0153,Work,257 Market Road,Kolkata,West Bengal,700100,false
+C0154,Home,209 Ring Road,Chennai,Tamil Nadu,600601,true
+C0155,Home,43 MG Road,Mumbai,Maharashtra,400159,true
+C0156,Home,120 Station Road,Bengaluru,Karnataka,560424,true
+C0157,Home,102 Ring Road,Hyderabad,Telangana,500427,true
+C0157,Work,52 Lake View Road,Mumbai,Maharashtra,400738,false
+C0158,Home,64 Civil Lines,Delhi,Delhi,110692,true
+C0159,Home,258 Park Street,Ahmedabad,Gujarat,380348,true
+C0160,Home,93 Gandhi Nagar,Bengaluru,Karnataka,560693,true
+C0161,Home,295 Residency Road,Kolkata,West Bengal,700794,true
+C0161,Work,176 Nehru Place,Kochi,Kerala,682261,false
+C0162,Home,199 MG Road,Mumbai,Maharashtra,400982,true
+C0162,Work,75 Residency Road,Ahmedabad,Gujarat,380172,false
+C0163,Home,137 Market Road,Kochi,Kerala,682344,true
+C0163,Work,51 Residency Road,Lucknow,Uttar Pradesh,226285,false
+C0164,Home,290 Lake View Road,Chandigarh,Chandigarh,160937,true
+C0165,Home,165 Gandhi Nagar,Mumbai,Maharashtra,400006,true
+C0166,Home,295 Station Road,Bengaluru,Karnataka,560206,true
+C0167,Home,106 Lake View Road,Mumbai,Maharashtra,400358,true
+C0168,Home,273 Ring Road,Mumbai,Maharashtra,400533,true
+C0169,Home,185 Park Street,Kochi,Kerala,682810,true
+C0170,Home,231 Market Road,Mumbai,Maharashtra,400569,true
+C0170,Work,243 Civil Lines,Mumbai,Maharashtra,400231,false
+C0171,Home,156 Residency Road,Hyderabad,Telangana,500532,true
+C0172,Home,96 Park Street,Chennai,Tamil Nadu,600595,true
+C0172,Work,191 MG Road,Bengaluru,Karnataka,560465,false
+C0173,Home,155 Civil Lines,Delhi,Delhi,110257,true
+C0173,Work,133 Ring Road,Bengaluru,Karnataka,560021,false
+C0174,Home,137 Gandhi Nagar,Bengaluru,Karnataka,560815,true
+C0175,Home,5 MG Road,Hyderabad,Telangana,500773,true
+C0176,Home,134 Station Road,Kolkata,West Bengal,700217,true
+C0177,Home,231 MG Road,Kolkata,West Bengal,700721,true
+C0177,Work,24 Park Street,Mumbai,Maharashtra,400550,false
+C0178,Home,220 Nehru Place,Delhi,Delhi,110489,true
+C0178,Work,45 Nehru Place,Hyderabad,Telangana,500064,false
+C0179,Home,87 MG Road,Chennai,Tamil Nadu,600718,true
+C0180,Home,221 Station Road,Kolkata,West Bengal,700287,true
+C0181,Home,159 Lake View Road,Delhi,Delhi,110686,true
+C0182,Home,135 Market Road,Delhi,Delhi,110584,true
+C0183,Home,164 Civil Lines,Pune,Maharashtra,411617,true
+C0184,Home,192 Ring Road,Jaipur,Rajasthan,302810,true
+C0185,Home,60 Nehru Place,Mumbai,Maharashtra,400186,true
+C0185,Work,51 Station Road,Chennai,Tamil Nadu,600411,false
+C0186,Home,93 Market Road,Chennai,Tamil Nadu,600374,true
+C0187,Home,98 MG Road,Bengaluru,Karnataka,560092,true
+C0188,Home,171 Ring Road,Chandigarh,Chandigarh,160357,true
+C0189,Home,264 Ring Road,Lucknow,Uttar Pradesh,226760,true
+C0190,Home,248 MG Road,Bengaluru,Karnataka,560334,true
+C0191,Home,169 Gandhi Nagar,Bengaluru,Karnataka,560137,true
+C0192,Home,17 MG Road,Chennai,Tamil Nadu,600565,true
+C0193,Home,8 Gandhi Nagar,Delhi,Delhi,110382,true
+C0193,Work,35 Station Road,Mumbai,Maharashtra,400023,false
+C0194,Home,101 Gandhi Nagar,Hyderabad,Telangana,500700,true
+C0194,Work,111 Park Street,Kolkata,West Bengal,700654,false
+C0195,Home,202 Lake View Road,Bengaluru,Karnataka,560448,true
+C0196,Home,77 Station Road,Lucknow,Uttar Pradesh,226799,true
+C0197,Home,12 Station Road,Chennai,Tamil Nadu,600834,true
+C0198,Home,161 Residency Road,Ahmedabad,Gujarat,380291,true
+C0198,Work,80 Gandhi Nagar,Delhi,Delhi,110647,false
+C0199,Home,58 Market Road,Delhi,Delhi,110708,true
+C0200,Home,254 Lake View Road,Delhi,Delhi,110114,true
+C0200,Work,135 Station Road,Ahmedabad,Gujarat,380905,false

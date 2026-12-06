@@ -1,0 +1,15 @@
+﻿Warning: Could not access file: EPERM: operation not permitted, mkdir 'C:\Users\yasha\AppData\Roaming\mongodb'
+customers: inserted 200 of 200 documents
+products: inserted 60 of 60 documents
+orders: inserted 600 of 600 documents
+reviews: inserted 279 of 279 documents
+--- collections and counts ---
+products     60
+orders       600
+reviews      279
+customers    200
+--- indexes ---
+products     _id_, category_1_price_inr_-1, sku_1
+orders       _id_, customer_id_1_order_date_-1, status_1, items.product_id_1
+reviews      _id_, product_id_1, customer_id_1, order_id_1_product_id_1
+customers    _id_, email_1

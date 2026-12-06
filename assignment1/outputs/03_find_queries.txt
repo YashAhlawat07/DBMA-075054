@@ -1,0 +1,176 @@
+﻿Warning: Could not access file: EPERM: operation not permitted, mkdir 'C:\Users\yasha\AppData\Roaming\mongodb'
+
+=== F1. Basic filter -- products in category "Electronics" (count + first 3) ===
+count = 10
+{
+  _id: 'P0001',
+  name: 'Voltra Earbuds',
+  price_inr: 3299
+}
+{
+  _id: 'P0007',
+  name: 'Zenix Power Bank',
+  price_inr: 2349
+}
+{
+  _id: 'P0013',
+  name: 'Voltra Smartwatch',
+  price_inr: 9599
+}
+
+=== F2. findOne -- a single customer by _id ===
+{
+  _id: 'C0001',
+  full_name: 'Rahul Bose',
+  email: 'rahul.bose1@example.com',
+  tier: 'Regular',
+  signup_date: ISODate('2025-06-19T00:00:00.000Z'),
+  addresses: [
+    {
+      label: 'Home',
+      line1: '210 Market Road',
+      city: 'Kolkata',
+      state: 'West Bengal',
+      pincode: '700655',
+      is_default: true
+    }
+  ]
+}
+
+=== F3. Multiple conditions (AND) -- Delivered, UPI, total_amount_inr >= 20000, ordered in H2 2025 ===
+count = 0
+
+=== F4. $or / $in -- orders that were Cancelled or Returned, paid by Credit Card or Debit Card ===
+count = 36
+Cancelled OR Returned with total > 50000: 0
+
+=== F5. Projection -- name, brand, price only (_id suppressed), cheapest 5 products ===
+{
+  name: 'Glowmark Hair Oil',
+  brand: 'Glowmark',
+  price_inr: 149
+}
+{
+  name: 'Herbaya Kajal',
+  brand: 'Herbaya',
+  price_inr: 149
+}
+{
+  name: 'Folio Short Stories Vol 1',
+  brand: 'Folio',
+  price_inr: 199
+}
+{
+  name: 'Kurtique Scarf',
+  brand: 'Kurtique',
+  price_inr: 199
+}
+{
+  name: 'Hearthly Lunch Box',
+  brand: 'Hearthly',
+  price_inr: 249
+}
+
+=== F6. Sorting (multi-key) + limit -- 5 most expensive Fashion products, then by name ===
+{
+  _id: 'P0015',
+  name: 'Kurtique Running Shoes',
+  price_inr: 4349
+}
+{
+  _id: 'P0009',
+  name: 'Urbanweave Denim Jacket',
+  price_inr: 1949
+}
+{
+  _id: 'P0003',
+  name: 'Kurtique Cotton Kurta',
+  price_inr: 1849
+}
+{
+  _id: 'P0051',
+  name: 'Threadly Chinos',
+  price_inr: 1749
+}
+{
+  _id: 'P0039',
+  name: 'Kurtique Sling Bag',
+  price_inr: 1699
+}
+
+=== F7. countDocuments per order status (one call per status) and distinct() ===
+Placed     32
+Shipped    37
+Delivered  431
+Cancelled  55
+Returned   45
+total orders = 600 | estimatedDocumentCount = 600
+distinct payment methods: COD, Credit Card, Debit Card, Net Banking, UPI
+distinct product categories: Beauty, Books, Electronics, Fashion, Home & Kitchen, Sports
+
+=== F8. Dot notation on an embedded document -- orders shipped to Bengaluru, Karnataka ===
+count = 117
+
+=== F9. Array of embedded documents -- orders containing product P0055 (uses the multikey index) ===
+count = 27
+
+=== F10. $elemMatch -- the SAME line item has quantity >= 3 AND discount_pct > 0 ===
+with $elemMatch (same line) = 44
+without $elemMatch (conditions may hit different lines) = 67
+
+=== F11. $exists / missing field -- orders with no delivered_date, by status ===
+orders without delivered_date = 124
+[
+  {
+    _id: 'Cancelled',
+    n: 55
+  },
+  {
+    _id: 'Placed',
+    n: 32
+  },
+  {
+    _id: 'Shipped',
+    n: 37
+  }
+]
+
+=== F12. Regex + array filter -- customers whose email starts with "aarav." and who have 2 saved addresses ===
+count = 4
+
+=== F13. Nested spec query -- Sports products with specs.weight_kg >= 5 ===
+{
+  _id: 'P0006',
+  name: 'Fitora Yoga Mat',
+  specs: {
+    weight_kg: 5
+  }
+}
+{
+  _id: 'P0036',
+  name: 'Stridex Resistance Bands',
+  specs: {
+    weight_kg: 5
+  }
+}
+{
+  _id: 'P0048',
+  name: 'Stridex Gym Gloves',
+  specs: {
+    weight_kg: 5
+  }
+}
+{
+  _id: 'P0054',
+  name: 'Fitora Shaker Bottle',
+  specs: {
+    weight_kg: 5
+  }
+}
+{
+  _id: 'P0060',
+  name: 'Fitora Cycling Helmet',
+  specs: {
+    weight_kg: 5
+  }
+}

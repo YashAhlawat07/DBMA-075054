@@ -1,0 +1,280 @@
+review_id,product_id,customer_id,order_id,rating,review_text,review_date
+R00001,P0004,C0126,O000004,5,Exactly as described. Very happy.,2025-03-22
+R00002,P0055,C0054,O000005,4,Works well. Delivery was on time.,2025-01-12
+R00003,P0008,C0054,O000005,1,Poor quality. Not recommended.,2025-01-12
+R00004,P0037,C0054,O000005,4,Works well. Delivery was on time.,2025-01-21
+R00005,P0055,C0002,O000007,5,"Excellent quality, worth the price.",2025-10-22
+R00006,P0019,C0190,O000008,4,"Good product, minor issues only.",2025-10-31
+R00007,P0017,C0190,O000008,5,"Excellent quality, worth the price.",2025-10-29
+R00008,P0025,C0055,O000010,1,Did not match the description.,2025-11-03
+R00009,P0058,C0021,O000013,4,Works well. Delivery was on time.,2025-12-26
+R00010,P0047,C0021,O000013,5,"Excellent quality, worth the price.",2025-12-31
+R00011,P0005,C0021,O000013,3,"Does the job, nothing special.",2025-12-29
+R00012,P0059,C0021,O000013,4,"Good product, minor issues only.",2025-12-27
+R00013,P0023,C0135,O000015,5,"Excellent quality, worth the price.",2025-10-09
+R00014,P0037,C0011,O000020,3,Average. Okay for the price.,2025-08-27
+R00015,P0016,C0058,O000025,5,"Excellent quality, worth the price.",2025-07-26
+R00016,P0021,C0058,O000025,5,"Excellent quality, worth the price.",2025-07-28
+R00017,P0007,C0109,O000028,4,Works well. Delivery was on time.,2025-07-18
+R00018,P0018,C0069,O000031,3,Average. Okay for the price.,2025-06-27
+R00019,P0019,C0188,O000033,2,Stopped working properly after a few weeks.,2025-03-26
+R00020,P0056,C0070,O000035,4,"Good product, minor issues only.",2025-03-20
+R00021,P0053,C0171,O000036,2,Stopped working properly after a few weeks.,2025-10-23
+R00022,P0041,C0171,O000036,5,"Excellent quality, worth the price.",2025-10-25
+R00023,P0041,C0072,O000040,1,Poor quality. Not recommended.,2025-09-12
+R00024,P0055,C0080,O000041,4,"Good product, minor issues only.",2025-10-11
+R00025,P0027,C0131,O000042,3,Average. Okay for the price.,2025-12-12
+R00026,P0025,C0161,O000047,4,Works well. Delivery was on time.,2025-12-21
+R00027,P0026,C0187,O000048,5,"Excellent quality, worth the price.",2025-03-30
+R00028,P0017,C0091,O000050,5,"Excellent quality, worth the price.",2025-11-12
+R00029,P0053,C0074,O000055,5,"Excellent quality, worth the price.",2025-11-17
+R00030,P0040,C0125,O000057,4,"Good product, minor issues only.",2025-08-16
+R00031,P0012,C0009,O000065,2,Stopped working properly after a few weeks.,2025-11-17
+R00032,P0044,C0078,O000067,4,"Good product, minor issues only.",2025-03-17
+R00033,P0017,C0139,O000069,5,Exactly as described. Very happy.,2025-11-10
+R00034,P0036,C0056,O000075,5,"Excellent quality, worth the price.",2025-03-26
+R00035,P0033,C0048,O000076,5,"Excellent quality, worth the price.",2025-12-17
+R00036,P0045,C0137,O000077,5,"Excellent quality, worth the price.",2025-11-10
+R00037,P0049,C0137,O000077,5,Exactly as described. Very happy.,2025-11-06
+R00038,P0026,C0123,O000083,4,Works well. Delivery was on time.,2025-06-11
+R00039,P0042,C0071,O000085,4,"Good product, minor issues only.",2025-01-25
+R00040,P0041,C0071,O000085,5,Exactly as described. Very happy.,2025-01-24
+R00041,P0018,C0079,O000086,2,Quality below expectation.,2025-06-23
+R00042,P0023,C0130,O000092,5,Exactly as described. Very happy.,2025-08-27
+R00043,P0039,C0091,O000093,4,Works well. Delivery was on time.,2025-06-23
+R00044,P0039,C0064,O000106,5,"Excellent quality, worth the price.",2025-08-11
+R00045,P0011,C0165,O000108,5,"Excellent quality, worth the price.",2025-11-28
+R00046,P0032,C0165,O000108,5,Exactly as described. Very happy.,2025-11-26
+R00047,P0028,C0155,O000110,3,Average. Okay for the price.,2025-08-01
+R00048,P0054,C0155,O000110,5,Exactly as described. Very happy.,2025-07-26
+R00049,P0044,C0011,O000115,4,Works well. Delivery was on time.,2025-05-07
+R00050,P0039,C0005,O000116,5,Exactly as described. Very happy.,2025-09-29
+R00051,P0055,C0063,O000118,5,"Excellent quality, worth the price.",2025-09-10
+R00052,P0060,C0015,O000119,4,"Good product, minor issues only.",2025-10-23
+R00053,P0044,C0036,O000121,2,Quality below expectation.,2025-04-22
+R00054,P0038,C0146,O000124,5,"Excellent quality, worth the price.",2025-08-22
+R00055,P0044,C0121,O000125,5,"Excellent quality, worth the price.",2025-08-31
+R00056,P0017,C0037,O000127,3,"Does the job, nothing special.",2025-11-28
+R00057,P0030,C0140,O000132,5,Exactly as described. Very happy.,2025-06-28
+R00058,P0014,C0140,O000132,4,Works well. Delivery was on time.,2025-06-29
+R00059,P0029,C0001,O000133,4,"Good product, minor issues only.",2025-08-18
+R00060,P0024,C0022,O000136,5,"Excellent quality, worth the price.",2026-01-11
+R00061,P0010,C0010,O000138,3,Average. Okay for the price.,2025-10-17
+R00062,P0020,C0120,O000139,5,Exactly as described. Very happy.,2025-09-22
+R00063,P0044,C0069,O000144,4,Works well. Delivery was on time.,2025-05-29
+R00064,P0003,C0119,O000145,1,Did not match the description.,2025-11-12
+R00065,P0014,C0119,O000145,5,"Excellent quality, worth the price.",2025-11-12
+R00066,P0027,C0019,O000147,5,"Excellent quality, worth the price.",2025-10-15
+R00067,P0003,C0164,O000150,4,"Good product, minor issues only.",2025-03-20
+R00068,P0060,C0140,O000155,5,Exactly as described. Very happy.,2025-09-25
+R00069,P0002,C0180,O000157,3,"Does the job, nothing special.",2025-05-23
+R00070,P0018,C0188,O000158,5,"Excellent quality, worth the price.",2025-07-21
+R00071,P0036,C0177,O000159,4,"Good product, minor issues only.",2025-09-10
+R00072,P0016,C0008,O000161,4,"Good product, minor issues only.",2025-10-02
+R00073,P0052,C0008,O000161,2,Stopped working properly after a few weeks.,2025-09-29
+R00074,P0008,C0035,O000165,1,Poor quality. Not recommended.,2025-10-04
+R00075,P0008,C0014,O000166,5,"Excellent quality, worth the price.",2025-01-30
+R00076,P0037,C0189,O000170,2,Stopped working properly after a few weeks.,2025-06-15
+R00077,P0035,C0107,O000171,5,Exactly as described. Very happy.,2025-10-21
+R00078,P0051,C0190,O000172,5,"Excellent quality, worth the price.",2025-12-30
+R00079,P0016,C0190,O000172,4,Works well. Delivery was on time.,2025-12-24
+R00080,P0025,C0044,O000176,3,Average. Okay for the price.,2025-06-27
+R00081,P0010,C0103,O000177,5,Exactly as described. Very happy.,2025-11-27
+R00082,P0032,C0103,O000177,5,Exactly as described. Very happy.,2025-11-22
+R00083,P0026,C0019,O000180,5,"Excellent quality, worth the price.",2025-07-31
+R00084,P0029,C0019,O000180,5,Exactly as described. Very happy.,2025-07-29
+R00085,P0020,C0138,O000181,4,"Good product, minor issues only.",2025-12-26
+R00086,P0016,C0138,O000181,4,Works well. Delivery was on time.,2025-12-22
+R00087,P0010,C0053,O000182,5,Exactly as described. Very happy.,2025-11-24
+R00088,P0015,C0053,O000182,4,"Good product, minor issues only.",2025-11-29
+R00089,P0041,C0072,O000183,4,Works well. Delivery was on time.,2025-12-13
+R00090,P0055,C0063,O000184,3,Average. Okay for the price.,2025-11-26
+R00091,P0030,C0066,O000189,4,Works well. Delivery was on time.,2025-03-09
+R00092,P0014,C0066,O000189,4,Works well. Delivery was on time.,2025-03-07
+R00093,P0022,C0059,O000192,3,Average. Okay for the price.,2025-09-19
+R00094,P0031,C0121,O000200,5,Exactly as described. Very happy.,2025-03-23
+R00095,P0048,C0006,O000201,4,"Good product, minor issues only.",2025-06-10
+R00096,P0055,C0142,O000208,5,"Excellent quality, worth the price.",2025-08-18
+R00097,P0037,C0111,O000213,4,"Good product, minor issues only.",2025-08-17
+R00098,P0057,C0119,O000214,4,Works well. Delivery was on time.,2025-11-10
+R00099,P0020,C0188,O000217,5,Exactly as described. Very happy.,2025-10-24
+R00100,P0059,C0188,O000217,4,Works well. Delivery was on time.,2025-10-26
+R00101,P0002,C0108,O000220,3,Average. Okay for the price.,2025-10-01
+R00102,P0012,C0177,O000222,5,Exactly as described. Very happy.,2025-08-01
+R00103,P0013,C0155,O000228,4,Works well. Delivery was on time.,2025-09-18
+R00104,P0053,C0051,O000235,3,"Does the job, nothing special.",2025-09-28
+R00105,P0048,C0051,O000235,5,Exactly as described. Very happy.,2025-09-27
+R00106,P0019,C0103,O000238,4,"Good product, minor issues only.",2025-11-06
+R00107,P0002,C0103,O000238,4,Works well. Delivery was on time.,2025-11-01
+R00108,P0041,C0139,O000244,5,Exactly as described. Very happy.,2025-07-31
+R00109,P0041,C0196,O000248,5,Exactly as described. Very happy.,2025-09-13
+R00110,P0036,C0065,O000250,3,Average. Okay for the price.,2025-07-26
+R00111,P0058,C0065,O000250,4,Works well. Delivery was on time.,2025-07-23
+R00112,P0022,C0073,O000251,3,Average. Okay for the price.,2025-05-28
+R00113,P0011,C0073,O000251,3,Average. Okay for the price.,2025-05-31
+R00114,P0009,C0137,O000252,3,"Does the job, nothing special.",2025-04-03
+R00115,P0007,C0079,O000258,5,"Excellent quality, worth the price.",2025-03-22
+R00116,P0022,C0122,O000259,5,"Excellent quality, worth the price.",2025-07-15
+R00117,P0036,C0171,O000261,5,"Excellent quality, worth the price.",2025-09-25
+R00118,P0039,C0171,O000261,4,Works well. Delivery was on time.,2025-09-19
+R00119,P0046,C0061,O000265,3,"Does the job, nothing special.",2025-07-19
+R00120,P0014,C0110,O000279,5,Exactly as described. Very happy.,2025-11-17
+R00121,P0006,C0091,O000283,5,"Excellent quality, worth the price.",2025-09-04
+R00122,P0037,C0018,O000284,1,Did not match the description.,2025-07-07
+R00123,P0055,C0032,O000287,1,Did not match the description.,2025-04-28
+R00124,P0004,C0032,O000287,4,Works well. Delivery was on time.,2025-04-23
+R00125,P0002,C0109,O000288,5,Exactly as described. Very happy.,2025-08-27
+R00126,P0044,C0061,O000295,5,"Excellent quality, worth the price.",2025-08-22
+R00127,P0002,C0089,O000298,5,"Excellent quality, worth the price.",2025-05-12
+R00128,P0004,C0089,O000298,2,Quality below expectation.,2025-05-10
+R00129,P0055,C0110,O000300,4,"Good product, minor issues only.",2025-09-28
+R00130,P0026,C0026,O000303,5,"Excellent quality, worth the price.",2025-12-01
+R00131,P0054,C0069,O000304,4,"Good product, minor issues only.",2025-10-20
+R00132,P0060,C0137,O000307,5,Exactly as described. Very happy.,2025-11-30
+R00133,P0010,C0165,O000310,4,"Good product, minor issues only.",2025-06-19
+R00134,P0024,C0018,O000312,4,"Good product, minor issues only.",2025-04-18
+R00135,P0011,C0115,O000313,5,Exactly as described. Very happy.,2025-10-28
+R00136,P0056,C0115,O000313,4,"Good product, minor issues only.",2025-10-24
+R00137,P0053,C0173,O000314,4,"Good product, minor issues only.",2025-04-25
+R00138,P0019,C0018,O000316,3,"Does the job, nothing special.",2025-08-10
+R00139,P0046,C0050,O000318,4,"Good product, minor issues only.",2025-06-08
+R00140,P0058,C0192,O000319,4,Works well. Delivery was on time.,2025-11-20
+R00141,P0053,C0107,O000320,4,"Good product, minor issues only.",2025-05-26
+R00142,P0009,C0107,O000320,3,"Does the job, nothing special.",2025-05-18
+R00143,P0025,C0099,O000321,2,Stopped working properly after a few weeks.,2025-10-17
+R00144,P0057,C0115,O000328,4,"Good product, minor issues only.",2025-06-29
+R00145,P0037,C0069,O000329,4,"Good product, minor issues only.",2025-09-01
+R00146,P0023,C0004,O000330,5,Exactly as described. Very happy.,2025-03-28
+R00147,P0031,C0135,O000332,4,"Good product, minor issues only.",2025-10-27
+R00148,P0015,C0006,O000334,5,Exactly as described. Very happy.,2025-12-11
+R00149,P0048,C0154,O000337,1,Poor quality. Not recommended.,2025-04-28
+R00150,P0050,C0001,O000339,5,"Excellent quality, worth the price.",2025-12-21
+R00151,P0047,C0001,O000339,5,"Excellent quality, worth the price.",2025-12-23
+R00152,P0022,C0001,O000344,3,"Does the job, nothing special.",2025-08-02
+R00153,P0047,C0054,O000345,5,Exactly as described. Very happy.,2025-05-26
+R00154,P0038,C0085,O000347,4,Works well. Delivery was on time.,2025-04-05
+R00155,P0040,C0087,O000351,5,Exactly as described. Very happy.,2025-06-30
+R00156,P0015,C0188,O000355,5,Exactly as described. Very happy.,2025-03-02
+R00157,P0003,C0105,O000356,3,Average. Okay for the price.,2025-07-11
+R00158,P0059,C0137,O000359,1,Poor quality. Not recommended.,2025-12-30
+R00159,P0021,C0046,O000360,5,"Excellent quality, worth the price.",2025-10-03
+R00160,P0045,C0103,O000361,5,"Excellent quality, worth the price.",2025-11-06
+R00161,P0057,C0149,O000369,4,"Good product, minor issues only.",2025-08-17
+R00162,P0060,C0149,O000369,5,"Excellent quality, worth the price.",2025-08-26
+R00163,P0020,C0190,O000370,4,"Good product, minor issues only.",2025-10-15
+R00164,P0048,C0177,O000371,4,Works well. Delivery was on time.,2025-12-11
+R00165,P0058,C0090,O000372,3,Average. Okay for the price.,2025-10-31
+R00166,P0030,C0109,O000374,4,"Good product, minor issues only.",2025-07-02
+R00167,P0053,C0062,O000376,4,"Good product, minor issues only.",2025-12-12
+R00168,P0036,C0033,O000386,4,"Good product, minor issues only.",2025-08-17
+R00169,P0055,C0087,O000389,2,Stopped working properly after a few weeks.,2025-08-23
+R00170,P0004,C0087,O000389,3,Average. Okay for the price.,2025-08-24
+R00171,P0026,C0087,O000390,3,Average. Okay for the price.,2025-11-04
+R00172,P0054,C0103,O000391,3,Average. Okay for the price.,2025-09-10
+R00173,P0051,C0061,O000392,5,Exactly as described. Very happy.,2025-07-26
+R00174,P0029,C0061,O000392,5,"Excellent quality, worth the price.",2025-07-20
+R00175,P0031,C0056,O000394,4,"Good product, minor issues only.",2025-09-30
+R00176,P0026,C0112,O000398,3,"Does the job, nothing special.",2025-11-14
+R00177,P0033,C0039,O000399,4,"Good product, minor issues only.",2025-05-31
+R00178,P0054,C0039,O000399,5,"Excellent quality, worth the price.",2025-05-23
+R00179,P0027,C0005,O000402,4,Works well. Delivery was on time.,2025-03-27
+R00180,P0005,C0002,O000408,3,Average. Okay for the price.,2025-11-21
+R00181,P0042,C0002,O000408,5,"Excellent quality, worth the price.",2025-11-22
+R00182,P0029,C0010,O000409,5,"Excellent quality, worth the price.",2025-08-22
+R00183,P0023,C0010,O000409,5,Exactly as described. Very happy.,2025-09-01
+R00184,P0055,C0140,O000415,4,"Good product, minor issues only.",2025-02-23
+R00185,P0010,C0196,O000425,3,"Does the job, nothing special.",2025-06-04
+R00186,P0060,C0009,O000426,4,"Good product, minor issues only.",2025-10-10
+R00187,P0055,C0009,O000426,3,Average. Okay for the price.,2025-10-08
+R00188,P0003,C0123,O000430,4,"Good product, minor issues only.",2025-12-05
+R00189,P0022,C0100,O000433,3,"Does the job, nothing special.",2025-12-04
+R00190,P0033,C0138,O000434,5,"Excellent quality, worth the price.",2025-10-30
+R00191,P0047,C0138,O000434,5,"Excellent quality, worth the price.",2025-10-30
+R00192,P0002,C0170,O000438,5,"Excellent quality, worth the price.",2025-08-16
+R00193,P0004,C0170,O000438,5,"Excellent quality, worth the price.",2025-08-11
+R00194,P0016,C0173,O000441,5,Exactly as described. Very happy.,2025-02-25
+R00195,P0018,C0042,O000448,4,"Good product, minor issues only.",2025-09-06
+R00196,P0057,C0042,O000448,5,Exactly as described. Very happy.,2025-09-01
+R00197,P0024,C0042,O000448,5,"Excellent quality, worth the price.",2025-08-31
+R00198,P0056,C0189,O000449,5,Exactly as described. Very happy.,2025-06-10
+R00199,P0009,C0189,O000449,3,Average. Okay for the price.,2025-06-17
+R00200,P0018,C0106,O000450,3,Average. Okay for the price.,2025-01-24
+R00201,P0052,C0176,O000452,3,"Does the job, nothing special.",2025-04-15
+R00202,P0022,C0129,O000455,3,"Does the job, nothing special.",2025-07-17
+R00203,P0025,C0137,O000461,3,"Does the job, nothing special.",2025-06-18
+R00204,P0047,C0074,O000464,5,"Excellent quality, worth the price.",2025-09-09
+R00205,P0013,C0016,O000465,5,Exactly as described. Very happy.,2025-02-28
+R00206,P0056,C0016,O000465,3,"Does the job, nothing special.",2025-03-06
+R00207,P0055,C0100,O000466,4,"Good product, minor issues only.",2025-04-22
+R00208,P0013,C0182,O000467,4,Works well. Delivery was on time.,2025-10-22
+R00209,P0018,C0188,O000468,3,Average. Okay for the price.,2025-08-18
+R00210,P0001,C0057,O000470,5,Exactly as described. Very happy.,2025-07-24
+R00211,P0019,C0130,O000474,5,"Excellent quality, worth the price.",2025-11-13
+R00212,P0004,C0018,O000481,5,"Excellent quality, worth the price.",2025-09-05
+R00213,P0024,C0173,O000483,5,"Excellent quality, worth the price.",2025-11-11
+R00214,P0029,C0040,O000487,5,Exactly as described. Very happy.,2025-02-24
+R00215,P0048,C0001,O000488,4,Works well. Delivery was on time.,2025-10-11
+R00216,P0002,C0077,O000492,1,Poor quality. Not recommended.,2025-09-28
+R00217,P0055,C0077,O000492,3,Average. Okay for the price.,2025-09-30
+R00218,P0025,C0173,O000498,4,"Good product, minor issues only.",2025-04-27
+R00219,P0020,C0189,O000499,5,Exactly as described. Very happy.,2025-10-16
+R00220,P0006,C0189,O000499,5,"Excellent quality, worth the price.",2025-10-11
+R00221,P0004,C0103,O000501,4,Works well. Delivery was on time.,2025-11-28
+R00222,P0019,C0137,O000503,3,"Does the job, nothing special.",2025-09-16
+R00223,P0016,C0137,O000503,4,"Good product, minor issues only.",2025-09-13
+R00224,P0027,C0190,O000504,3,"Does the job, nothing special.",2025-09-09
+R00225,P0040,C0154,O000506,5,Exactly as described. Very happy.,2025-08-05
+R00226,P0037,C0154,O000506,5,Exactly as described. Very happy.,2025-08-01
+R00227,P0045,C0154,O000509,5,Exactly as described. Very happy.,2025-03-08
+R00228,P0058,C0038,O000510,3,"Does the job, nothing special.",2025-11-13
+R00229,P0021,C0171,O000511,4,"Good product, minor issues only.",2025-04-12
+R00230,P0032,C0188,O000512,4,"Good product, minor issues only.",2025-06-04
+R00231,P0045,C0188,O000512,3,"Does the job, nothing special.",2025-05-28
+R00232,P0022,C0127,O000513,3,Average. Okay for the price.,2025-11-28
+R00233,P0052,C0188,O000516,4,Works well. Delivery was on time.,2025-05-03
+R00234,P0021,C0125,O000518,3,Average. Okay for the price.,2025-02-27
+R00235,P0011,C0189,O000519,5,Exactly as described. Very happy.,2025-01-11
+R00236,P0039,C0119,O000520,5,Exactly as described. Very happy.,2025-08-13
+R00237,P0009,C0105,O000521,5,"Excellent quality, worth the price.",2025-08-17
+R00238,P0006,C0154,O000523,4,"Good product, minor issues only.",2025-03-15
+R00239,P0051,C0003,O000526,5,"Excellent quality, worth the price.",2025-04-16
+R00240,P0016,C0090,O000529,4,Works well. Delivery was on time.,2025-12-05
+R00241,P0031,C0077,O000531,5,"Excellent quality, worth the price.",2025-02-09
+R00242,P0032,C0077,O000531,4,Works well. Delivery was on time.,2025-02-01
+R00243,P0031,C0123,O000536,3,Average. Okay for the price.,2025-09-22
+R00244,P0035,C0058,O000540,5,"Excellent quality, worth the price.",2025-08-28
+R00245,P0059,C0122,O000542,5,Exactly as described. Very happy.,2025-07-03
+R00246,P0033,C0122,O000542,5,"Excellent quality, worth the price.",2025-07-03
+R00247,P0002,C0019,O000545,1,Poor quality. Not recommended.,2026-01-02
+R00248,P0027,C0019,O000545,2,Quality below expectation.,2026-01-08
+R00249,P0021,C0002,O000550,5,Exactly as described. Very happy.,2025-09-03
+R00250,P0056,C0002,O000550,3,Average. Okay for the price.,2025-09-01
+R00251,P0042,C0002,O000550,5,Exactly as described. Very happy.,2025-08-23
+R00252,P0025,C0096,O000551,3,Average. Okay for the price.,2025-05-17
+R00253,P0058,C0161,O000552,3,Average. Okay for the price.,2025-08-17
+R00254,P0013,C0161,O000552,2,Quality below expectation.,2025-08-25
+R00255,P0001,C0161,O000552,5,Exactly as described. Very happy.,2025-08-21
+R00256,P0048,C0069,O000556,4,"Good product, minor issues only.",2025-05-13
+R00257,P0038,C0157,O000557,5,"Excellent quality, worth the price.",2025-10-04
+R00258,P0010,C0176,O000560,3,Average. Okay for the price.,2025-10-10
+R00259,P0022,C0016,O000561,2,Quality below expectation.,2025-10-21
+R00260,P0039,C0062,O000565,1,Did not match the description.,2025-05-20
+R00261,P0013,C0137,O000566,5,"Excellent quality, worth the price.",2025-07-31
+R00262,P0017,C0069,O000568,4,Works well. Delivery was on time.,2025-02-12
+R00263,P0035,C0174,O000571,4,Works well. Delivery was on time.,2025-12-18
+R00264,P0056,C0120,O000573,4,"Good product, minor issues only.",2025-08-09
+R00265,P0010,C0086,O000576,3,"Does the job, nothing special.",2025-11-01
+R00266,P0053,C0086,O000576,1,Did not match the description.,2025-11-02
+R00267,P0037,C0187,O000577,5,Exactly as described. Very happy.,2026-01-04
+R00268,P0051,C0001,O000578,4,Works well. Delivery was on time.,2025-10-13
+R00269,P0046,C0174,O000579,5,Exactly as described. Very happy.,2025-09-21
+R00270,P0058,C0156,O000582,4,"Good product, minor issues only.",2025-05-09
+R00271,P0024,C0151,O000584,4,"Good product, minor issues only.",2025-12-24
+R00272,P0010,C0151,O000584,5,"Excellent quality, worth the price.",2025-12-13
+R00273,P0001,C0115,O000586,4,"Good product, minor issues only.",2025-12-25
+R00274,P0025,C0124,O000589,5,Exactly as described. Very happy.,2025-08-13
+R00275,P0013,C0072,O000592,4,"Good product, minor issues only.",2025-10-28
+R00276,P0026,C0072,O000592,2,Stopped working properly after a few weeks.,2025-11-06
+R00277,P0003,C0139,O000598,5,"Excellent quality, worth the price.",2025-09-10
+R00278,P0010,C0126,O000600,2,Stopped working properly after a few weeks.,2025-07-01
+R00279,P0033,C0126,O000600,2,Quality below expectation.,2025-06-24

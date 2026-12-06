@@ -1,0 +1,74 @@
+﻿Warning: Could not access file: EPERM: operation not permitted, mkdir 'C:\Users\yasha\AppData\Roaming\mongodb'
+
+=== E1. countDocuments before ===
+customers = 200
+
+=== E2. insertOne -- add a new (synthetic) customer with one embedded address ===
+{
+  acknowledged: true,
+  insertedId: 'C0201'
+}
+
+=== E3. findOne -- read it back by _id ===
+{
+  _id: 'C0201',
+  full_name: 'Test Customer',
+  email: 'test.customer201@example.com',
+  tier: 'Regular',
+  signup_date: ISODate('2025-12-01T00:00:00.000Z'),
+  addresses: [
+    {
+      label: 'Home',
+      line1: '1 Demo Road',
+      city: 'Delhi',
+      state: 'Delhi',
+      pincode: '110001',
+      is_default: true
+    }
+  ]
+}
+
+=== E4. Schema validation -- an invalid insert (tier "Platinum", 5-digit pincode) must be REJECTED ===
+Rejected as expected: code 121 - 
+
+=== E5. Unique index -- duplicate email must be REJECTED ===
+Rejected as expected: code 11000 - 
+
+=== E6. updateOne -- upgrade tier and add a second embedded address with $push ===
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+{
+  _id: 'C0201',
+  tier: 'Silver',
+  addresses: [
+    {
+      label: 'Home'
+    },
+    {
+      label: 'Work'
+    }
+  ]
+}
+
+=== E7. insertMany -- two temporary products in one call, then deleteMany to clean up ===
+{
+  '0': 'P9001',
+  '1': 'P9002'
+}
+products with brand "Demo": 2
+{
+  acknowledged: true,
+  deletedCount: 2
+}
+
+=== E8. deleteOne -- remove the temporary customer; counts return to loaded values ===
+{
+  acknowledged: true,
+  deletedCount: 1
+}
+customers = 200 | products = 60

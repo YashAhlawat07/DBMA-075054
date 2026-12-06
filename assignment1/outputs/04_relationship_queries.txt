@@ -1,0 +1,155 @@
+﻿Warning: Could not access file: EPERM: operation not permitted, mkdir 'C:\Users\yasha\AppData\Roaming\mongodb'
+
+=== L1. Many-to-one $lookup -- order O000005 with its customer (name, tier, city) ===
+{
+  _id: 'O000005',
+  status: 'Delivered',
+  total_amount_inr: 12943,
+  customer: {
+    full_name: 'Meera Saxena',
+    tier: 'Regular'
+  },
+  ship_city: 'Kolkata'
+}
+
+=== L2. Many-to-many via embedded items -- revenue by product category (net of discount, Delivered orders only) ===
+{
+  _id: 'Electronics',
+  units: 179,
+  order_lines: 131,
+  revenue_inr: 544202.05
+}
+{
+  _id: 'Home & Kitchen',
+  units: 196,
+  order_lines: 140,
+  revenue_inr: 447930.35
+}
+{
+  _id: 'Sports',
+  units: 174,
+  order_lines: 132,
+  revenue_inr: 323518.15
+}
+{
+  _id: 'Fashion',
+  units: 206,
+  order_lines: 139,
+  revenue_inr: 291187.25
+}
+{
+  _id: 'Beauty',
+  units: 207,
+  order_lines: 146,
+  revenue_inr: 95929.05
+}
+{
+  _id: 'Books',
+  units: 198,
+  order_lines: 139,
+  revenue_inr: 93475.45
+}
+
+=== L3. One-to-many $lookup -- Gold customers with their order count and delivered spend (top 5 by spend) ===
+{
+  _id: 'C0087',
+  full_name: 'Saanvi Menon',
+  orders_n: 7,
+  delivered_spend_inr: 30083.6
+}
+{
+  _id: 'C0019',
+  full_name: 'Ishaan Reddy',
+  orders_n: 6,
+  delivered_spend_inr: 18507.45
+}
+{
+  _id: 'C0072',
+  full_name: 'Rohan Sharma',
+  orders_n: 3,
+  delivered_spend_inr: 17582.75
+}
+{
+  _id: 'C0151',
+  full_name: 'Karan Reddy',
+  orders_n: 2,
+  delivered_spend_inr: 7368.65
+}
+{
+  _id: 'C0176',
+  full_name: 'Arjun Nair',
+  orders_n: 3,
+  delivered_spend_inr: 5421.8
+}
+
+=== L4. Referenced reviews -- average rating per product, only products with >= 5 reviews (volume floor), top 5 ===
+{
+  _id: 'P0047',
+  reviews: 5,
+  name: 'Inkwell History of Trade',
+  category: 'Books',
+  avg_rating: 5
+}
+{
+  _id: 'P0029',
+  reviews: 5,
+  name: 'Inkwell Career Guide',
+  category: 'Books',
+  avg_rating: 4.8
+}
+{
+  _id: 'P0020',
+  reviews: 5,
+  name: 'Nestora Storage Jar Set',
+  category: 'Home & Kitchen',
+  avg_rating: 4.6
+}
+{
+  _id: 'P0024',
+  reviews: 5,
+  name: 'Kinetic Cricket Bat',
+  category: 'Sports',
+  avg_rating: 4.6
+}
+{
+  _id: 'P0060',
+  reviews: 5,
+  name: 'Fitora Cycling Helmet',
+  category: 'Sports',
+  avg_rating: 4.6
+}
+
+=== L5. Products never ordered (anti-join with $lookup on the multikey index) ===
+(empty list above means every product has at least one order)
+
+=== L6. Orders by status: count, revenue and share of all orders ===
+{
+  _id: 'Delivered',
+  orders: 431,
+  total_inr: 1801338.3,
+  share_pct: 71.8
+}
+{
+  _id: 'Cancelled',
+  orders: 55,
+  total_inr: 219113.95,
+  share_pct: 9.2
+}
+{
+  _id: 'Returned',
+  orders: 45,
+  total_inr: 193596.8,
+  share_pct: 7.5
+}
+{
+  _id: 'Shipped',
+  orders: 37,
+  total_inr: 166620.15,
+  share_pct: 6.2
+}
+{
+  _id: 'Placed',
+  orders: 32,
+  total_inr: 95607.35,
+  share_pct: 5.3
+}

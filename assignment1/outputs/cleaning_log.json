@@ -1,0 +1,812 @@
+{
+  "generated_utc": "2026-12-06T17:17:58+00:00",
+  "rows_before": {
+    "customers": 200,
+    "customer_addresses": 252,
+    "products": 60,
+    "product_specs": 120,
+    "orders": 600,
+    "order_items": 1143,
+    "reviews": 279
+  },
+  "documents_after": {
+    "customers": 200,
+    "products": 60,
+    "orders": 600,
+    "reviews": 279
+  },
+  "transformations_applied": {},
+  "checks_before": [
+    {
+      "id": "D1",
+      "category": "Duplicates",
+      "description": "Duplicate customer_id",
+      "affected": 0
+    },
+    {
+      "id": "D2",
+      "category": "Duplicates",
+      "description": "Duplicate customer email (case-insensitive)",
+      "affected": 0
+    },
+    {
+      "id": "D3",
+      "category": "Duplicates",
+      "description": "Duplicate product_id",
+      "affected": 0
+    },
+    {
+      "id": "D4",
+      "category": "Duplicates",
+      "description": "Duplicate sku",
+      "affected": 0
+    },
+    {
+      "id": "D5",
+      "category": "Duplicates",
+      "description": "Duplicate order_id",
+      "affected": 0
+    },
+    {
+      "id": "D6",
+      "category": "Duplicates",
+      "description": "Duplicate (order_id, line_no) item rows",
+      "affected": 0
+    },
+    {
+      "id": "D7",
+      "category": "Duplicates",
+      "description": "Same product repeated within one order",
+      "affected": 0
+    },
+    {
+      "id": "D8",
+      "category": "Duplicates",
+      "description": "Duplicate review_id",
+      "affected": 0
+    },
+    {
+      "id": "D9",
+      "category": "Duplicates",
+      "description": "More than one review per (order, product)",
+      "affected": 0
+    },
+    {
+      "id": "M-customers",
+      "category": "Missing values",
+      "description": "Empty values in required fields of customers",
+      "affected": 0
+    },
+    {
+      "id": "M-products",
+      "category": "Missing values",
+      "description": "Empty values in required fields of products",
+      "affected": 0
+    },
+    {
+      "id": "M-orders",
+      "category": "Missing values",
+      "description": "Empty values in required fields of orders",
+      "affected": 0
+    },
+    {
+      "id": "M-order_items",
+      "category": "Missing values",
+      "description": "Empty values in required fields of order_items",
+      "affected": 0
+    },
+    {
+      "id": "M-reviews",
+      "category": "Missing values",
+      "description": "Empty values in required fields of reviews",
+      "affected": 0
+    },
+    {
+      "id": "M-customer_addresses",
+      "category": "Missing values",
+      "description": "Empty values in required fields of customer_addresses",
+      "affected": 0
+    },
+    {
+      "id": "M-deliv",
+      "category": "Missing values",
+      "description": "delivered_date missing when status is Delivered/Returned, or present when it is not",
+      "affected": 0
+    },
+    {
+      "id": "T1",
+      "category": "Types",
+      "description": "Non-integer in stock_units / quantity / line_no / rating",
+      "affected": 0
+    },
+    {
+      "id": "T2",
+      "category": "Types",
+      "description": "Non-numeric in price/amount/discount/fee columns",
+      "affected": 0
+    },
+    {
+      "id": "T3",
+      "category": "Types",
+      "description": "is_active / is_default not in {true,false}",
+      "affected": 0
+    },
+    {
+      "id": "DT1",
+      "category": "Dates",
+      "description": "Unparseable / impossible calendar dates (ISO YYYY-MM-DD)",
+      "affected": 0
+    },
+    {
+      "id": "DT2",
+      "category": "Dates",
+      "description": "order_date outside FY 2025 (2025-01-01..2025-12-31)",
+      "affected": 0
+    },
+    {
+      "id": "S1",
+      "category": "Category variants",
+      "description": "category not exactly one of the 6 allowed values",
+      "affected": 0
+    },
+    {
+      "id": "S2",
+      "category": "Category variants",
+      "description": "order status not exactly an allowed value",
+      "affected": 0
+    },
+    {
+      "id": "S3",
+      "category": "Category variants",
+      "description": "payment_method / payment_status / tier not an allowed value",
+      "affected": 0
+    },
+    {
+      "id": "S4",
+      "category": "Category variants",
+      "description": "State name not in canonical list (orders + addresses)",
+      "affected": 0
+    },
+    {
+      "id": "S5",
+      "category": "Spelling",
+      "description": "Leading/trailing/double whitespace in any text field",
+      "affected": 0
+    },
+    {
+      "id": "S6",
+      "category": "Spelling",
+      "description": "product brand differs from first word of product_name",
+      "affected": 0
+    },
+    {
+      "id": "N1",
+      "category": "Numeric ranges",
+      "description": "price_inr <= 0 or stock_units < 0",
+      "affected": 0
+    },
+    {
+      "id": "N2",
+      "category": "Numeric ranges",
+      "description": "quantity outside 1..10",
+      "affected": 0
+    },
+    {
+      "id": "N3",
+      "category": "Numeric ranges",
+      "description": "discount_pct outside 0..50",
+      "affected": 0
+    },
+    {
+      "id": "N4",
+      "category": "Numeric ranges",
+      "description": "rating outside 1..5",
+      "affected": 0
+    },
+    {
+      "id": "N5",
+      "category": "Numeric ranges",
+      "description": "negative shipping fee / subtotal / total",
+      "affected": 0
+    },
+    {
+      "id": "P1",
+      "category": "Plausibility",
+      "description": "order_date earlier than customer's signup_date",
+      "affected": 0
+    },
+    {
+      "id": "P2",
+      "category": "Plausibility",
+      "description": "delivered_date before order_date or > 30 days after it",
+      "affected": 0
+    },
+    {
+      "id": "P3",
+      "category": "Plausibility",
+      "description": "review_date before the order's delivered_date",
+      "affected": 0
+    },
+    {
+      "id": "P4",
+      "category": "Plausibility",
+      "description": "customer signup_date after 2025-12-31 (future)",
+      "affected": 0
+    },
+    {
+      "id": "I1",
+      "category": "Identifiers",
+      "description": "Identifiers not matching their pattern (C####, P####, O######, R#####)",
+      "affected": 0
+    },
+    {
+      "id": "I2",
+      "category": "Identifiers",
+      "description": "Invalid email format",
+      "affected": 0
+    },
+    {
+      "id": "I3",
+      "category": "Identifiers",
+      "description": "Pincode not 6 digits",
+      "affected": 0
+    },
+    {
+      "id": "R1",
+      "category": "Broken references",
+      "description": "orders.customer_id has no customer",
+      "affected": 0
+    },
+    {
+      "id": "R2",
+      "category": "Broken references",
+      "description": "order_items.order_id has no order",
+      "affected": 0
+    },
+    {
+      "id": "R3",
+      "category": "Broken references",
+      "description": "order_items.product_id has no product",
+      "affected": 0
+    },
+    {
+      "id": "R4",
+      "category": "Broken references",
+      "description": "reviews reference a missing product / customer / order",
+      "affected": 0
+    },
+    {
+      "id": "R5",
+      "category": "Broken references",
+      "description": "addresses / specs reference a missing customer / product",
+      "affected": 0
+    },
+    {
+      "id": "R6",
+      "category": "Broken references",
+      "description": "orders with no item rows",
+      "affected": 0
+    },
+    {
+      "id": "U1",
+      "category": "Units / currency",
+      "description": "Monetary values (all *_inr, INR) with more than 2 decimals",
+      "affected": 0
+    },
+    {
+      "id": "U2",
+      "category": "Units / currency",
+      "description": "Single currency (INR) -- no currency column to conflict",
+      "affected": 0
+    },
+    {
+      "id": "B1",
+      "category": "Business rules",
+      "description": "line_total != quantity x unit_price x (1 - discount%) (to 0.01)",
+      "affected": 0
+    },
+    {
+      "id": "B2",
+      "category": "Business rules",
+      "description": "unit_price_inr != catalogue price_inr (no price history is kept)",
+      "affected": 0
+    },
+    {
+      "id": "B3",
+      "category": "Business rules",
+      "description": "order subtotal != sum of its line totals",
+      "affected": 0
+    },
+    {
+      "id": "B4",
+      "category": "Business rules",
+      "description": "total_amount != subtotal + shipping_fee",
+      "affected": 0
+    },
+    {
+      "id": "B5",
+      "category": "Business rules",
+      "description": "shipping fee rule broken (free if subtotal >= 999, else 49)",
+      "affected": 0
+    },
+    {
+      "id": "B6",
+      "category": "Business rules",
+      "description": "payment_status incompatible with order status",
+      "affected": 0
+    },
+    {
+      "id": "B7",
+      "category": "Business rules",
+      "description": "COD order marked Paid before delivery / prepaid order marked Pending after being Delivered",
+      "affected": 0
+    },
+    {
+      "id": "B8",
+      "category": "Business rules",
+      "description": "order shipping address not among the customer's saved addresses",
+      "affected": 0
+    },
+    {
+      "id": "B9",
+      "category": "Business rules",
+      "description": "review for an order that is not Delivered, by another customer, or for a product not in the order",
+      "affected": 0
+    },
+    {
+      "id": "B10",
+      "category": "Business rules",
+      "description": "customer without exactly one default address",
+      "affected": 0
+    }
+  ],
+  "checks_after": [
+    {
+      "id": "D1",
+      "category": "Duplicates",
+      "description": "Duplicate customer_id",
+      "affected": 0
+    },
+    {
+      "id": "D2",
+      "category": "Duplicates",
+      "description": "Duplicate customer email (case-insensitive)",
+      "affected": 0
+    },
+    {
+      "id": "D3",
+      "category": "Duplicates",
+      "description": "Duplicate product_id",
+      "affected": 0
+    },
+    {
+      "id": "D4",
+      "category": "Duplicates",
+      "description": "Duplicate sku",
+      "affected": 0
+    },
+    {
+      "id": "D5",
+      "category": "Duplicates",
+      "description": "Duplicate order_id",
+      "affected": 0
+    },
+    {
+      "id": "D6",
+      "category": "Duplicates",
+      "description": "Duplicate (order_id, line_no) item rows",
+      "affected": 0
+    },
+    {
+      "id": "D7",
+      "category": "Duplicates",
+      "description": "Same product repeated within one order",
+      "affected": 0
+    },
+    {
+      "id": "D8",
+      "category": "Duplicates",
+      "description": "Duplicate review_id",
+      "affected": 0
+    },
+    {
+      "id": "D9",
+      "category": "Duplicates",
+      "description": "More than one review per (order, product)",
+      "affected": 0
+    },
+    {
+      "id": "M-customers",
+      "category": "Missing values",
+      "description": "Empty values in required fields of customers",
+      "affected": 0
+    },
+    {
+      "id": "M-products",
+      "category": "Missing values",
+      "description": "Empty values in required fields of products",
+      "affected": 0
+    },
+    {
+      "id": "M-orders",
+      "category": "Missing values",
+      "description": "Empty values in required fields of orders",
+      "affected": 0
+    },
+    {
+      "id": "M-order_items",
+      "category": "Missing values",
+      "description": "Empty values in required fields of order_items",
+      "affected": 0
+    },
+    {
+      "id": "M-reviews",
+      "category": "Missing values",
+      "description": "Empty values in required fields of reviews",
+      "affected": 0
+    },
+    {
+      "id": "M-customer_addresses",
+      "category": "Missing values",
+      "description": "Empty values in required fields of customer_addresses",
+      "affected": 0
+    },
+    {
+      "id": "M-deliv",
+      "category": "Missing values",
+      "description": "delivered_date missing when status is Delivered/Returned, or present when it is not",
+      "affected": 0
+    },
+    {
+      "id": "T1",
+      "category": "Types",
+      "description": "Non-integer in stock_units / quantity / line_no / rating",
+      "affected": 0
+    },
+    {
+      "id": "T2",
+      "category": "Types",
+      "description": "Non-numeric in price/amount/discount/fee columns",
+      "affected": 0
+    },
+    {
+      "id": "T3",
+      "category": "Types",
+      "description": "is_active / is_default not in {true,false}",
+      "affected": 0
+    },
+    {
+      "id": "DT1",
+      "category": "Dates",
+      "description": "Unparseable / impossible calendar dates (ISO YYYY-MM-DD)",
+      "affected": 0
+    },
+    {
+      "id": "DT2",
+      "category": "Dates",
+      "description": "order_date outside FY 2025 (2025-01-01..2025-12-31)",
+      "affected": 0
+    },
+    {
+      "id": "S1",
+      "category": "Category variants",
+      "description": "category not exactly one of the 6 allowed values",
+      "affected": 0
+    },
+    {
+      "id": "S2",
+      "category": "Category variants",
+      "description": "order status not exactly an allowed value",
+      "affected": 0
+    },
+    {
+      "id": "S3",
+      "category": "Category variants",
+      "description": "payment_method / payment_status / tier not an allowed value",
+      "affected": 0
+    },
+    {
+      "id": "S4",
+      "category": "Category variants",
+      "description": "State name not in canonical list (orders + addresses)",
+      "affected": 0
+    },
+    {
+      "id": "S5",
+      "category": "Spelling",
+      "description": "Leading/trailing/double whitespace in any text field",
+      "affected": 0
+    },
+    {
+      "id": "S6",
+      "category": "Spelling",
+      "description": "product brand differs from first word of product_name",
+      "affected": 0
+    },
+    {
+      "id": "N1",
+      "category": "Numeric ranges",
+      "description": "price_inr <= 0 or stock_units < 0",
+      "affected": 0
+    },
+    {
+      "id": "N2",
+      "category": "Numeric ranges",
+      "description": "quantity outside 1..10",
+      "affected": 0
+    },
+    {
+      "id": "N3",
+      "category": "Numeric ranges",
+      "description": "discount_pct outside 0..50",
+      "affected": 0
+    },
+    {
+      "id": "N4",
+      "category": "Numeric ranges",
+      "description": "rating outside 1..5",
+      "affected": 0
+    },
+    {
+      "id": "N5",
+      "category": "Numeric ranges",
+      "description": "negative shipping fee / subtotal / total",
+      "affected": 0
+    },
+    {
+      "id": "P1",
+      "category": "Plausibility",
+      "description": "order_date earlier than customer's signup_date",
+      "affected": 0
+    },
+    {
+      "id": "P2",
+      "category": "Plausibility",
+      "description": "delivered_date before order_date or > 30 days after it",
+      "affected": 0
+    },
+    {
+      "id": "P3",
+      "category": "Plausibility",
+      "description": "review_date before the order's delivered_date",
+      "affected": 0
+    },
+    {
+      "id": "P4",
+      "category": "Plausibility",
+      "description": "customer signup_date after 2025-12-31 (future)",
+      "affected": 0
+    },
+    {
+      "id": "I1",
+      "category": "Identifiers",
+      "description": "Identifiers not matching their pattern (C####, P####, O######, R#####)",
+      "affected": 0
+    },
+    {
+      "id": "I2",
+      "category": "Identifiers",
+      "description": "Invalid email format",
+      "affected": 0
+    },
+    {
+      "id": "I3",
+      "category": "Identifiers",
+      "description": "Pincode not 6 digits",
+      "affected": 0
+    },
+    {
+      "id": "R1",
+      "category": "Broken references",
+      "description": "orders.customer_id has no customer",
+      "affected": 0
+    },
+    {
+      "id": "R2",
+      "category": "Broken references",
+      "description": "order_items.order_id has no order",
+      "affected": 0
+    },
+    {
+      "id": "R3",
+      "category": "Broken references",
+      "description": "order_items.product_id has no product",
+      "affected": 0
+    },
+    {
+      "id": "R4",
+      "category": "Broken references",
+      "description": "reviews reference a missing product / customer / order",
+      "affected": 0
+    },
+    {
+      "id": "R5",
+      "category": "Broken references",
+      "description": "addresses / specs reference a missing customer / product",
+      "affected": 0
+    },
+    {
+      "id": "R6",
+      "category": "Broken references",
+      "description": "orders with no item rows",
+      "affected": 0
+    },
+    {
+      "id": "U1",
+      "category": "Units / currency",
+      "description": "Monetary values (all *_inr, INR) with more than 2 decimals",
+      "affected": 0
+    },
+    {
+      "id": "U2",
+      "category": "Units / currency",
+      "description": "Single currency (INR) -- no currency column to conflict",
+      "affected": 0
+    },
+    {
+      "id": "B1",
+      "category": "Business rules",
+      "description": "line_total != quantity x unit_price x (1 - discount%) (to 0.01)",
+      "affected": 0
+    },
+    {
+      "id": "B2",
+      "category": "Business rules",
+      "description": "unit_price_inr != catalogue price_inr (no price history is kept)",
+      "affected": 0
+    },
+    {
+      "id": "B3",
+      "category": "Business rules",
+      "description": "order subtotal != sum of its line totals",
+      "affected": 0
+    },
+    {
+      "id": "B4",
+      "category": "Business rules",
+      "description": "total_amount != subtotal + shipping_fee",
+      "affected": 0
+    },
+    {
+      "id": "B5",
+      "category": "Business rules",
+      "description": "shipping fee rule broken (free if subtotal >= 999, else 49)",
+      "affected": 0
+    },
+    {
+      "id": "B6",
+      "category": "Business rules",
+      "description": "payment_status incompatible with order status",
+      "affected": 0
+    },
+    {
+      "id": "B7",
+      "category": "Business rules",
+      "description": "COD order marked Paid before delivery / prepaid order marked Pending after being Delivered",
+      "affected": 0
+    },
+    {
+      "id": "B8",
+      "category": "Business rules",
+      "description": "order shipping address not among the customer's saved addresses",
+      "affected": 0
+    },
+    {
+      "id": "B9",
+      "category": "Business rules",
+      "description": "review for an order that is not Delivered, by another customer, or for a product not in the order",
+      "affected": 0
+    },
+    {
+      "id": "B10",
+      "category": "Business rules",
+      "description": "customer without exactly one default address",
+      "affected": 0
+    }
+  ],
+  "outlier_investigation": {
+    "q1": 1031.3874999999998,
+    "q3": 5541.1875,
+    "upper_fence": 12305.89,
+    "n_above": 36,
+    "max": 44153.3,
+    "median": 2506.6,
+    "top5": [
+      {
+        "order_id": "O000295",
+        "total_inr": 44153.3,
+        "status": "Delivered",
+        "lines": [
+          [
+            "P0044",
+            1,
+            0
+          ],
+          [
+            "P0013",
+            2,
+            15
+          ],
+          [
+            "P0024",
+            4,
+            20
+          ],
+          [
+            "P0036",
+            1,
+            20
+          ]
+        ]
+      },
+      {
+        "order_id": "O000115",
+        "total_inr": 37914.15,
+        "status": "Delivered",
+        "lines": [
+          [
+            "P0001",
+            1,
+            0
+          ],
+          [
+            "P0044",
+            4,
+            0
+          ],
+          [
+            "P0020",
+            1,
+            15
+          ]
+        ]
+      },
+      {
+        "order_id": "O000224",
+        "total_inr": 28797.0,
+        "status": "Cancelled",
+        "lines": [
+          [
+            "P0013",
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "order_id": "O000121",
+        "total_inr": 25915.2,
+        "status": "Delivered",
+        "lines": [
+          [
+            "P0017",
+            2,
+            10
+          ],
+          [
+            "P0044",
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "order_id": "O000125",
+        "total_inr": 25396.0,
+        "status": "Delivered",
+        "lines": [
+          [
+            "P0044",
+            3,
+            0
+          ],
+          [
+            "P0057",
+            1,
+            0
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+product_id,sku,product_name,category,brand,price_inr,stock_units,listed_on,is_active
+P0001,SKU-0001,Voltra Earbuds,Electronics,Voltra,3299,307,2024-11-17,true
+P0002,SKU-0002,Nestora Pressure Cooker,Home & Kitchen,Nestora,2849,101,2023-05-30,true
+P0003,SKU-0003,Kurtique Cotton Kurta,Fashion,Kurtique,1849,237,2023-07-08,true
+P0004,SKU-0004,Petalia Face Wash,Beauty,Petalia,249,147,2023-03-15,true
+P0005,SKU-0005,Inkwell Business Analytics Primer,Books,Inkwell,749,32,2023-11-19,true
+P0006,SKU-0006,Fitora Yoga Mat,Sports,Fitora,1299,40,2023-10-12,true
+P0007,SKU-0007,Zenix Power Bank,Electronics,Zenix,2349,358,2024-02-16,true
+P0008,SKU-0008,Nestora Water Bottle,Home & Kitchen,Nestora,349,398,2023-02-18,true
+P0009,SKU-0009,Urbanweave Denim Jacket,Fashion,Urbanweave,1949,70,2023-03-10,true
+P0010,SKU-0010,Herbaya Moisturiser,Beauty,Herbaya,799,297,2023-11-16,true
+P0011,SKU-0011,Bluepage Indian Economy Notes,Books,Bluepage,399,270,2023-09-09,true
+P0012,SKU-0012,Kinetic Dumbbell Set,Sports,Kinetic,3749,159,2023-12-23,true
+P0013,SKU-0013,Voltra Smartwatch,Electronics,Voltra,9599,288,2024-10-10,true
+P0014,SKU-0014,Cookwise Mixer Grinder,Home & Kitchen,Cookwise,3149,160,2023-02-05,true
+P0015,SKU-0015,Kurtique Running Shoes,Fashion,Kurtique,4349,158,2023-08-12,true
+P0016,SKU-0016,Petalia Sunscreen,Beauty,Petalia,699,176,2023-08-20,true
+P0017,SKU-0017,Inkwell Novel: Monsoon Letters,Books,Inkwell,399,272,2024-01-02,true
+P0018,SKU-0018,Stridex Skipping Rope,Sports,Stridex,449,98,2023-02-26,true
+P0019,SKU-0019,Pixelon Bluetooth Speaker,Electronics,Pixelon,1349,10,2023-07-31,true
+P0020,SKU-0020,Nestora Storage Jar Set,Home & Kitchen,Nestora,1199,363,2024-02-19,true
+P0021,SKU-0021,Kurtique Backpack,Fashion,Kurtique,699,101,2024-03-25,true
+P0022,SKU-0022,Glowmark Hair Oil,Beauty,Glowmark,149,322,2024-10-26,true
+P0023,SKU-0023,Folio Cookbook: Home Tiffin,Books,Folio,699,70,2024-01-12,true
+P0024,SKU-0024,Kinetic Cricket Bat,Sports,Kinetic,5849,67,2024-10-31,true
+P0025,SKU-0025,Zenix USB Hub,Electronics,Zenix,1399,63,2024-06-27,true
+P0026,SKU-0026,Hearthly Non-stick Pan,Home & Kitchen,Hearthly,649,268,2023-12-20,true
+P0027,SKU-0027,Threadly Polo T-Shirt,Fashion,Threadly,899,96,2024-07-31,true
+P0028,SKU-0028,Glowmark Lip Balm,Beauty,Glowmark,299,324,2023-08-20,true
+P0029,SKU-0029,Inkwell Career Guide,Books,Inkwell,599,259,2023-10-28,true
+P0030,SKU-0030,Kinetic Football,Sports,Kinetic,449,373,2024-02-13,true
+P0031,SKU-0031,Voltra Webcam,Electronics,Voltra,3949,370,2024-09-11,true
+P0032,SKU-0032,Hearthly Cutlery Set,Home & Kitchen,Hearthly,1099,313,2024-10-20,true
+P0033,SKU-0033,Kurtique Leggings,Fashion,Kurtique,999,76,2024-03-20,true
+P0034,SKU-0034,Glowmark Shampoo,Beauty,Glowmark,549,362,2023-07-02,true
+P0035,SKU-0035,Inkwell Statistics Made Simple,Books,Inkwell,699,350,2024-07-14,true
+P0036,SKU-0036,Stridex Resistance Bands,Sports,Stridex,899,158,2023-06-01,true
+P0037,SKU-0037,Zenix Keyboard,Electronics,Zenix,3949,174,2024-01-07,true
+P0038,SKU-0038,Hearthly Bedsheet,Home & Kitchen,Hearthly,999,265,2024-10-12,true
+P0039,SKU-0039,Kurtique Sling Bag,Fashion,Kurtique,1699,15,2024-11-10,true
+P0040,SKU-0040,Herbaya Face Serum,Beauty,Herbaya,699,46,2023-03-26,true
+P0041,SKU-0041,Folio Short Stories Vol 1,Books,Folio,199,116,2023-03-16,true
+P0042,SKU-0042,Kinetic Badminton Racket,Sports,Kinetic,1849,248,2024-08-03,true
+P0043,SKU-0043,Zenix Mouse,Electronics,Zenix,949,171,2023-04-15,true
+P0044,SKU-0044,Nestora Air Fryer,Home & Kitchen,Nestora,8399,154,2024-03-17,true
+P0045,SKU-0045,Urbanweave Hoodie,Fashion,Urbanweave,1099,381,2024-03-29,true
+P0046,SKU-0046,Herbaya Body Lotion,Beauty,Herbaya,549,392,2023-03-30,true
+P0047,SKU-0047,Inkwell History of Trade,Books,Inkwell,549,102,2023-10-23,true
+P0048,SKU-0048,Stridex Gym Gloves,Sports,Stridex,449,38,2023-04-10,true
+P0049,SKU-0049,Zenix Tablet Stand,Electronics,Zenix,499,352,2023-12-17,true
+P0050,SKU-0050,Cookwise Kettle,Home & Kitchen,Cookwise,1699,361,2023-11-06,true
+P0051,SKU-0051,Threadly Chinos,Fashion,Threadly,1749,376,2024-02-13,true
+P0052,SKU-0052,Herbaya Kajal,Beauty,Herbaya,149,247,2023-08-05,true
+P0053,SKU-0053,Inkwell Poetry Collection,Books,Inkwell,249,269,2023-03-19,true
+P0054,SKU-0054,Fitora Shaker Bottle,Sports,Fitora,599,139,2023-04-05,true
+P0055,SKU-0055,Zenix Desk Lamp,Electronics,Zenix,1449,61,2023-08-16,true
+P0056,SKU-0056,Hearthly Lunch Box,Home & Kitchen,Hearthly,249,273,2024-09-18,true
+P0057,SKU-0057,Kurtique Scarf,Fashion,Kurtique,199,81,2024-06-14,true
+P0058,SKU-0058,Petalia Face Mask,Beauty,Petalia,599,261,2024-01-05,true
+P0059,SKU-0059,Inkwell Finance Basics,Books,Inkwell,649,85,2024-07-04,true
+P0060,SKU-0060,Fitora Cycling Helmet,Sports,Fitora,2499,140,2023-07-16,true

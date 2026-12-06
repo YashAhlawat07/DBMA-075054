@@ -1,0 +1,2 @@
+﻿Warning: Could not access file: EPERM: operation not permitted, mkdir 'C:\Users\yasha\AppData\Roaming\mongodb'
+exported 18 result groups to assignment1/outputs/mongo_results.json
