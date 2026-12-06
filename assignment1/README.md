@@ -1,56 +1,104 @@
 # Assignment 1 — MongoDB Basics & Data Preparation
 
-**Student:** Yash Ahlawat · FORE School of Management, PGDM (Big Data Analytics) · BDMA
-**Status:** Implemented and executed locally; see `../documentation/verification_register.md`. Deadline: TBC on LMS.
+**Student:** Yash Ahlawat · FORE School of Management · PGDM (Big Data Analytics) · BDMA  
+**Database:** d2c_store_a1  
+**Data:** Synthetic Indian D2C online retail dataset, FY 2025.
 
 ## 1. Business context
-A **synthetic** direct-to-consumer Indian online store (FY 2025). The data lets us demonstrate document modelling (embedding vs referencing), cleaning/validation and MongoDB query basics on realistic related entities.
 
-## 2. Data source / generation method
-Entirely **SYNTHETIC**. `scripts/01_generate_raw_data.py` (seed `20250101`) writes flat CSVs to `data/raw/`. Rules and assumptions are in the report (section 2). No real people, orders or brands are represented.
+This assignment uses a fictional Indian direct-to-consumer online store. It demonstrates MongoDB document modelling, embedded documents, references, data preparation, CRUD operations, filtering, indexes and aggregation.
 
-## 3. What one document represents
-`customers` (one customer + embedded addresses) · `products` (one catalogue item + embedded specs) · `orders` (one order + embedded payment, shipping, lines) · `reviews` (one review of one product in one delivered order).
+All records are synthetic. No real customers, orders or brands are represented.
 
-## 4. Data preparation
-`scripts/02_clean_validate.py` runs 50+ checks on raw data, applies cleaning/typing/restructuring, writes `data/cleaned/*.ndjson`, re-runs all checks, and writes `documentation/cleaning_log.md` + `outputs/cleaning_log.json`. `scripts/03_test_validators.py` proves the checks can detect defects. Result on this data: **0 defects found before and after** (reported as found; none injected).
+## 2. Dataset
 
-## 5. Database setup (PowerShell)
-Requirements: Python 3.12, `pip install pymongo matplotlib reportlab` (pymongo is only needed for later assignments; reports need matplotlib/reportlab), MongoDB Community Server 8.x and `mongosh`.
-```powershell
-# portable MongoDB used during development (not committed): tools\mongodb\...\bin\mongod.exe
-.\tools\mongodb\mongodb-win32-x86_64-windows-8.0.4\bin\mongod.exe --dbpath .mongo-data --bind_ip 127.0.0.1 --port 27017
-```
-No credentials are needed or committed; the database is local only. Database name: `d2c_store_a1`.
+The source dataset consists of seven CSV files in data/raw/:
 
-## 6. Import and query execution order
-One command from the repo root (with `mongod` running):
-```powershell
-powershell -ExecutionPolicy Bypass -File assignment1/run_all.ps1
-python assignment1/scripts/05_build_docs.py      # data dictionary, diagram, report (md + PDF)
-```
-Order: `01_generate_raw_data.py` → `02_clean_validate.py` → `03_test_validators.py` → `mongodb/01_setup_and_load.js` → `queries/02_crud_demo.js` → `queries/03_find_queries.js` → `queries/04_relationship_queries.js` → `queries/05_export_results.js` → `04_verify_outputs.py`.
+| File | Records |
+|---|---:|
+| customers.csv | 200 |
+| customer_addresses.csv | 252 |
+| products.csv | 60 |
+| product_specs.csv | 120 |
+| orders.csv | 600 |
+| order_items.csv | 1,143 |
+| reviews.csv | 279 |
 
-## 7. Expected outputs
-200 customers · 60 products · 600 orders (1,143 embedded lines) · 279 reviews; `verification_report.txt` ends with `RESULT 18/18 comparisons passed`. Captured mongosh outputs are in `outputs/*.txt`. (A harmless mongosh warning about `AppData\Roaming\mongodb` appears in sandboxed runs.)
+The raw CSVs are preserved as the original dataset. The final MongoDB model is represented by four prepared Extended JSON / NDJSON files in data/cleaned/.
+
+**Important:** the seven related CSVs cannot simply be imported separately and expected to become the four nested collections automatically. The prepared NDJSON files already contain the intended document structures and are the Compass import source for the existing model.
+
+## 3. MongoDB database and collections
+
+Database: d2c_store_a1
+
+| Collection | Documents | One document represents |
+|---|---:|---|
+| customers | 200 | One customer with embedded addresses |
+| products | 60 | One product with embedded specifications |
+| orders | 600 | One order with embedded payment, shipping and items |
+| reviews | 279 | One review with references to a customer, product and order |
+
+Addresses, specifications, payment, shipping and order items are embedded where they naturally belong. Reviews remain separate and reference the related records.
+
+See documentation/sample_documents.md, documentation/data_dictionary.md and documentation/cleaning_log.md.
+
+## 4. How to use this assignment in MongoDB Compass
+
+Follow the beginner-friendly [MongoDB Compass Workflow](documentation/compass_workflow.md).
+
+In summary:
+
+1. Start the local MongoDB Community Server and connect with Compass.
+2. Open or create d2c_store_a1.
+3. Import the four prepared NDJSON files into their matching collections, if the collections are not already populated.
+4. Confirm the expected counts: 200 customers, 60 products, 600 orders and 279 reviews.
+5. Inspect embedded documents and references.
+6. Demonstrate CRUD using temporary test records only.
+7. Use the Documents tab for filters, projections, sorting and counts.
+8. Use the Indexes tab to inspect or create indexes.
+9. Use the Aggregations tab to build and run aggregation pipelines.
+10. Capture genuine screenshots of the actions and outputs.
+
+**Do not re-import data into collections that are already populated.** The prepared documents have stable _id values and a repeat import may produce duplicate-key errors.
+
+## 5. Data cleaning and validation evidence
+
+The existing cleaning log records 57 checks across duplicates, missing values, types, dates, category variants, spelling, numeric ranges, plausibility, identifiers, references, units and business rules.
+
+The recorded result is zero defects before and after preparation. This is reported honestly; no defects were invented. The log also records the transformations and the decision to retain investigated high-value orders.
+
+The original preparation and validator evidence is retained in the repository. The Compass workflow does not independently reproduce all 57 cross-file checks; do not describe it as doing so.
+
+## 6. Existing implementation evidence
+
+The repository contains historical execution artefacts from the original implementation:
+
+- MongoDB setup, validation and load output.
+- CRUD demonstration output.
+- Find-query output.
+- Relationship-query output.
+- Exported MongoDB result groups.
+- Verification report showing 18/18 comparisons passed.
+- Data dictionary, sample documents, relationship diagram and report.
+
+These artefacts are preserved as evidence of the original executed implementation. The original automated workflow used Python and MongoDB Shell JavaScript. The student's preferred practical workflow is now Compass-first.
+
+## 7. Important requirement still to resolve
+
+The official Assignment 1 instructions explicitly request **runnable creation, insertion and query commands**, as well as outputs. Compass can perform many operations graphically, but screenshots and saved GUI pipelines may not satisfy a literal requirement for runnable commands.
+
+This Compass-first guide therefore improves practical accessibility but does **not yet prove** that the runnable-command requirement has been satisfied in the form expected by the lecturer. Confirm whether Compass-based saved pipelines and import steps are accepted, or whether a MongoDB command interface is required.
 
 ## 8. Limitations
-Synthetic, single year, no price history, no tax breakdown, templated review text, small review counts per product. See report section 8.
 
-## 9. File structure
-```
-assignment1/
-  data/raw/*.csv              preserved synthetic raw export (7 files)
-  data/cleaned/*.ndjson       MongoDB Extended JSON documents (4 collections)
-  scripts/                    generate, clean+validate, validator self-test, verify, build docs
-  mongodb/01_setup_and_load.js
-  queries/02..05_*.js
-  outputs/                    genuine captured outputs, cleaning log, verification report
-  diagrams/relationship_diagram.png
-  documentation/              data_dictionary, sample_documents, cleaning_log, domain, viva prep
-  reports/assignment1_report.{md,pdf}
-  run_all.ps1
-```
+- Synthetic data, not observations from a real retailer.
+- One calendar year (2025).
+- No historical product-price tracking.
+- No GST breakdown.
+- Review text is templated.
+- Review counts per product are relatively small.
 
-## 10. AI-use disclosure
-An AI assistant (Antigravity, Claude) was used for requirement research, the generator/cleaning/query scripts, debugging and drafting the report and viva notes. All scripts were executed and outputs captured from real runs; I am responsible for understanding and defending every result.
+## 9. AI-use disclosure
+
+AI assistance was used for research, planning, dataset preparation, MongoDB examples, documentation and debugging. The student is responsible for understanding the dataset, model, operations and results and must be able to explain and defend the submitted work.
