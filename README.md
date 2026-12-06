@@ -16,6 +16,3 @@ Deadlines: **TBC** on the LMS. Submission is via the LMS, not by pushing to GitH
 
 ## Technology
 MongoDB 8 (local Community Server) · mongosh · Python 3.12 · Git/GitHub. No credentials are stored; `.env` is git-ignored.
-
-## AI-use disclosure
-AI assistance (Antigravity / Claude) is used for research, planning, scripts, queries, documentation and debugging. All reported outputs come from executed scripts; the author is responsible for understanding and defending them.
