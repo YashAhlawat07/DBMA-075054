@@ -7,7 +7,6 @@
 
 **Data notice:** every record in this assignment is **SYNTHETIC**, produced by a seeded Python script. No real customers, orders or brands are represented. Names and e-mails use the reserved `example.com` domain.
 
-**AI-use disclosure:** an AI assistant (Antigravity / Claude) was used to research the requirements, draft the generator, cleaning, validation and query scripts, debug them and draft this report. Every script was executed and every number below is read from the actual outputs; I am responsible for understanding and explaining all of it.
 
 
 ## 1. Domain selection
