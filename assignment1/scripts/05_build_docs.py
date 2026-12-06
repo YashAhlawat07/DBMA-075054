@@ -183,7 +183,7 @@ BL = lambda items: B.append(("bullets", items))
 
 n = res
 H1("Assignment 1 — MongoDB Basics & Data Preparation")
-P_("**Course:** Big Data Management & Analytics (BDMA), FORE School of Management, PGDM — Big Data Analytics  \n**Student:** Yash Ahlawat (roll number: **[to be added]**)  \n**Repository:** https://github.com/YashAhlawat07/DBMS-Individual-Assignment-1 (folder `assignment1/`)  \n**Deadline:** TBC on the LMS (not assumed)")
+P_("**Course:** Big Data Management & Analytics (BDMA), FORE School of Management, PGDM — Big Data Analytics  \n**Student:** Yash Ahlawat (roll number: **075054**)  \n**Repository:** https://github.com/YashAhlawat07/DBMS-Individual-Assignment-1 (folder `assignment1/`)  \n**Deadline:** TBC on the LMS (not assumed)")
 P_("**Data notice:** every record in this assignment is **SYNTHETIC**, produced by a seeded Python script. No real customers, orders or brands are represented. Names and e-mails use the reserved `example.com` domain.")
 P_("**AI-use disclosure:** an AI assistant (Antigravity / Claude) was used to research the requirements, draft the generator, cleaning, validation and query scripts, debug them and draft this report. Every script was executed and every number below is read from the actual outputs; I am responsible for understanding and explaining all of it.")
 
@@ -345,5 +345,6 @@ def footer(c, d):
 SimpleDocTemplate(str(REP / "assignment1_report.pdf"), pagesize=A4, leftMargin=18 * mm, rightMargin=18 * mm, topMargin=16 * mm, bottomMargin=16 * mm,
                   title="BDMA Assignment 1 — MongoDB Basics & Data Preparation", author="Yash Ahlawat").build(story, onFirstPage=footer, onLaterPages=footer)
 print("built: data_dictionary.md, sample_documents.md, diagram, report md+pdf;", len(F), "dictionary rows")
+
 
 

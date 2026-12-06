@@ -1,7 +1,7 @@
 # Assignment 1 — MongoDB Basics & Data Preparation
 
 **Course:** Big Data Management & Analytics (BDMA), FORE School of Management, PGDM — Big Data Analytics  
-**Student:** Yash Ahlawat (roll number: **[to be added]**)  
+**Student:** Yash Ahlawat (roll number: **075054**)  
 **Repository:** https://github.com/YashAhlawat07/DBMS-Individual-Assignment-1 (folder `assignment1/`)  
 **Deadline:** TBC on the LMS (not assumed)
 
