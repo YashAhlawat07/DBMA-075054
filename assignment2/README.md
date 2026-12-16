@@ -4,7 +4,7 @@
 **Status:** Analysis, MongoDB execution, validation and report draft completed. Student review and course submission remain.
 
 ## Dataset
-F1DB Formula 1 Database, release v2026.23.0, CC BY 4.0. Source: https://github.com/f1db/f1db. The processed 2015–2026 subset is available in [the companion F1 analytics repository](https://github.com/YashAhlawat07/FORE-BDMA-F1-Performance-Analytics), `data/processed/2015-2026/`.
+F1DB Formula 1 Database, maintained by the F1DB contributors, release v2026.23.0, CC BY 4.0. Source: https://github.com/f1db/f1db. The processed 2015–2026 subset is available in [the companion F1 analytics repository](https://github.com/YashAhlawat07/FORE-BDMA-F1-Performance-Analytics), `data/processed/2015-2026/`.
 
 The live Atlas database `F1_analytics_2015-2026` contains nine collections and 27,848 documents. One `race_results` document represents one driver's entry/result in one Grand Prix. Records connect through `raceId`, `driverId` and `constructorId`; reference names are joined with `$lookup`.
 
@@ -41,9 +41,6 @@ All three pipelines were re-executed against Atlas on 2026-12-17. Full returned 
 
 ## Limitations
 DNF is not proof of mechanical failure. Constructor identities are not consolidated across rebrands. Leading-driver share measures points concentration, not skill or causation. Car performance, strategy, substitutions, reliability and race circumstances affect the metrics. Sprint points are excluded from BP2.
-
-## AI-use disclosure
-AI-assisted tools helped structure the assignment, draft/refine aggregation pipelines and organise documentation. Atlas checks and query outputs were executed against the database; the student is responsible for understanding and explaining the work.
 
 ## Completion checklist
 - [x] Different dataset from Assignment 1

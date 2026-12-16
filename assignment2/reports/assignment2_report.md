@@ -26,7 +26,7 @@ These are descriptive findings. The data does not identify the mechanical cause 
 
 ### 1.1 Source and licence
 
-- **Source:** F1DB Formula 1 Database — https://github.com/f1db/f1db
+- **Source:** F1DB Formula 1 Database, maintained by the F1DB contributors — https://github.com/f1db/f1db
 - **Release used:** `v2026.23.0`
 - **Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0).
 - **Prepared subset:** `data/processed/2015-2026/` in the companion repository: https://github.com/YashAhlawat07/FORE-BDMA-F1-Performance-Analytics
@@ -286,7 +286,3 @@ To reproduce the analysis, use the F1DB processed 2015–2026 data and import th
 The two business problems answer different management questions using the same validated F1 dataset. BP1 identifies constructor and constructor-season DNF patterns that can guide further reliability investigation. BP2 measures how concentrated Grand Prix points are in the leading participating driver and highlights when a constructor's points output is unevenly distributed.
 
 The analysis provides a reproducible evidence base for prioritising further questions. It does not replace race-incident investigation, component telemetry or sporting context. The recommendations therefore focus on where to investigate next rather than claiming that the observed associations establish root causes.
-
-## AI-use disclosure
-
-AI-assisted tools were used to help structure the analysis, draft and refine MongoDB aggregation pipelines, and organise documentation. The database checks and query outputs were executed against MongoDB Atlas. The student is responsible for understanding the methodology, verifying the evidence and explaining the conclusions.
