@@ -1,0 +1,183 @@
+{
+  "query_id": "BP2_Q1_leading_driver_points_share",
+  "collection": "race_results",
+  "pipeline": [
+    {
+      "$group": {
+        "_id": {
+          "year": "$year",
+          "constructorId": "$constructorId",
+          "driverId": "$driverId"
+        },
+        "driverPoints": {
+          "$sum": {
+            "$ifNull": [
+              "$points",
+              0
+            ]
+          }
+        },
+        "driverStarts": {
+          "$sum": {
+            "$cond": [
+              {
+                "$in": [
+                  "$positionText",
+                  [
+                    "DNS",
+                    "DNP"
+                  ]
+                ]
+              },
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    {
+      "$match": {
+        "driverStarts": {
+          "$gt": 0
+        }
+      }
+    },
+    {
+      "$sort": {
+        "_id.year": 1,
+        "_id.constructorId": 1,
+        "driverPoints": -1,
+        "_id.driverId": 1
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "year": "$_id.year",
+          "constructorId": "$_id.constructorId"
+        },
+        "teamPoints": {
+          "$sum": "$driverPoints"
+        },
+        "teamStarts": {
+          "$sum": "$driverStarts"
+        },
+        "driverCount": {
+          "$sum": 1
+        },
+        "leadingDriverId": {
+          "$first": "$_id.driverId"
+        },
+        "leadingDriverPoints": {
+          "$first": "$driverPoints"
+        },
+        "lowestDriverPoints": {
+          "$min": "$driverPoints"
+        },
+        "driverContributions": {
+          "$push": {
+            "driverId": "$_id.driverId",
+            "points": "$driverPoints",
+            "starts": "$driverStarts"
+          }
+        }
+      }
+    },
+    {
+      "$match": {
+        "teamStarts": {
+          "$gte": 30
+        },
+        "driverCount": {
+          "$gte": 2
+        }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "constructors",
+        "localField": "_id.constructorId",
+        "foreignField": "id",
+        "as": "constructor"
+      }
+    },
+    {
+      "$unwind": "$constructor"
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "year": "$_id.year",
+        "constructorId": "$_id.constructorId",
+        "constructorName": "$constructor.name",
+        "teamPoints": {
+          "$round": [
+            "$teamPoints",
+            1
+          ]
+        },
+        "teamStarts": 1,
+        "driverCount": 1,
+        "leadingDriverId": 1,
+        "leadingDriverPoints": {
+          "$round": [
+            "$leadingDriverPoints",
+            1
+          ]
+        },
+        "lowestDriverPoints": {
+          "$round": [
+            "$lowestDriverPoints",
+            1
+          ]
+        },
+        "leadingDriverSharePct": {
+          "$cond": [
+            {
+              "$gt": [
+                "$teamPoints",
+                0
+              ]
+            },
+            {
+              "$round": [
+                {
+                  "$multiply": [
+                    {
+                      "$divide": [
+                        "$leadingDriverPoints",
+                        "$teamPoints"
+                      ]
+                    },
+                    100
+                  ]
+                },
+                2
+              ]
+            },
+            null
+          ]
+        },
+        "pointsGap": {
+          "$round": [
+            {
+              "$subtract": [
+                "$leadingDriverPoints",
+                "$lowestDriverPoints"
+              ]
+            },
+            1
+          ]
+        },
+        "driverContributions": 1
+      }
+    },
+    {
+      "$sort": {
+        "year": 1,
+        "leadingDriverSharePct": -1
+      }
+    }
+  ]
+}

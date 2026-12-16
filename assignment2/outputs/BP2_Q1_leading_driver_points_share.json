@@ -1,0 +1,3230 @@
+{
+  "query_id": "BP2_Q1_leading_driver_points_share",
+  "database": "F1_analytics_2015-2026",
+  "collection": "race_results",
+  "executed_at": "2026-12-17",
+  "execution": "MongoDB Atlas read-only aggregation; excludes zero-start driver groups and uses driverId as deterministic tie-breaker",
+  "result_count": 122,
+  "results": [
+    {
+      "teamStarts": 37,
+      "driverCount": 2,
+      "leadingDriverId": "felipe-nasr",
+      "driverContributions": [
+        {
+          "driverId": "felipe-nasr",
+          "points": 27,
+          "starts": 18
+        },
+        {
+          "driverId": "marcus-ericsson",
+          "points": 9,
+          "starts": 19
+        }
+      ],
+      "year": 2015,
+      "constructorId": "sauber",
+      "constructorName": "Sauber",
+      "teamPoints": 36,
+      "leadingDriverPoints": 27,
+      "lowestDriverPoints": 9,
+      "leadingDriverSharePct": 75,
+      "pointsGap": 18
+    },
+    {
+      "teamStarts": 38,
+      "driverCount": 2,
+      "leadingDriverId": "max-verstappen",
+      "driverContributions": [
+        {
+          "driverId": "max-verstappen",
+          "points": 49,
+          "starts": 19
+        },
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 18,
+          "starts": 19
+        }
+      ],
+      "year": 2015,
+      "constructorId": "toro-rosso",
+      "constructorName": "Toro Rosso",
+      "teamPoints": 67,
+      "leadingDriverPoints": 49,
+      "lowestDriverPoints": 18,
+      "leadingDriverSharePct": 73.13,
+      "pointsGap": 31
+    },
+    {
+      "teamStarts": 38,
+      "driverCount": 2,
+      "leadingDriverId": "romain-grosjean",
+      "driverContributions": [
+        {
+          "driverId": "romain-grosjean",
+          "points": 51,
+          "starts": 19
+        },
+        {
+          "driverId": "pastor-maldonado",
+          "points": 27,
+          "starts": 19
+        }
+      ],
+      "year": 2015,
+      "constructorId": "lotus-f1",
+      "constructorName": "Lotus",
+      "teamPoints": 78,
+      "leadingDriverPoints": 51,
+      "lowestDriverPoints": 27,
+      "leadingDriverSharePct": 65.38,
+      "pointsGap": 24
+    },
+    {
+      "teamStarts": 38,
+      "driverCount": 2,
+      "leadingDriverId": "sebastian-vettel",
+      "driverContributions": [
+        {
+          "driverId": "sebastian-vettel",
+          "points": 278,
+          "starts": 19
+        },
+        {
+          "driverId": "kimi-raikkonen",
+          "points": 150,
+          "starts": 19
+        }
+      ],
+      "year": 2015,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 428,
+      "leadingDriverPoints": 278,
+      "lowestDriverPoints": 150,
+      "leadingDriverSharePct": 64.95,
+      "pointsGap": 128
+    },
+    {
+      "teamStarts": 36,
+      "driverCount": 2,
+      "leadingDriverId": "jenson-button",
+      "driverContributions": [
+        {
+          "driverId": "jenson-button",
+          "points": 16,
+          "starts": 18
+        },
+        {
+          "driverId": "fernando-alonso",
+          "points": 11,
+          "starts": 18
+        }
+      ],
+      "year": 2015,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 27,
+      "leadingDriverPoints": 16,
+      "lowestDriverPoints": 11,
+      "leadingDriverSharePct": 59.26,
+      "pointsGap": 5
+    },
+    {
+      "teamStarts": 37,
+      "driverCount": 2,
+      "leadingDriverId": "sergio-perez",
+      "driverContributions": [
+        {
+          "driverId": "sergio-perez",
+          "points": 78,
+          "starts": 19
+        },
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 58,
+          "starts": 18
+        }
+      ],
+      "year": 2015,
+      "constructorId": "force-india",
+      "constructorName": "Force India",
+      "teamPoints": 136,
+      "leadingDriverPoints": 78,
+      "lowestDriverPoints": 58,
+      "leadingDriverSharePct": 57.35,
+      "pointsGap": 20
+    },
+    {
+      "teamStarts": 38,
+      "driverCount": 2,
+      "leadingDriverId": "lewis-hamilton",
+      "driverContributions": [
+        {
+          "driverId": "lewis-hamilton",
+          "points": 381,
+          "starts": 19
+        },
+        {
+          "driverId": "nico-rosberg",
+          "points": 322,
+          "starts": 19
+        }
+      ],
+      "year": 2015,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 703,
+      "leadingDriverPoints": 381,
+      "lowestDriverPoints": 322,
+      "leadingDriverSharePct": 54.2,
+      "pointsGap": 59
+    },
+    {
+      "teamStarts": 37,
+      "driverCount": 2,
+      "leadingDriverId": "valtteri-bottas",
+      "driverContributions": [
+        {
+          "driverId": "valtteri-bottas",
+          "points": 136,
+          "starts": 18
+        },
+        {
+          "driverId": "felipe-massa",
+          "points": 121,
+          "starts": 19
+        }
+      ],
+      "year": 2015,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 257,
+      "leadingDriverPoints": 136,
+      "lowestDriverPoints": 121,
+      "leadingDriverSharePct": 52.92,
+      "pointsGap": 15
+    },
+    {
+      "teamStarts": 37,
+      "driverCount": 2,
+      "leadingDriverId": "daniil-kvyat",
+      "driverContributions": [
+        {
+          "driverId": "daniil-kvyat",
+          "points": 95,
+          "starts": 18
+        },
+        {
+          "driverId": "daniel-ricciardo",
+          "points": 92,
+          "starts": 19
+        }
+      ],
+      "year": 2015,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 187,
+      "leadingDriverPoints": 95,
+      "lowestDriverPoints": 92,
+      "leadingDriverSharePct": 50.8,
+      "pointsGap": 3
+    },
+    {
+      "teamStarts": 35,
+      "driverCount": 3,
+      "leadingDriverId": "alexander-rossi",
+      "driverContributions": [
+        {
+          "driverId": "alexander-rossi",
+          "points": 0,
+          "starts": 5
+        },
+        {
+          "driverId": "roberto-merhi",
+          "points": 0,
+          "starts": 13
+        },
+        {
+          "driverId": "will-stevens",
+          "points": 0,
+          "starts": 17
+        }
+      ],
+      "year": 2015,
+      "constructorId": "marussia",
+      "constructorName": "Marussia",
+      "teamPoints": 0,
+      "leadingDriverPoints": 0,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": null,
+      "pointsGap": 0
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "felipe-nasr",
+      "driverContributions": [
+        {
+          "driverId": "felipe-nasr",
+          "points": 2,
+          "starts": 21
+        },
+        {
+          "driverId": "marcus-ericsson",
+          "points": 0,
+          "starts": 21
+        }
+      ],
+      "year": 2016,
+      "constructorId": "sauber",
+      "constructorName": "Sauber",
+      "teamPoints": 2,
+      "leadingDriverPoints": 2,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 100,
+      "pointsGap": 2
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 3,
+      "leadingDriverId": "pascal-wehrlein",
+      "driverContributions": [
+        {
+          "driverId": "pascal-wehrlein",
+          "points": 1,
+          "starts": 21
+        },
+        {
+          "driverId": "esteban-ocon",
+          "points": 0,
+          "starts": 9
+        },
+        {
+          "driverId": "rio-haryanto",
+          "points": 0,
+          "starts": 12
+        }
+      ],
+      "year": 2016,
+      "constructorId": "manor",
+      "constructorName": "Manor",
+      "teamPoints": 1,
+      "leadingDriverPoints": 1,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 100,
+      "pointsGap": 1
+    },
+    {
+      "teamStarts": 40,
+      "driverCount": 2,
+      "leadingDriverId": "romain-grosjean",
+      "driverContributions": [
+        {
+          "driverId": "romain-grosjean",
+          "points": 29,
+          "starts": 19
+        },
+        {
+          "driverId": "esteban-gutierrez",
+          "points": 0,
+          "starts": 21
+        }
+      ],
+      "year": 2016,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 29,
+      "leadingDriverPoints": 29,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 100,
+      "pointsGap": 29
+    },
+    {
+      "teamStarts": 41,
+      "driverCount": 2,
+      "leadingDriverId": "kevin-magnussen",
+      "driverContributions": [
+        {
+          "driverId": "kevin-magnussen",
+          "points": 7,
+          "starts": 21
+        },
+        {
+          "driverId": "jolyon-palmer",
+          "points": 1,
+          "starts": 20
+        }
+      ],
+      "year": 2016,
+      "constructorId": "renault",
+      "constructorName": "Renault",
+      "teamPoints": 8,
+      "leadingDriverPoints": 7,
+      "lowestDriverPoints": 1,
+      "leadingDriverSharePct": 87.5,
+      "pointsGap": 6
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 3,
+      "leadingDriverId": "carlos-sainz-jr",
+      "driverContributions": [
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 46,
+          "starts": 21
+        },
+        {
+          "driverId": "max-verstappen",
+          "points": 13,
+          "starts": 4
+        },
+        {
+          "driverId": "daniil-kvyat",
+          "points": 4,
+          "starts": 17
+        }
+      ],
+      "year": 2016,
+      "constructorId": "toro-rosso",
+      "constructorName": "Toro Rosso",
+      "teamPoints": 63,
+      "leadingDriverPoints": 46,
+      "lowestDriverPoints": 4,
+      "leadingDriverSharePct": 73.02,
+      "pointsGap": 42
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 3,
+      "leadingDriverId": "fernando-alonso",
+      "driverContributions": [
+        {
+          "driverId": "fernando-alonso",
+          "points": 54,
+          "starts": 20
+        },
+        {
+          "driverId": "jenson-button",
+          "points": 21,
+          "starts": 21
+        },
+        {
+          "driverId": "stoffel-vandoorne",
+          "points": 1,
+          "starts": 1
+        }
+      ],
+      "year": 2016,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 76,
+      "leadingDriverPoints": 54,
+      "lowestDriverPoints": 1,
+      "leadingDriverSharePct": 71.05,
+      "pointsGap": 53
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "valtteri-bottas",
+      "driverContributions": [
+        {
+          "driverId": "valtteri-bottas",
+          "points": 85,
+          "starts": 21
+        },
+        {
+          "driverId": "felipe-massa",
+          "points": 53,
+          "starts": 21
+        }
+      ],
+      "year": 2016,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 138,
+      "leadingDriverPoints": 85,
+      "lowestDriverPoints": 53,
+      "leadingDriverSharePct": 61.59,
+      "pointsGap": 32
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "sergio-perez",
+      "driverContributions": [
+        {
+          "driverId": "sergio-perez",
+          "points": 101,
+          "starts": 21
+        },
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 72,
+          "starts": 21
+        }
+      ],
+      "year": 2016,
+      "constructorId": "force-india",
+      "constructorName": "Force India",
+      "teamPoints": 173,
+      "leadingDriverPoints": 101,
+      "lowestDriverPoints": 72,
+      "leadingDriverSharePct": 58.38,
+      "pointsGap": 29
+    },
+    {
+      "teamStarts": 41,
+      "driverCount": 3,
+      "leadingDriverId": "daniel-ricciardo",
+      "driverContributions": [
+        {
+          "driverId": "daniel-ricciardo",
+          "points": 256,
+          "starts": 21
+        },
+        {
+          "driverId": "max-verstappen",
+          "points": 191,
+          "starts": 17
+        },
+        {
+          "driverId": "daniil-kvyat",
+          "points": 21,
+          "starts": 3
+        }
+      ],
+      "year": 2016,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 468,
+      "leadingDriverPoints": 256,
+      "lowestDriverPoints": 21,
+      "leadingDriverSharePct": 54.7,
+      "pointsGap": 235
+    },
+    {
+      "teamStarts": 41,
+      "driverCount": 2,
+      "leadingDriverId": "sebastian-vettel",
+      "driverContributions": [
+        {
+          "driverId": "sebastian-vettel",
+          "points": 212,
+          "starts": 20
+        },
+        {
+          "driverId": "kimi-raikkonen",
+          "points": 186,
+          "starts": 21
+        }
+      ],
+      "year": 2016,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 398,
+      "leadingDriverPoints": 212,
+      "lowestDriverPoints": 186,
+      "leadingDriverSharePct": 53.27,
+      "pointsGap": 26
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "nico-rosberg",
+      "driverContributions": [
+        {
+          "driverId": "nico-rosberg",
+          "points": 385,
+          "starts": 21
+        },
+        {
+          "driverId": "lewis-hamilton",
+          "points": 380,
+          "starts": 21
+        }
+      ],
+      "year": 2016,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 765,
+      "leadingDriverPoints": 385,
+      "lowestDriverPoints": 380,
+      "leadingDriverSharePct": 50.33,
+      "pointsGap": 5
+    },
+    {
+      "teamStarts": 40,
+      "driverCount": 3,
+      "leadingDriverId": "pascal-wehrlein",
+      "driverContributions": [
+        {
+          "driverId": "pascal-wehrlein",
+          "points": 5,
+          "starts": 18
+        },
+        {
+          "driverId": "antonio-giovinazzi",
+          "points": 0,
+          "starts": 2
+        },
+        {
+          "driverId": "marcus-ericsson",
+          "points": 0,
+          "starts": 20
+        }
+      ],
+      "year": 2017,
+      "constructorId": "sauber",
+      "constructorName": "Sauber",
+      "teamPoints": 5,
+      "leadingDriverPoints": 5,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 100,
+      "pointsGap": 5
+    },
+    {
+      "teamStarts": 40,
+      "driverCount": 4,
+      "leadingDriverId": "carlos-sainz-jr",
+      "driverContributions": [
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 48,
+          "starts": 16
+        },
+        {
+          "driverId": "daniil-kvyat",
+          "points": 5,
+          "starts": 15
+        },
+        {
+          "driverId": "brendon-hartley",
+          "points": 0,
+          "starts": 4
+        },
+        {
+          "driverId": "pierre-gasly",
+          "points": 0,
+          "starts": 5
+        }
+      ],
+      "year": 2017,
+      "constructorId": "toro-rosso",
+      "constructorName": "Toro Rosso",
+      "teamPoints": 53,
+      "leadingDriverPoints": 48,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 90.57,
+      "pointsGap": 48
+    },
+    {
+      "teamStarts": 39,
+      "driverCount": 3,
+      "leadingDriverId": "nico-hulkenberg",
+      "driverContributions": [
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 43,
+          "starts": 20
+        },
+        {
+          "driverId": "jolyon-palmer",
+          "points": 8,
+          "starts": 15
+        },
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 6,
+          "starts": 4
+        }
+      ],
+      "year": 2017,
+      "constructorId": "renault",
+      "constructorName": "Renault",
+      "teamPoints": 57,
+      "leadingDriverPoints": 43,
+      "lowestDriverPoints": 6,
+      "leadingDriverSharePct": 75.44,
+      "pointsGap": 37
+    },
+    {
+      "teamStarts": 39,
+      "driverCount": 2,
+      "leadingDriverId": "sebastian-vettel",
+      "driverContributions": [
+        {
+          "driverId": "sebastian-vettel",
+          "points": 317,
+          "starts": 20
+        },
+        {
+          "driverId": "kimi-raikkonen",
+          "points": 205,
+          "starts": 19
+        }
+      ],
+      "year": 2017,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 522,
+      "leadingDriverPoints": 317,
+      "lowestDriverPoints": 205,
+      "leadingDriverSharePct": 60.73,
+      "pointsGap": 112
+    },
+    {
+      "teamStarts": 40,
+      "driverCount": 2,
+      "leadingDriverId": "romain-grosjean",
+      "driverContributions": [
+        {
+          "driverId": "romain-grosjean",
+          "points": 28,
+          "starts": 20
+        },
+        {
+          "driverId": "kevin-magnussen",
+          "points": 19,
+          "starts": 20
+        }
+      ],
+      "year": 2017,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 47,
+      "leadingDriverPoints": 28,
+      "lowestDriverPoints": 19,
+      "leadingDriverSharePct": 59.57,
+      "pointsGap": 9
+    },
+    {
+      "teamStarts": 38,
+      "driverCount": 3,
+      "leadingDriverId": "fernando-alonso",
+      "driverContributions": [
+        {
+          "driverId": "fernando-alonso",
+          "points": 17,
+          "starts": 18
+        },
+        {
+          "driverId": "stoffel-vandoorne",
+          "points": 13,
+          "starts": 19
+        },
+        {
+          "driverId": "jenson-button",
+          "points": 0,
+          "starts": 1
+        }
+      ],
+      "year": 2017,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 30,
+      "leadingDriverPoints": 17,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 56.67,
+      "pointsGap": 17
+    },
+    {
+      "teamStarts": 40,
+      "driverCount": 2,
+      "leadingDriverId": "daniel-ricciardo",
+      "driverContributions": [
+        {
+          "driverId": "daniel-ricciardo",
+          "points": 200,
+          "starts": 20
+        },
+        {
+          "driverId": "max-verstappen",
+          "points": 168,
+          "starts": 20
+        }
+      ],
+      "year": 2017,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 368,
+      "leadingDriverPoints": 200,
+      "lowestDriverPoints": 168,
+      "leadingDriverSharePct": 54.35,
+      "pointsGap": 32
+    },
+    {
+      "teamStarts": 40,
+      "driverCount": 2,
+      "leadingDriverId": "lewis-hamilton",
+      "driverContributions": [
+        {
+          "driverId": "lewis-hamilton",
+          "points": 363,
+          "starts": 20
+        },
+        {
+          "driverId": "valtteri-bottas",
+          "points": 305,
+          "starts": 20
+        }
+      ],
+      "year": 2017,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 668,
+      "leadingDriverPoints": 363,
+      "lowestDriverPoints": 305,
+      "leadingDriverSharePct": 54.34,
+      "pointsGap": 58
+    },
+    {
+      "teamStarts": 40,
+      "driverCount": 2,
+      "leadingDriverId": "sergio-perez",
+      "driverContributions": [
+        {
+          "driverId": "sergio-perez",
+          "points": 100,
+          "starts": 20
+        },
+        {
+          "driverId": "esteban-ocon",
+          "points": 87,
+          "starts": 20
+        }
+      ],
+      "year": 2017,
+      "constructorId": "force-india",
+      "constructorName": "Force India",
+      "teamPoints": 187,
+      "leadingDriverPoints": 100,
+      "lowestDriverPoints": 87,
+      "leadingDriverSharePct": 53.48,
+      "pointsGap": 13
+    },
+    {
+      "teamStarts": 40,
+      "driverCount": 3,
+      "leadingDriverId": "felipe-massa",
+      "driverContributions": [
+        {
+          "driverId": "felipe-massa",
+          "points": 43,
+          "starts": 19
+        },
+        {
+          "driverId": "lance-stroll",
+          "points": 40,
+          "starts": 20
+        },
+        {
+          "driverId": "paul-di-resta",
+          "points": 0,
+          "starts": 1
+        }
+      ],
+      "year": 2017,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 83,
+      "leadingDriverPoints": 43,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 51.81,
+      "pointsGap": 43
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "pierre-gasly",
+      "driverContributions": [
+        {
+          "driverId": "pierre-gasly",
+          "points": 29,
+          "starts": 21
+        },
+        {
+          "driverId": "brendon-hartley",
+          "points": 4,
+          "starts": 21
+        }
+      ],
+      "year": 2018,
+      "constructorId": "toro-rosso",
+      "constructorName": "Toro Rosso",
+      "teamPoints": 33,
+      "leadingDriverPoints": 29,
+      "lowestDriverPoints": 4,
+      "leadingDriverSharePct": 87.88,
+      "pointsGap": 25
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "lance-stroll",
+      "driverContributions": [
+        {
+          "driverId": "lance-stroll",
+          "points": 6,
+          "starts": 21
+        },
+        {
+          "driverId": "sergey-sirotkin",
+          "points": 1,
+          "starts": 21
+        }
+      ],
+      "year": 2018,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 7,
+      "leadingDriverPoints": 6,
+      "lowestDriverPoints": 1,
+      "leadingDriverSharePct": 85.71,
+      "pointsGap": 5
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "charles-leclerc",
+      "driverContributions": [
+        {
+          "driverId": "charles-leclerc",
+          "points": 39,
+          "starts": 21
+        },
+        {
+          "driverId": "marcus-ericsson",
+          "points": 9,
+          "starts": 21
+        }
+      ],
+      "year": 2018,
+      "constructorId": "sauber",
+      "constructorName": "Sauber",
+      "teamPoints": 48,
+      "leadingDriverPoints": 39,
+      "lowestDriverPoints": 9,
+      "leadingDriverSharePct": 81.25,
+      "pointsGap": 30
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "fernando-alonso",
+      "driverContributions": [
+        {
+          "driverId": "fernando-alonso",
+          "points": 50,
+          "starts": 21
+        },
+        {
+          "driverId": "stoffel-vandoorne",
+          "points": 12,
+          "starts": 21
+        }
+      ],
+      "year": 2018,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 62,
+      "leadingDriverPoints": 50,
+      "lowestDriverPoints": 12,
+      "leadingDriverSharePct": 80.65,
+      "pointsGap": 38
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "lewis-hamilton",
+      "driverContributions": [
+        {
+          "driverId": "lewis-hamilton",
+          "points": 408,
+          "starts": 21
+        },
+        {
+          "driverId": "valtteri-bottas",
+          "points": 247,
+          "starts": 21
+        }
+      ],
+      "year": 2018,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 655,
+      "leadingDriverPoints": 408,
+      "lowestDriverPoints": 247,
+      "leadingDriverSharePct": 62.29,
+      "pointsGap": 161
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "kevin-magnussen",
+      "driverContributions": [
+        {
+          "driverId": "kevin-magnussen",
+          "points": 56,
+          "starts": 21
+        },
+        {
+          "driverId": "romain-grosjean",
+          "points": 37,
+          "starts": 21
+        }
+      ],
+      "year": 2018,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 93,
+      "leadingDriverPoints": 56,
+      "lowestDriverPoints": 37,
+      "leadingDriverSharePct": 60.22,
+      "pointsGap": 19
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "max-verstappen",
+      "driverContributions": [
+        {
+          "driverId": "max-verstappen",
+          "points": 249,
+          "starts": 21
+        },
+        {
+          "driverId": "daniel-ricciardo",
+          "points": 170,
+          "starts": 21
+        }
+      ],
+      "year": 2018,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 419,
+      "leadingDriverPoints": 249,
+      "lowestDriverPoints": 170,
+      "leadingDriverSharePct": 59.43,
+      "pointsGap": 79
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "nico-hulkenberg",
+      "driverContributions": [
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 69,
+          "starts": 21
+        },
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 53,
+          "starts": 21
+        }
+      ],
+      "year": 2018,
+      "constructorId": "renault",
+      "constructorName": "Renault",
+      "teamPoints": 122,
+      "leadingDriverPoints": 69,
+      "lowestDriverPoints": 53,
+      "leadingDriverSharePct": 56.56,
+      "pointsGap": 16
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "sebastian-vettel",
+      "driverContributions": [
+        {
+          "driverId": "sebastian-vettel",
+          "points": 320,
+          "starts": 21
+        },
+        {
+          "driverId": "kimi-raikkonen",
+          "points": 251,
+          "starts": 21
+        }
+      ],
+      "year": 2018,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 571,
+      "leadingDriverPoints": 320,
+      "lowestDriverPoints": 251,
+      "leadingDriverSharePct": 56.04,
+      "pointsGap": 69
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "sergio-perez",
+      "driverContributions": [
+        {
+          "driverId": "sergio-perez",
+          "points": 62,
+          "starts": 21
+        },
+        {
+          "driverId": "esteban-ocon",
+          "points": 49,
+          "starts": 21
+        }
+      ],
+      "year": 2018,
+      "constructorId": "force-india",
+      "constructorName": "Force India",
+      "teamPoints": 111,
+      "leadingDriverPoints": 62,
+      "lowestDriverPoints": 49,
+      "leadingDriverSharePct": 55.86,
+      "pointsGap": 13
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "robert-kubica",
+      "driverContributions": [
+        {
+          "driverId": "robert-kubica",
+          "points": 1,
+          "starts": 21
+        },
+        {
+          "driverId": "george-russell",
+          "points": 0,
+          "starts": 21
+        }
+      ],
+      "year": 2019,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 1,
+      "leadingDriverPoints": 1,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 100,
+      "pointsGap": 1
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "kimi-raikkonen",
+      "driverContributions": [
+        {
+          "driverId": "kimi-raikkonen",
+          "points": 43,
+          "starts": 21
+        },
+        {
+          "driverId": "antonio-giovinazzi",
+          "points": 14,
+          "starts": 21
+        }
+      ],
+      "year": 2019,
+      "constructorId": "alfa-romeo",
+      "constructorName": "Alfa Romeo",
+      "teamPoints": 57,
+      "leadingDriverPoints": 43,
+      "lowestDriverPoints": 14,
+      "leadingDriverSharePct": 75.44,
+      "pointsGap": 29
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "kevin-magnussen",
+      "driverContributions": [
+        {
+          "driverId": "kevin-magnussen",
+          "points": 20,
+          "starts": 21
+        },
+        {
+          "driverId": "romain-grosjean",
+          "points": 8,
+          "starts": 21
+        }
+      ],
+      "year": 2019,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 28,
+      "leadingDriverPoints": 20,
+      "lowestDriverPoints": 8,
+      "leadingDriverSharePct": 71.43,
+      "pointsGap": 12
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "sergio-perez",
+      "driverContributions": [
+        {
+          "driverId": "sergio-perez",
+          "points": 52,
+          "starts": 21
+        },
+        {
+          "driverId": "lance-stroll",
+          "points": 21,
+          "starts": 21
+        }
+      ],
+      "year": 2019,
+      "constructorId": "racing-point",
+      "constructorName": "Racing Point",
+      "teamPoints": 73,
+      "leadingDriverPoints": 52,
+      "lowestDriverPoints": 21,
+      "leadingDriverSharePct": 71.23,
+      "pointsGap": 31
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 3,
+      "leadingDriverId": "max-verstappen",
+      "driverContributions": [
+        {
+          "driverId": "max-verstappen",
+          "points": 278,
+          "starts": 21
+        },
+        {
+          "driverId": "alexander-albon",
+          "points": 76,
+          "starts": 9
+        },
+        {
+          "driverId": "pierre-gasly",
+          "points": 63,
+          "starts": 12
+        }
+      ],
+      "year": 2019,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 417,
+      "leadingDriverPoints": 278,
+      "lowestDriverPoints": 63,
+      "leadingDriverSharePct": 66.67,
+      "pointsGap": 215
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "carlos-sainz-jr",
+      "driverContributions": [
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 96,
+          "starts": 21
+        },
+        {
+          "driverId": "lando-norris",
+          "points": 49,
+          "starts": 21
+        }
+      ],
+      "year": 2019,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 145,
+      "leadingDriverPoints": 96,
+      "lowestDriverPoints": 49,
+      "leadingDriverSharePct": 66.21,
+      "pointsGap": 47
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "daniel-ricciardo",
+      "driverContributions": [
+        {
+          "driverId": "daniel-ricciardo",
+          "points": 54,
+          "starts": 21
+        },
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 37,
+          "starts": 21
+        }
+      ],
+      "year": 2019,
+      "constructorId": "renault",
+      "constructorName": "Renault",
+      "teamPoints": 91,
+      "leadingDriverPoints": 54,
+      "lowestDriverPoints": 37,
+      "leadingDriverSharePct": 59.34,
+      "pointsGap": 17
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "lewis-hamilton",
+      "driverContributions": [
+        {
+          "driverId": "lewis-hamilton",
+          "points": 413,
+          "starts": 21
+        },
+        {
+          "driverId": "valtteri-bottas",
+          "points": 326,
+          "starts": 21
+        }
+      ],
+      "year": 2019,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 739,
+      "leadingDriverPoints": 413,
+      "lowestDriverPoints": 326,
+      "leadingDriverSharePct": 55.89,
+      "pointsGap": 87
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "charles-leclerc",
+      "driverContributions": [
+        {
+          "driverId": "charles-leclerc",
+          "points": 264,
+          "starts": 21
+        },
+        {
+          "driverId": "sebastian-vettel",
+          "points": 240,
+          "starts": 21
+        }
+      ],
+      "year": 2019,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 504,
+      "leadingDriverPoints": 264,
+      "lowestDriverPoints": 240,
+      "leadingDriverSharePct": 52.38,
+      "pointsGap": 24
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 3,
+      "leadingDriverId": "daniil-kvyat",
+      "driverContributions": [
+        {
+          "driverId": "daniil-kvyat",
+          "points": 37,
+          "starts": 21
+        },
+        {
+          "driverId": "pierre-gasly",
+          "points": 32,
+          "starts": 9
+        },
+        {
+          "driverId": "alexander-albon",
+          "points": 16,
+          "starts": 12
+        }
+      ],
+      "year": 2019,
+      "constructorId": "toro-rosso",
+      "constructorName": "Toro Rosso",
+      "teamPoints": 85,
+      "leadingDriverPoints": 37,
+      "lowestDriverPoints": 16,
+      "leadingDriverSharePct": 43.53,
+      "pointsGap": 21
+    },
+    {
+      "teamStarts": 34,
+      "driverCount": 2,
+      "leadingDriverId": "charles-leclerc",
+      "driverContributions": [
+        {
+          "driverId": "charles-leclerc",
+          "points": 98,
+          "starts": 17
+        },
+        {
+          "driverId": "sebastian-vettel",
+          "points": 33,
+          "starts": 17
+        }
+      ],
+      "year": 2020,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 131,
+      "leadingDriverPoints": 98,
+      "lowestDriverPoints": 33,
+      "leadingDriverSharePct": 74.81,
+      "pointsGap": 65
+    },
+    {
+      "teamStarts": 34,
+      "driverCount": 2,
+      "leadingDriverId": "pierre-gasly",
+      "driverContributions": [
+        {
+          "driverId": "pierre-gasly",
+          "points": 75,
+          "starts": 17
+        },
+        {
+          "driverId": "daniil-kvyat",
+          "points": 32,
+          "starts": 17
+        }
+      ],
+      "year": 2020,
+      "constructorId": "alphatauri",
+      "constructorName": "AlphaTauri",
+      "teamPoints": 107,
+      "leadingDriverPoints": 75,
+      "lowestDriverPoints": 32,
+      "leadingDriverSharePct": 70.09,
+      "pointsGap": 43
+    },
+    {
+      "teamStarts": 34,
+      "driverCount": 2,
+      "leadingDriverId": "max-verstappen",
+      "driverContributions": [
+        {
+          "driverId": "max-verstappen",
+          "points": 214,
+          "starts": 17
+        },
+        {
+          "driverId": "alexander-albon",
+          "points": 105,
+          "starts": 17
+        }
+      ],
+      "year": 2020,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 319,
+      "leadingDriverPoints": 214,
+      "lowestDriverPoints": 105,
+      "leadingDriverSharePct": 67.08,
+      "pointsGap": 109
+    },
+    {
+      "teamStarts": 34,
+      "driverCount": 3,
+      "leadingDriverId": "romain-grosjean",
+      "driverContributions": [
+        {
+          "driverId": "romain-grosjean",
+          "points": 2,
+          "starts": 15
+        },
+        {
+          "driverId": "kevin-magnussen",
+          "points": 1,
+          "starts": 17
+        },
+        {
+          "driverId": "pietro-fittipaldi",
+          "points": 0,
+          "starts": 2
+        }
+      ],
+      "year": 2020,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 3,
+      "leadingDriverPoints": 2,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 66.67,
+      "pointsGap": 2
+    },
+    {
+      "teamStarts": 34,
+      "driverCount": 2,
+      "leadingDriverId": "daniel-ricciardo",
+      "driverContributions": [
+        {
+          "driverId": "daniel-ricciardo",
+          "points": 119,
+          "starts": 17
+        },
+        {
+          "driverId": "esteban-ocon",
+          "points": 62,
+          "starts": 17
+        }
+      ],
+      "year": 2020,
+      "constructorId": "renault",
+      "constructorName": "Renault",
+      "teamPoints": 181,
+      "leadingDriverPoints": 119,
+      "lowestDriverPoints": 62,
+      "leadingDriverSharePct": 65.75,
+      "pointsGap": 57
+    },
+    {
+      "teamStarts": 34,
+      "driverCount": 3,
+      "leadingDriverId": "lewis-hamilton",
+      "driverContributions": [
+        {
+          "driverId": "lewis-hamilton",
+          "points": 347,
+          "starts": 16
+        },
+        {
+          "driverId": "valtteri-bottas",
+          "points": 223,
+          "starts": 17
+        },
+        {
+          "driverId": "george-russell",
+          "points": 3,
+          "starts": 1
+        }
+      ],
+      "year": 2020,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 573,
+      "leadingDriverPoints": 347,
+      "lowestDriverPoints": 3,
+      "leadingDriverSharePct": 60.56,
+      "pointsGap": 344
+    },
+    {
+      "teamStarts": 33,
+      "driverCount": 3,
+      "leadingDriverId": "sergio-perez",
+      "driverContributions": [
+        {
+          "driverId": "sergio-perez",
+          "points": 125,
+          "starts": 15
+        },
+        {
+          "driverId": "lance-stroll",
+          "points": 75,
+          "starts": 16
+        },
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 10,
+          "starts": 2
+        }
+      ],
+      "year": 2020,
+      "constructorId": "racing-point",
+      "constructorName": "Racing Point",
+      "teamPoints": 210,
+      "leadingDriverPoints": 125,
+      "lowestDriverPoints": 10,
+      "leadingDriverSharePct": 59.52,
+      "pointsGap": 115
+    },
+    {
+      "teamStarts": 33,
+      "driverCount": 2,
+      "leadingDriverId": "carlos-sainz-jr",
+      "driverContributions": [
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 105,
+          "starts": 16
+        },
+        {
+          "driverId": "lando-norris",
+          "points": 97,
+          "starts": 17
+        }
+      ],
+      "year": 2020,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 202,
+      "leadingDriverPoints": 105,
+      "lowestDriverPoints": 97,
+      "leadingDriverSharePct": 51.98,
+      "pointsGap": 8
+    },
+    {
+      "teamStarts": 34,
+      "driverCount": 2,
+      "leadingDriverId": "antonio-giovinazzi",
+      "driverContributions": [
+        {
+          "driverId": "antonio-giovinazzi",
+          "points": 4,
+          "starts": 17
+        },
+        {
+          "driverId": "kimi-raikkonen",
+          "points": 4,
+          "starts": 17
+        }
+      ],
+      "year": 2020,
+      "constructorId": "alfa-romeo",
+      "constructorName": "Alfa Romeo",
+      "teamPoints": 8,
+      "leadingDriverPoints": 4,
+      "lowestDriverPoints": 4,
+      "leadingDriverSharePct": 50,
+      "pointsGap": 0
+    },
+    {
+      "teamStarts": 34,
+      "driverCount": 3,
+      "leadingDriverId": "george-russell",
+      "driverContributions": [
+        {
+          "driverId": "george-russell",
+          "points": 0,
+          "starts": 16
+        },
+        {
+          "driverId": "jack-aitken",
+          "points": 0,
+          "starts": 1
+        },
+        {
+          "driverId": "nicholas-latifi",
+          "points": 0,
+          "starts": 17
+        }
+      ],
+      "year": 2020,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 0,
+      "leadingDriverPoints": 0,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": null,
+      "pointsGap": 0
+    },
+    {
+      "teamStarts": 43,
+      "driverCount": 2,
+      "leadingDriverId": "pierre-gasly",
+      "driverContributions": [
+        {
+          "driverId": "pierre-gasly",
+          "points": 110,
+          "starts": 22
+        },
+        {
+          "driverId": "yuki-tsunoda",
+          "points": 32,
+          "starts": 21
+        }
+      ],
+      "year": 2021,
+      "constructorId": "alphatauri",
+      "constructorName": "AlphaTauri",
+      "teamPoints": 142,
+      "leadingDriverPoints": 110,
+      "lowestDriverPoints": 32,
+      "leadingDriverSharePct": 77.46,
+      "pointsGap": 78
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 3,
+      "leadingDriverId": "kimi-raikkonen",
+      "driverContributions": [
+        {
+          "driverId": "kimi-raikkonen",
+          "points": 10,
+          "starts": 20
+        },
+        {
+          "driverId": "antonio-giovinazzi",
+          "points": 3,
+          "starts": 22
+        },
+        {
+          "driverId": "robert-kubica",
+          "points": 0,
+          "starts": 2
+        }
+      ],
+      "year": 2021,
+      "constructorId": "alfa-romeo",
+      "constructorName": "Alfa Romeo",
+      "teamPoints": 13,
+      "leadingDriverPoints": 10,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 76.92,
+      "pointsGap": 10
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "george-russell",
+      "driverContributions": [
+        {
+          "driverId": "george-russell",
+          "points": 16,
+          "starts": 22
+        },
+        {
+          "driverId": "nicholas-latifi",
+          "points": 7,
+          "starts": 22
+        }
+      ],
+      "year": 2021,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 23,
+      "leadingDriverPoints": 16,
+      "lowestDriverPoints": 7,
+      "leadingDriverSharePct": 69.57,
+      "pointsGap": 9
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "max-verstappen",
+      "driverContributions": [
+        {
+          "driverId": "max-verstappen",
+          "points": 388.5,
+          "starts": 22
+        },
+        {
+          "driverId": "sergio-perez",
+          "points": 190,
+          "starts": 22
+        }
+      ],
+      "year": 2021,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 578.5,
+      "leadingDriverPoints": 388.5,
+      "lowestDriverPoints": 190,
+      "leadingDriverSharePct": 67.16,
+      "pointsGap": 198.5
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "lewis-hamilton",
+      "driverContributions": [
+        {
+          "driverId": "lewis-hamilton",
+          "points": 385.5,
+          "starts": 22
+        },
+        {
+          "driverId": "valtteri-bottas",
+          "points": 219,
+          "starts": 22
+        }
+      ],
+      "year": 2021,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 604.5,
+      "leadingDriverPoints": 385.5,
+      "lowestDriverPoints": 219,
+      "leadingDriverSharePct": 63.77,
+      "pointsGap": 166.5
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "lando-norris",
+      "driverContributions": [
+        {
+          "driverId": "lando-norris",
+          "points": 160,
+          "starts": 22
+        },
+        {
+          "driverId": "daniel-ricciardo",
+          "points": 114,
+          "starts": 22
+        }
+      ],
+      "year": 2021,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 274,
+      "leadingDriverPoints": 160,
+      "lowestDriverPoints": 114,
+      "leadingDriverSharePct": 58.39,
+      "pointsGap": 46
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "sebastian-vettel",
+      "driverContributions": [
+        {
+          "driverId": "sebastian-vettel",
+          "points": 43,
+          "starts": 22
+        },
+        {
+          "driverId": "lance-stroll",
+          "points": 34,
+          "starts": 22
+        }
+      ],
+      "year": 2021,
+      "constructorId": "aston-martin",
+      "constructorName": "Aston Martin",
+      "teamPoints": 77,
+      "leadingDriverPoints": 43,
+      "lowestDriverPoints": 34,
+      "leadingDriverSharePct": 55.84,
+      "pointsGap": 9
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "fernando-alonso",
+      "driverContributions": [
+        {
+          "driverId": "fernando-alonso",
+          "points": 81,
+          "starts": 22
+        },
+        {
+          "driverId": "esteban-ocon",
+          "points": 74,
+          "starts": 22
+        }
+      ],
+      "year": 2021,
+      "constructorId": "alpine",
+      "constructorName": "Alpine",
+      "teamPoints": 155,
+      "leadingDriverPoints": 81,
+      "lowestDriverPoints": 74,
+      "leadingDriverSharePct": 52.26,
+      "pointsGap": 7
+    },
+    {
+      "teamStarts": 43,
+      "driverCount": 2,
+      "leadingDriverId": "carlos-sainz-jr",
+      "driverContributions": [
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 163.5,
+          "starts": 22
+        },
+        {
+          "driverId": "charles-leclerc",
+          "points": 159,
+          "starts": 21
+        }
+      ],
+      "year": 2021,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 322.5,
+      "leadingDriverPoints": 163.5,
+      "lowestDriverPoints": 159,
+      "leadingDriverSharePct": 50.7,
+      "pointsGap": 4.5
+    },
+    {
+      "teamStarts": 43,
+      "driverCount": 2,
+      "leadingDriverId": "mick-schumacher",
+      "driverContributions": [
+        {
+          "driverId": "mick-schumacher",
+          "points": 0,
+          "starts": 22
+        },
+        {
+          "driverId": "nikita-mazepin",
+          "points": 0,
+          "starts": 21
+        }
+      ],
+      "year": 2021,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 0,
+      "leadingDriverPoints": 0,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": null,
+      "pointsGap": 0
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "valtteri-bottas",
+      "driverContributions": [
+        {
+          "driverId": "valtteri-bottas",
+          "points": 47,
+          "starts": 22
+        },
+        {
+          "driverId": "guanyu-zhou",
+          "points": 6,
+          "starts": 22
+        }
+      ],
+      "year": 2022,
+      "constructorId": "alfa-romeo",
+      "constructorName": "Alfa Romeo",
+      "teamPoints": 53,
+      "leadingDriverPoints": 47,
+      "lowestDriverPoints": 6,
+      "leadingDriverSharePct": 88.68,
+      "pointsGap": 41
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "lando-norris",
+      "driverContributions": [
+        {
+          "driverId": "lando-norris",
+          "points": 116,
+          "starts": 22
+        },
+        {
+          "driverId": "daniel-ricciardo",
+          "points": 34,
+          "starts": 22
+        }
+      ],
+      "year": 2022,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 150,
+      "leadingDriverPoints": 116,
+      "lowestDriverPoints": 34,
+      "leadingDriverSharePct": 77.33,
+      "pointsGap": 82
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 3,
+      "leadingDriverId": "sebastian-vettel",
+      "driverContributions": [
+        {
+          "driverId": "sebastian-vettel",
+          "points": 37,
+          "starts": 20
+        },
+        {
+          "driverId": "lance-stroll",
+          "points": 18,
+          "starts": 22
+        },
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 0,
+          "starts": 2
+        }
+      ],
+      "year": 2022,
+      "constructorId": "aston-martin",
+      "constructorName": "Aston Martin",
+      "teamPoints": 55,
+      "leadingDriverPoints": 37,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 67.27,
+      "pointsGap": 37
+    },
+    {
+      "teamStarts": 43,
+      "driverCount": 2,
+      "leadingDriverId": "pierre-gasly",
+      "driverContributions": [
+        {
+          "driverId": "pierre-gasly",
+          "points": 23,
+          "starts": 22
+        },
+        {
+          "driverId": "yuki-tsunoda",
+          "points": 12,
+          "starts": 21
+        }
+      ],
+      "year": 2022,
+      "constructorId": "alphatauri",
+      "constructorName": "AlphaTauri",
+      "teamPoints": 35,
+      "leadingDriverPoints": 23,
+      "lowestDriverPoints": 12,
+      "leadingDriverSharePct": 65.71,
+      "pointsGap": 11
+    },
+    {
+      "teamStarts": 43,
+      "driverCount": 2,
+      "leadingDriverId": "kevin-magnussen",
+      "driverContributions": [
+        {
+          "driverId": "kevin-magnussen",
+          "points": 21,
+          "starts": 22
+        },
+        {
+          "driverId": "mick-schumacher",
+          "points": 12,
+          "starts": 21
+        }
+      ],
+      "year": 2022,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 33,
+      "leadingDriverPoints": 21,
+      "lowestDriverPoints": 12,
+      "leadingDriverSharePct": 63.64,
+      "pointsGap": 9
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "max-verstappen",
+      "driverContributions": [
+        {
+          "driverId": "max-verstappen",
+          "points": 433,
+          "starts": 22
+        },
+        {
+          "driverId": "sergio-perez",
+          "points": 291,
+          "starts": 22
+        }
+      ],
+      "year": 2022,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 724,
+      "leadingDriverPoints": 433,
+      "lowestDriverPoints": 291,
+      "leadingDriverSharePct": 59.81,
+      "pointsGap": 142
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "charles-leclerc",
+      "driverContributions": [
+        {
+          "driverId": "charles-leclerc",
+          "points": 291,
+          "starts": 22
+        },
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 228,
+          "starts": 22
+        }
+      ],
+      "year": 2022,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 519,
+      "leadingDriverPoints": 291,
+      "lowestDriverPoints": 228,
+      "leadingDriverSharePct": 56.07,
+      "pointsGap": 63
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "george-russell",
+      "driverContributions": [
+        {
+          "driverId": "george-russell",
+          "points": 262,
+          "starts": 22
+        },
+        {
+          "driverId": "lewis-hamilton",
+          "points": 233,
+          "starts": 22
+        }
+      ],
+      "year": 2022,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 495,
+      "leadingDriverPoints": 262,
+      "lowestDriverPoints": 233,
+      "leadingDriverSharePct": 52.93,
+      "pointsGap": 29
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "esteban-ocon",
+      "driverContributions": [
+        {
+          "driverId": "esteban-ocon",
+          "points": 89,
+          "starts": 22
+        },
+        {
+          "driverId": "fernando-alonso",
+          "points": 81,
+          "starts": 22
+        }
+      ],
+      "year": 2022,
+      "constructorId": "alpine",
+      "constructorName": "Alpine",
+      "teamPoints": 170,
+      "leadingDriverPoints": 89,
+      "lowestDriverPoints": 81,
+      "leadingDriverSharePct": 52.35,
+      "pointsGap": 8
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 3,
+      "leadingDriverId": "alexander-albon",
+      "driverContributions": [
+        {
+          "driverId": "alexander-albon",
+          "points": 4,
+          "starts": 21
+        },
+        {
+          "driverId": "nicholas-latifi",
+          "points": 2,
+          "starts": 22
+        },
+        {
+          "driverId": "nyck-de-vries",
+          "points": 2,
+          "starts": 1
+        }
+      ],
+      "year": 2022,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 8,
+      "leadingDriverPoints": 4,
+      "lowestDriverPoints": 2,
+      "leadingDriverSharePct": 50,
+      "pointsGap": 2
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "alexander-albon",
+      "driverContributions": [
+        {
+          "driverId": "alexander-albon",
+          "points": 25,
+          "starts": 22
+        },
+        {
+          "driverId": "logan-sargeant",
+          "points": 1,
+          "starts": 22
+        }
+      ],
+      "year": 2023,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 26,
+      "leadingDriverPoints": 25,
+      "lowestDriverPoints": 1,
+      "leadingDriverSharePct": 96.15,
+      "pointsGap": 24
+    },
+    {
+      "teamStarts": 43,
+      "driverCount": 2,
+      "leadingDriverId": "fernando-alonso",
+      "driverContributions": [
+        {
+          "driverId": "fernando-alonso",
+          "points": 198,
+          "starts": 22
+        },
+        {
+          "driverId": "lance-stroll",
+          "points": 68,
+          "starts": 21
+        }
+      ],
+      "year": 2023,
+      "constructorId": "aston-martin",
+      "constructorName": "Aston Martin",
+      "teamPoints": 266,
+      "leadingDriverPoints": 198,
+      "lowestDriverPoints": 68,
+      "leadingDriverSharePct": 74.44,
+      "pointsGap": 130
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "lando-norris",
+      "driverContributions": [
+        {
+          "driverId": "lando-norris",
+          "points": 184,
+          "starts": 22
+        },
+        {
+          "driverId": "oscar-piastri",
+          "points": 82,
+          "starts": 22
+        }
+      ],
+      "year": 2023,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 266,
+      "leadingDriverPoints": 184,
+      "lowestDriverPoints": 82,
+      "leadingDriverSharePct": 69.17,
+      "pointsGap": 102
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "max-verstappen",
+      "driverContributions": [
+        {
+          "driverId": "max-verstappen",
+          "points": 530,
+          "starts": 22
+        },
+        {
+          "driverId": "sergio-perez",
+          "points": 260,
+          "starts": 22
+        }
+      ],
+      "year": 2023,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 790,
+      "leadingDriverPoints": 530,
+      "lowestDriverPoints": 260,
+      "leadingDriverSharePct": 67.09,
+      "pointsGap": 270
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "nico-hulkenberg",
+      "driverContributions": [
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 6,
+          "starts": 22
+        },
+        {
+          "driverId": "kevin-magnussen",
+          "points": 3,
+          "starts": 22
+        }
+      ],
+      "year": 2023,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 9,
+      "leadingDriverPoints": 6,
+      "lowestDriverPoints": 3,
+      "leadingDriverSharePct": 66.67,
+      "pointsGap": 3
+    },
+    {
+      "teamStarts": 43,
+      "driverCount": 4,
+      "leadingDriverId": "yuki-tsunoda",
+      "driverContributions": [
+        {
+          "driverId": "yuki-tsunoda",
+          "points": 14,
+          "starts": 21
+        },
+        {
+          "driverId": "daniel-ricciardo",
+          "points": 6,
+          "starts": 7
+        },
+        {
+          "driverId": "liam-lawson",
+          "points": 2,
+          "starts": 5
+        },
+        {
+          "driverId": "nyck-de-vries",
+          "points": 0,
+          "starts": 10
+        }
+      ],
+      "year": 2023,
+      "constructorId": "alphatauri",
+      "constructorName": "AlphaTauri",
+      "teamPoints": 22,
+      "leadingDriverPoints": 14,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 63.64,
+      "pointsGap": 14
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "valtteri-bottas",
+      "driverContributions": [
+        {
+          "driverId": "valtteri-bottas",
+          "points": 10,
+          "starts": 22
+        },
+        {
+          "driverId": "guanyu-zhou",
+          "points": 6,
+          "starts": 22
+        }
+      ],
+      "year": 2023,
+      "constructorId": "alfa-romeo",
+      "constructorName": "Alfa Romeo",
+      "teamPoints": 16,
+      "leadingDriverPoints": 10,
+      "lowestDriverPoints": 6,
+      "leadingDriverSharePct": 62.5,
+      "pointsGap": 4
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "lewis-hamilton",
+      "driverContributions": [
+        {
+          "driverId": "lewis-hamilton",
+          "points": 217,
+          "starts": 22
+        },
+        {
+          "driverId": "george-russell",
+          "points": 157,
+          "starts": 22
+        }
+      ],
+      "year": 2023,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 374,
+      "leadingDriverPoints": 217,
+      "lowestDriverPoints": 157,
+      "leadingDriverSharePct": 58.02,
+      "pointsGap": 60
+    },
+    {
+      "teamStarts": 42,
+      "driverCount": 2,
+      "leadingDriverId": "charles-leclerc",
+      "driverContributions": [
+        {
+          "driverId": "charles-leclerc",
+          "points": 185,
+          "starts": 21
+        },
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 178,
+          "starts": 21
+        }
+      ],
+      "year": 2023,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 363,
+      "leadingDriverPoints": 185,
+      "lowestDriverPoints": 178,
+      "leadingDriverSharePct": 50.96,
+      "pointsGap": 7
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "esteban-ocon",
+      "driverContributions": [
+        {
+          "driverId": "esteban-ocon",
+          "points": 56,
+          "starts": 22
+        },
+        {
+          "driverId": "pierre-gasly",
+          "points": 54,
+          "starts": 22
+        }
+      ],
+      "year": 2023,
+      "constructorId": "alpine",
+      "constructorName": "Alpine",
+      "teamPoints": 110,
+      "leadingDriverPoints": 56,
+      "lowestDriverPoints": 54,
+      "leadingDriverSharePct": 50.91,
+      "pointsGap": 2
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 2,
+      "leadingDriverId": "guanyu-zhou",
+      "driverContributions": [
+        {
+          "driverId": "guanyu-zhou",
+          "points": 4,
+          "starts": 24
+        },
+        {
+          "driverId": "valtteri-bottas",
+          "points": 0,
+          "starts": 24
+        }
+      ],
+      "year": 2024,
+      "constructorId": "kick-sauber",
+      "constructorName": "Kick Sauber",
+      "teamPoints": 4,
+      "leadingDriverPoints": 4,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 100,
+      "pointsGap": 4
+    },
+    {
+      "teamStarts": 47,
+      "driverCount": 2,
+      "leadingDriverId": "fernando-alonso",
+      "driverContributions": [
+        {
+          "driverId": "fernando-alonso",
+          "points": 70,
+          "starts": 24
+        },
+        {
+          "driverId": "lance-stroll",
+          "points": 24,
+          "starts": 23
+        }
+      ],
+      "year": 2024,
+      "constructorId": "aston-martin",
+      "constructorName": "Aston Martin",
+      "teamPoints": 94,
+      "leadingDriverPoints": 70,
+      "lowestDriverPoints": 24,
+      "leadingDriverSharePct": 74.47,
+      "pointsGap": 46
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 2,
+      "leadingDriverId": "max-verstappen",
+      "driverContributions": [
+        {
+          "driverId": "max-verstappen",
+          "points": 399,
+          "starts": 24
+        },
+        {
+          "driverId": "sergio-perez",
+          "points": 138,
+          "starts": 24
+        }
+      ],
+      "year": 2024,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 537,
+      "leadingDriverPoints": 399,
+      "lowestDriverPoints": 138,
+      "leadingDriverSharePct": 74.3,
+      "pointsGap": 261
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 3,
+      "leadingDriverId": "yuki-tsunoda",
+      "driverContributions": [
+        {
+          "driverId": "yuki-tsunoda",
+          "points": 29,
+          "starts": 24
+        },
+        {
+          "driverId": "daniel-ricciardo",
+          "points": 7,
+          "starts": 18
+        },
+        {
+          "driverId": "liam-lawson",
+          "points": 4,
+          "starts": 6
+        }
+      ],
+      "year": 2024,
+      "constructorId": "rb",
+      "constructorName": "RB",
+      "teamPoints": 40,
+      "leadingDriverPoints": 29,
+      "lowestDriverPoints": 4,
+      "leadingDriverSharePct": 72.5,
+      "pointsGap": 25
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 3,
+      "leadingDriverId": "nico-hulkenberg",
+      "driverContributions": [
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 36,
+          "starts": 24
+        },
+        {
+          "driverId": "kevin-magnussen",
+          "points": 14,
+          "starts": 22
+        },
+        {
+          "driverId": "oliver-bearman",
+          "points": 1,
+          "starts": 2
+        }
+      ],
+      "year": 2024,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 51,
+      "leadingDriverPoints": 36,
+      "lowestDriverPoints": 1,
+      "leadingDriverSharePct": 70.59,
+      "pointsGap": 35
+    },
+    {
+      "teamStarts": 46,
+      "driverCount": 3,
+      "leadingDriverId": "alexander-albon",
+      "driverContributions": [
+        {
+          "driverId": "alexander-albon",
+          "points": 12,
+          "starts": 23
+        },
+        {
+          "driverId": "franco-colapinto",
+          "points": 5,
+          "starts": 9
+        },
+        {
+          "driverId": "logan-sargeant",
+          "points": 0,
+          "starts": 14
+        }
+      ],
+      "year": 2024,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 17,
+      "leadingDriverPoints": 12,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 70.59,
+      "pointsGap": 12
+    },
+    {
+      "teamStarts": 47,
+      "driverCount": 3,
+      "leadingDriverId": "pierre-gasly",
+      "driverContributions": [
+        {
+          "driverId": "pierre-gasly",
+          "points": 40,
+          "starts": 23
+        },
+        {
+          "driverId": "esteban-ocon",
+          "points": 23,
+          "starts": 23
+        },
+        {
+          "driverId": "jack-doohan",
+          "points": 0,
+          "starts": 1
+        }
+      ],
+      "year": 2024,
+      "constructorId": "alpine",
+      "constructorName": "Alpine",
+      "teamPoints": 63,
+      "leadingDriverPoints": 40,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 63.49,
+      "pointsGap": 40
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 2,
+      "leadingDriverId": "lando-norris",
+      "driverContributions": [
+        {
+          "driverId": "lando-norris",
+          "points": 344,
+          "starts": 24
+        },
+        {
+          "driverId": "oscar-piastri",
+          "points": 265,
+          "starts": 24
+        }
+      ],
+      "year": 2024,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 609,
+      "leadingDriverPoints": 344,
+      "lowestDriverPoints": 265,
+      "leadingDriverSharePct": 56.49,
+      "pointsGap": 79
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 3,
+      "leadingDriverId": "charles-leclerc",
+      "driverContributions": [
+        {
+          "driverId": "charles-leclerc",
+          "points": 327,
+          "starts": 24
+        },
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 262,
+          "starts": 23
+        },
+        {
+          "driverId": "oliver-bearman",
+          "points": 6,
+          "starts": 1
+        }
+      ],
+      "year": 2024,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 595,
+      "leadingDriverPoints": 327,
+      "lowestDriverPoints": 6,
+      "leadingDriverSharePct": 54.96,
+      "pointsGap": 321
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 2,
+      "leadingDriverId": "george-russell",
+      "driverContributions": [
+        {
+          "driverId": "george-russell",
+          "points": 226,
+          "starts": 24
+        },
+        {
+          "driverId": "lewis-hamilton",
+          "points": 207,
+          "starts": 24
+        }
+      ],
+      "year": 2024,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 433,
+      "leadingDriverPoints": 226,
+      "lowestDriverPoints": 207,
+      "leadingDriverSharePct": 52.19,
+      "pointsGap": 19
+    },
+    {
+      "teamStarts": 47,
+      "driverCount": 3,
+      "leadingDriverId": "pierre-gasly",
+      "driverContributions": [
+        {
+          "driverId": "pierre-gasly",
+          "points": 20,
+          "starts": 24
+        },
+        {
+          "driverId": "franco-colapinto",
+          "points": 0,
+          "starts": 17
+        },
+        {
+          "driverId": "jack-doohan",
+          "points": 0,
+          "starts": 6
+        }
+      ],
+      "year": 2025,
+      "constructorId": "alpine",
+      "constructorName": "Alpine",
+      "teamPoints": 20,
+      "leadingDriverPoints": 20,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 100,
+      "pointsGap": 20
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 3,
+      "leadingDriverId": "max-verstappen",
+      "driverContributions": [
+        {
+          "driverId": "max-verstappen",
+          "points": 389,
+          "starts": 24
+        },
+        {
+          "driverId": "yuki-tsunoda",
+          "points": 21,
+          "starts": 22
+        },
+        {
+          "driverId": "liam-lawson",
+          "points": 0,
+          "starts": 2
+        }
+      ],
+      "year": 2025,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 410,
+      "leadingDriverPoints": 389,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 94.88,
+      "pointsGap": 389
+    },
+    {
+      "teamStarts": 47,
+      "driverCount": 2,
+      "leadingDriverId": "nico-hulkenberg",
+      "driverContributions": [
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 51,
+          "starts": 23
+        },
+        {
+          "driverId": "gabriel-bortoleto",
+          "points": 19,
+          "starts": 24
+        }
+      ],
+      "year": 2025,
+      "constructorId": "kick-sauber",
+      "constructorName": "Kick Sauber",
+      "teamPoints": 70,
+      "leadingDriverPoints": 51,
+      "lowestDriverPoints": 19,
+      "leadingDriverSharePct": 72.86,
+      "pointsGap": 32
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 2,
+      "leadingDriverId": "george-russell",
+      "driverContributions": [
+        {
+          "driverId": "george-russell",
+          "points": 289,
+          "starts": 24
+        },
+        {
+          "driverId": "kimi-antonelli",
+          "points": 135,
+          "starts": 24
+        }
+      ],
+      "year": 2025,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 424,
+      "leadingDriverPoints": 289,
+      "lowestDriverPoints": 135,
+      "leadingDriverSharePct": 68.16,
+      "pointsGap": 154
+    },
+    {
+      "teamStarts": 47,
+      "driverCount": 2,
+      "leadingDriverId": "fernando-alonso",
+      "driverContributions": [
+        {
+          "driverId": "fernando-alonso",
+          "points": 51,
+          "starts": 24
+        },
+        {
+          "driverId": "lance-stroll",
+          "points": 29,
+          "starts": 23
+        }
+      ],
+      "year": 2025,
+      "constructorId": "aston-martin",
+      "constructorName": "Aston Martin",
+      "teamPoints": 80,
+      "leadingDriverPoints": 51,
+      "lowestDriverPoints": 29,
+      "leadingDriverSharePct": 63.75,
+      "pointsGap": 22
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 2,
+      "leadingDriverId": "charles-leclerc",
+      "driverContributions": [
+        {
+          "driverId": "charles-leclerc",
+          "points": 225,
+          "starts": 24
+        },
+        {
+          "driverId": "lewis-hamilton",
+          "points": 135,
+          "starts": 24
+        }
+      ],
+      "year": 2025,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 360,
+      "leadingDriverPoints": 225,
+      "lowestDriverPoints": 135,
+      "leadingDriverSharePct": 62.5,
+      "pointsGap": 90
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 3,
+      "leadingDriverId": "isack-hadjar",
+      "driverContributions": [
+        {
+          "driverId": "isack-hadjar",
+          "points": 50,
+          "starts": 24
+        },
+        {
+          "driverId": "liam-lawson",
+          "points": 38,
+          "starts": 22
+        },
+        {
+          "driverId": "yuki-tsunoda",
+          "points": 0,
+          "starts": 2
+        }
+      ],
+      "year": 2025,
+      "constructorId": "racing-bulls",
+      "constructorName": "Racing Bulls",
+      "teamPoints": 88,
+      "leadingDriverPoints": 50,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 56.82,
+      "pointsGap": 50
+    },
+    {
+      "teamStarts": 47,
+      "driverCount": 2,
+      "leadingDriverId": "alexander-albon",
+      "driverContributions": [
+        {
+          "driverId": "alexander-albon",
+          "points": 70,
+          "starts": 24
+        },
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 54,
+          "starts": 23
+        }
+      ],
+      "year": 2025,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 124,
+      "leadingDriverPoints": 70,
+      "lowestDriverPoints": 54,
+      "leadingDriverSharePct": 56.45,
+      "pointsGap": 16
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 2,
+      "leadingDriverId": "oliver-bearman",
+      "driverContributions": [
+        {
+          "driverId": "oliver-bearman",
+          "points": 39,
+          "starts": 24
+        },
+        {
+          "driverId": "esteban-ocon",
+          "points": 34,
+          "starts": 24
+        }
+      ],
+      "year": 2025,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 73,
+      "leadingDriverPoints": 39,
+      "lowestDriverPoints": 34,
+      "leadingDriverSharePct": 53.42,
+      "pointsGap": 5
+    },
+    {
+      "teamStarts": 48,
+      "driverCount": 2,
+      "leadingDriverId": "lando-norris",
+      "driverContributions": [
+        {
+          "driverId": "lando-norris",
+          "points": 394,
+          "starts": 24
+        },
+        {
+          "driverId": "oscar-piastri",
+          "points": 381,
+          "starts": 24
+        }
+      ],
+      "year": 2025,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 775,
+      "leadingDriverPoints": 394,
+      "lowestDriverPoints": 381,
+      "leadingDriverSharePct": 50.84,
+      "pointsGap": 13
+    },
+    {
+      "teamStarts": 46,
+      "driverCount": 2,
+      "leadingDriverId": "fernando-alonso",
+      "driverContributions": [
+        {
+          "driverId": "fernando-alonso",
+          "points": 7,
+          "starts": 23
+        },
+        {
+          "driverId": "lance-stroll",
+          "points": 0,
+          "starts": 23
+        }
+      ],
+      "year": 2026,
+      "constructorId": "aston-martin",
+      "constructorName": "Aston Martin",
+      "teamPoints": 7,
+      "leadingDriverPoints": 7,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 100,
+      "pointsGap": 7
+    },
+    {
+      "teamStarts": 46,
+      "driverCount": 4,
+      "leadingDriverId": "oliver-bearman",
+      "driverContributions": [
+        {
+          "driverId": "oliver-bearman",
+          "points": 20,
+          "starts": 23
+        },
+        {
+          "driverId": "esteban-ocon",
+          "points": 7,
+          "starts": 18
+        },
+        {
+          "driverId": "ryo-hirakawa",
+          "points": 1,
+          "starts": 1
+        },
+        {
+          "driverId": "rafael-camara",
+          "points": 0,
+          "starts": 4
+        }
+      ],
+      "year": 2026,
+      "constructorId": "haas",
+      "constructorName": "Haas",
+      "teamPoints": 28,
+      "leadingDriverPoints": 20,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": 71.43,
+      "pointsGap": 20
+    },
+    {
+      "teamStarts": 46,
+      "driverCount": 3,
+      "leadingDriverId": "max-verstappen",
+      "driverContributions": [
+        {
+          "driverId": "max-verstappen",
+          "points": 321,
+          "starts": 23
+        },
+        {
+          "driverId": "isack-hadjar",
+          "points": 130,
+          "starts": 20
+        },
+        {
+          "driverId": "liam-lawson",
+          "points": 14,
+          "starts": 3
+        }
+      ],
+      "year": 2026,
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
+      "teamPoints": 465,
+      "leadingDriverPoints": 321,
+      "lowestDriverPoints": 14,
+      "leadingDriverSharePct": 69.03,
+      "pointsGap": 307
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "carlos-sainz-jr",
+      "driverContributions": [
+        {
+          "driverId": "carlos-sainz-jr",
+          "points": 11,
+          "starts": 23
+        },
+        {
+          "driverId": "alexander-albon",
+          "points": 5,
+          "starts": 21
+        }
+      ],
+      "year": 2026,
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "teamPoints": 16,
+      "leadingDriverPoints": 11,
+      "lowestDriverPoints": 5,
+      "leadingDriverSharePct": 68.75,
+      "pointsGap": 6
+    },
+    {
+      "teamStarts": 45,
+      "driverCount": 3,
+      "leadingDriverId": "liam-lawson",
+      "driverContributions": [
+        {
+          "driverId": "liam-lawson",
+          "points": 70,
+          "starts": 20
+        },
+        {
+          "driverId": "arvid-lindblad",
+          "points": 37,
+          "starts": 22
+        },
+        {
+          "driverId": "yuki-tsunoda",
+          "points": 1,
+          "starts": 3
+        }
+      ],
+      "year": 2026,
+      "constructorId": "racing-bulls",
+      "constructorName": "Racing Bulls",
+      "teamPoints": 108,
+      "leadingDriverPoints": 70,
+      "lowestDriverPoints": 1,
+      "leadingDriverSharePct": 64.81,
+      "pointsGap": 69
+    },
+    {
+      "teamStarts": 46,
+      "driverCount": 2,
+      "leadingDriverId": "kimi-antonelli",
+      "driverContributions": [
+        {
+          "driverId": "kimi-antonelli",
+          "points": 411,
+          "starts": 23
+        },
+        {
+          "driverId": "george-russell",
+          "points": 260,
+          "starts": 23
+        }
+      ],
+      "year": 2026,
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
+      "teamPoints": 671,
+      "leadingDriverPoints": 411,
+      "lowestDriverPoints": 260,
+      "leadingDriverSharePct": 61.25,
+      "pointsGap": 151
+    },
+    {
+      "teamStarts": 46,
+      "driverCount": 2,
+      "leadingDriverId": "pierre-gasly",
+      "driverContributions": [
+        {
+          "driverId": "pierre-gasly",
+          "points": 52,
+          "starts": 23
+        },
+        {
+          "driverId": "franco-colapinto",
+          "points": 35,
+          "starts": 23
+        }
+      ],
+      "year": 2026,
+      "constructorId": "alpine",
+      "constructorName": "Alpine",
+      "teamPoints": 87,
+      "leadingDriverPoints": 52,
+      "lowestDriverPoints": 35,
+      "leadingDriverSharePct": 59.77,
+      "pointsGap": 17
+    },
+    {
+      "teamStarts": 43,
+      "driverCount": 2,
+      "leadingDriverId": "lando-norris",
+      "driverContributions": [
+        {
+          "driverId": "lando-norris",
+          "points": 251,
+          "starts": 22
+        },
+        {
+          "driverId": "oscar-piastri",
+          "points": 179,
+          "starts": 21
+        }
+      ],
+      "year": 2026,
+      "constructorId": "mclaren",
+      "constructorName": "McLaren",
+      "teamPoints": 430,
+      "leadingDriverPoints": 251,
+      "lowestDriverPoints": 179,
+      "leadingDriverSharePct": 58.37,
+      "pointsGap": 72
+    },
+    {
+      "teamStarts": 44,
+      "driverCount": 2,
+      "leadingDriverId": "gabriel-bortoleto",
+      "driverContributions": [
+        {
+          "driverId": "gabriel-bortoleto",
+          "points": 15,
+          "starts": 22
+        },
+        {
+          "driverId": "nico-hulkenberg",
+          "points": 12,
+          "starts": 22
+        }
+      ],
+      "year": 2026,
+      "constructorId": "audi",
+      "constructorName": "Audi",
+      "teamPoints": 27,
+      "leadingDriverPoints": 15,
+      "lowestDriverPoints": 12,
+      "leadingDriverSharePct": 55.56,
+      "pointsGap": 3
+    },
+    {
+      "teamStarts": 46,
+      "driverCount": 2,
+      "leadingDriverId": "lewis-hamilton",
+      "driverContributions": [
+        {
+          "driverId": "lewis-hamilton",
+          "points": 256,
+          "starts": 23
+        },
+        {
+          "driverId": "charles-leclerc",
+          "points": 228,
+          "starts": 23
+        }
+      ],
+      "year": 2026,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
+      "teamPoints": 484,
+      "leadingDriverPoints": 256,
+      "lowestDriverPoints": 228,
+      "leadingDriverSharePct": 52.89,
+      "pointsGap": 28
+    },
+    {
+      "teamStarts": 45,
+      "driverCount": 2,
+      "leadingDriverId": "sergio-perez",
+      "driverContributions": [
+        {
+          "driverId": "sergio-perez",
+          "points": 0,
+          "starts": 23
+        },
+        {
+          "driverId": "valtteri-bottas",
+          "points": 0,
+          "starts": 22
+        }
+      ],
+      "year": 2026,
+      "constructorId": "cadillac",
+      "constructorName": "Cadillac",
+      "teamPoints": 0,
+      "leadingDriverPoints": 0,
+      "lowestDriverPoints": 0,
+      "leadingDriverSharePct": null,
+      "pointsGap": 0
+    }
+  ]
+}

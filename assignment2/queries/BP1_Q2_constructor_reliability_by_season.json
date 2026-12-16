@@ -1,0 +1,130 @@
+{
+  "query_id": "BP1_Q2_constructor_reliability_by_season",
+  "collection": "race_results",
+  "pipeline": [
+    {
+      "$group": {
+        "_id": {
+          "year": "$year",
+          "constructorId": "$constructorId"
+        },
+        "entries": {
+          "$sum": 1
+        },
+        "starts": {
+          "$sum": {
+            "$cond": [
+              {
+                "$in": [
+                  "$positionText",
+                  [
+                    "DNS",
+                    "DNP"
+                  ]
+                ]
+              },
+              0,
+              1
+            ]
+          }
+        },
+        "dnfCount": {
+          "$sum": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$positionText",
+                  "DNF"
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        },
+        "dsqCount": {
+          "$sum": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$positionText",
+                  "DSQ"
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        },
+        "ncCount": {
+          "$sum": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$positionText",
+                  "NC"
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "$match": {
+        "starts": {
+          "$gte": 20
+        }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "constructors",
+        "localField": "_id.constructorId",
+        "foreignField": "id",
+        "as": "constructor"
+      }
+    },
+    {
+      "$unwind": "$constructor"
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "year": "$_id.year",
+        "constructorId": "$_id.constructorId",
+        "constructorName": "$constructor.name",
+        "entries": 1,
+        "starts": 1,
+        "dnfCount": 1,
+        "dsqCount": 1,
+        "ncCount": 1,
+        "dnfRatePct": {
+          "$round": [
+            {
+              "$multiply": [
+                {
+                  "$divide": [
+                    "$dnfCount",
+                    "$starts"
+                  ]
+                },
+                100
+              ]
+            },
+            2
+          ]
+        }
+      }
+    },
+    {
+      "$sort": {
+        "year": 1,
+        "dnfRatePct": -1,
+        "starts": -1
+      }
+    }
+  ]
+}
