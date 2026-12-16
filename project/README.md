@@ -4,9 +4,9 @@
 **Institution:** FORE School of Management · **Programme:** PGDM (BDA)  
 **Status:** Planning and dataset evaluation; implementation not yet evidenced as started.
 
-This folder is the working area for the team deliverable. The official course brief describes a team of **3–4 students** and expects validated data, distinct business problems, reproducible MongoDB analysis, a mapped dashboard, recommendations and a presentation.
+This folder is the working area for the team deliverable. The team consists of five students, and the instructor has approved the five-person roster. The project is expected to deliver validated data, distinct business problems, reproducible MongoDB analysis, a mapped dashboard, recommendations and a presentation.
 
-## 1. Team roster — working record
+## 1. Approved team roster
 
 | Student | Roll number | Proposed area of contribution |
 |---|---|---|
@@ -16,7 +16,7 @@ This folder is the working area for the team deliverable. The official course br
 | Shreya Khandelwal | 075044 | Service quality and operations analysis |
 | Arpit Ganotra | 075012 | Dashboard and presentation |
 
-**Important compliance item:** Five students are currently listed, while the published brief specifies teams of 3–4. This roster must not be treated as final until the instructor explicitly approves a five-person team or the roster is brought into compliance. Proposed contribution areas are working allocations, not proof of completed work or final ownership.
+**Team-size approval:** The instructor has approved this five-person team. The contribution areas below are proposed working allocations and do not, by themselves, claim that the corresponding work has been completed.
 
 ## 2. Dataset under evaluation
 
@@ -49,7 +49,7 @@ These are planning themes only. Final problem statements must be distinct, have 
 
 ## 4. Implementation sequence
 
-1. Resolve team-size compliance and confirm the final roster.
+1. Retain the instructor-approved five-person roster and confirm each member's contribution ownership.
 2. Verify the dataset source and terms; complete the quality checklist above.
 3. Approve the dataset only after the quality and fitness assessment.
 4. Define the required number of distinct problem statements and assign ownership.

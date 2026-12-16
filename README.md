@@ -56,7 +56,7 @@ Three aggregation pipelines were executed against MongoDB Atlas; returned docume
 
 The team project is in its planning and dataset-evaluation stage. Airline Passenger Satisfaction has been shortlisted for evaluation, not yet recorded as a validated final dataset. Source, licence, data dictionary, null semantics, uniqueness, relationships, plausibility, cleaning trail and fitness must be checked before analysis is treated as ready.
 
-The currently recorded team list contains five students. The official course brief specifies a team of **3–4**; instructor approval or a team-size correction is required before treating the roster as final. No dashboard, query execution or presentation completion is claimed.
+The five-person team roster has been approved by the instructor. Team-size compliance is therefore resolved. The project remains in its planning and dataset-evaluation stage; no dashboard, query execution or presentation completion is claimed.
 
 ## Repository guide
 
