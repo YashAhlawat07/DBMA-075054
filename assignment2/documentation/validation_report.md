@@ -76,16 +76,6 @@ The final pipeline filters `driverStarts > 0` before counting participating driv
 
 The metric measures GP points concentration, not driver skill or causation. Sprint points are excluded. Zero-team-points seasons have an undefined share and return null.
 
-## Circuit dashboard cross-check
-| Circuit type | Races | Unique circuits | Average course length | Average turns |
-|---|---:|---:|---:|---:|
-| RACE | 183 | 23 | 5.197 km | 15.75 |
-| STREET | 66 | 9 | 5.023 km | 18.68 |
-| ROAD | 7 | 1 | 5.848 km | 18.00 |
-| **Total** | **256** | **33** | — | — |
-
-The `circuits` reference collection contains 33 records, mean length 5.213 km and mean turns 16.58. The earlier screenshot's 21-circuit figure does not describe the full 2015–2026 race population currently in Atlas. The public Charts page's saved filters could not be inspected, so the exact reason remains unconfirmed.
-
 ## Reproducibility artefacts
 - `../queries/BP1_Q1_constructor_reliability.json`
 - `../queries/BP1_Q2_constructor_reliability_by_season.json`
