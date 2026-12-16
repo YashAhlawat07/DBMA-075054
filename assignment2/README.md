@@ -3,6 +3,8 @@
 **Student:** Yash Ahlawat · 075054 · PGDM–BDA, FORE  
 **Status:** Analysis, MongoDB execution, validation and report draft completed. Student review and course submission remain.
 
+**AI-use disclosure:** AI tools were used to assist with research planning, MongoDB aggregation query development, documentation, and report drafting. The student conducted dataset validation and query execution, and checked the reported findings against the MongoDB database outputs.
+
 ## Dataset
 F1DB Formula 1 Database, maintained by the F1DB contributors, release v2026.23.0, CC BY 4.0. Source: https://github.com/f1db/f1db. The processed 2015–2026 subset is available in [the companion F1 analytics repository](https://github.com/YashAhlawat07/FORE-BDMA-F1-Performance-Analytics), `data/processed/2015-2026/`.
 
@@ -19,6 +21,8 @@ Use MongoDB Compass Aggregations against `race_results` in `F1_analytics_2015-20
 1. `queries/BP1_Q1_constructor_reliability.json`
 2. `queries/BP1_Q2_constructor_reliability_by_season.json`
 3. `queries/BP2_Q1_leading_driver_points_share.json`
+
+**MongoDB Compass import note:** Each query JSON file is a wrapper object containing metadata and a `pipeline` field. When using **Import Pipeline from Text**, use only the array inside `pipeline` (not the outer wrapper object). You can also add the pipeline stages manually in Compass.
 
 BP2 excludes driver groups with zero actual starts and uses driver ID as a deterministic tie-breaker for equal points.
 
