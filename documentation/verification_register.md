@@ -26,7 +26,7 @@ Statuses describe the evidence currently recorded in this repository. **Implemen
 | A2.5 | Three aggregation pipelines and outputs | assignment2/queries/ and assignment2/outputs/ | Three pipelines re-executed against Atlas; output documents saved | Tested / evidence recorded | Student independently reproduces in Compass |
 | A2.6 | Findings, recommendations and limitations | ../assignment2/reports/assignment2_report.md | Findings and caveats documented | Implemented | Student review and ability to explain |
 | A2.7 | Assignment 2 merged to main | GitHub merge commit 9b92410d5705ca5d3bfffe3e57b1b3b16ce3c84d | Feature PR merged; main contained the merged Assignment 2 work at last verification | Verified | Keep local checkout synchronised |
-| P1 | Team roster and roles | ../project/README.md | Five names/roll numbers recorded; official course brief says teams of 3–4 | In progress / issue identified | Obtain instructor approval or resolve team size |
+| P1 | Team roster and roles | ../project/README.md | Five names/roll numbers recorded; instructor approval for the five-person team confirmed by student | Verified / approved | Retain approved roster and confirm contribution ownership |
 | P2 | Team dataset selection | Project planning notes | Airline Passenger Satisfaction shortlisted for evaluation | In progress | Confirm source/terms and complete the full data-quality assessment |
 | P3 | Team MongoDB model, queries and reconciliation | No completed execution evidence recorded | Not yet evidenced | Not started | Begin only after dataset validation and question mapping |
 | P4 | Team dashboard and presentation | No completed dashboard/deck evidence recorded | Not yet evidenced | Not started | Build after validated data and query outputs exist |
@@ -36,5 +36,5 @@ Statuses describe the evidence currently recorded in this repository. **Implemen
 
 - A checked-in file is not automatically proof that a query was executed.
 - Assignment 2 execution and Atlas quality figures are recorded in its validation report; the student must still reproduce and understand the work.
-- The team-project dataset is a candidate only. No validation, MongoDB import, dashboard or presentation completion is claimed.
+- The team-project dataset is a candidate only. No validation, MongoDB import, dashboard or presentation completion is claimed. The five-person team-size approval is resolved.
 - Deadlines and LMS submission are not inferred from repository activity.
