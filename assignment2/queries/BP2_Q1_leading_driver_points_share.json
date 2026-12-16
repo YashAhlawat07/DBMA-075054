@@ -47,7 +47,8 @@
       "$sort": {
         "_id.year": 1,
         "_id.constructorId": 1,
-        "driverPoints": -1
+        "driverPoints": -1,
+        "_id.driverId": 1
       }
     },
     {

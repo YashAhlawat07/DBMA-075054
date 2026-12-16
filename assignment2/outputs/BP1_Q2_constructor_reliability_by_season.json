@@ -2,7 +2,7 @@
   "query_id": "BP1_Q2_constructor_reliability_by_season",
   "database": "F1_analytics_2015-2026",
   "collection": "race_results",
-  "executed_at": "2026-12-16",
+  "executed_at": "2026-12-17",
   "execution": "MongoDB Atlas read-only aggregation",
   "result_count": 122,
   "results": [
@@ -68,8 +68,8 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2015,
-      "constructorId": "red-bull",
-      "constructorName": "Red Bull",
+      "constructorId": "sauber",
+      "constructorName": "Sauber",
       "dnfRatePct": 10.81
     },
     {
@@ -79,8 +79,8 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2015,
-      "constructorId": "sauber",
-      "constructorName": "Sauber",
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
       "dnfRatePct": 10.81
     },
     {
@@ -376,8 +376,8 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2018,
-      "constructorId": "renault",
-      "constructorName": "Renault",
+      "constructorId": "sauber",
+      "constructorName": "Sauber",
       "dnfRatePct": 21.43
     },
     {
@@ -387,8 +387,8 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2018,
-      "constructorId": "sauber",
-      "constructorName": "Sauber",
+      "constructorId": "renault",
+      "constructorName": "Renault",
       "dnfRatePct": 21.43
     },
     {
@@ -406,22 +406,22 @@
       "entries": 42,
       "starts": 42,
       "dnfCount": 7,
-      "dsqCount": 2,
+      "dsqCount": 1,
       "ncCount": 0,
       "year": 2018,
-      "constructorId": "haas",
-      "constructorName": "Haas",
+      "constructorId": "force-india",
+      "constructorName": "Force India",
       "dnfRatePct": 16.67
     },
     {
       "entries": 42,
       "starts": 42,
       "dnfCount": 7,
-      "dsqCount": 1,
+      "dsqCount": 2,
       "ncCount": 0,
       "year": 2018,
-      "constructorId": "force-india",
-      "constructorName": "Force India",
+      "constructorId": "haas",
+      "constructorName": "Haas",
       "dnfRatePct": 16.67
     },
     {
@@ -508,17 +508,6 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2019,
-      "constructorId": "williams",
-      "constructorName": "Williams",
-      "dnfRatePct": 9.52
-    },
-    {
-      "entries": 42,
-      "starts": 42,
-      "dnfCount": 4,
-      "dsqCount": 0,
-      "ncCount": 0,
-      "year": 2019,
       "constructorId": "toro-rosso",
       "constructorName": "Toro Rosso",
       "dnfRatePct": 9.52
@@ -537,13 +526,13 @@
     {
       "entries": 42,
       "starts": 42,
-      "dnfCount": 3,
+      "dnfCount": 4,
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2019,
-      "constructorId": "alfa-romeo",
-      "constructorName": "Alfa Romeo",
-      "dnfRatePct": 7.14
+      "constructorId": "williams",
+      "constructorName": "Williams",
+      "dnfRatePct": 9.52
     },
     {
       "entries": 42,
@@ -554,6 +543,17 @@
       "year": 2019,
       "constructorId": "red-bull",
       "constructorName": "Red Bull",
+      "dnfRatePct": 7.14
+    },
+    {
+      "entries": 42,
+      "starts": 42,
+      "dnfCount": 3,
+      "dsqCount": 0,
+      "ncCount": 0,
+      "year": 2019,
+      "constructorId": "alfa-romeo",
+      "constructorName": "Alfa Romeo",
       "dnfRatePct": 7.14
     },
     {
@@ -607,8 +607,8 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2020,
-      "constructorId": "ferrari",
-      "constructorName": "Ferrari",
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
       "dnfRatePct": 17.65
     },
     {
@@ -618,8 +618,8 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2020,
-      "constructorId": "red-bull",
-      "constructorName": "Red Bull",
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
       "dnfRatePct": 17.65
     },
     {
@@ -640,8 +640,8 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2020,
-      "constructorId": "alfa-romeo",
-      "constructorName": "Alfa Romeo",
+      "constructorId": "alphatauri",
+      "constructorName": "AlphaTauri",
       "dnfRatePct": 11.76
     },
     {
@@ -651,8 +651,8 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2020,
-      "constructorId": "alphatauri",
-      "constructorName": "AlphaTauri",
+      "constructorId": "alfa-romeo",
+      "constructorName": "Alfa Romeo",
       "dnfRatePct": 11.76
     },
     {
@@ -714,11 +714,11 @@
       "entries": 44,
       "starts": 44,
       "dnfCount": 5,
-      "dsqCount": 1,
+      "dsqCount": 0,
       "ncCount": 0,
       "year": 2021,
-      "constructorId": "aston-martin",
-      "constructorName": "Aston Martin",
+      "constructorId": "alpine",
+      "constructorName": "Alpine",
       "dnfRatePct": 11.36
     },
     {
@@ -736,11 +736,11 @@
       "entries": 44,
       "starts": 44,
       "dnfCount": 5,
-      "dsqCount": 0,
+      "dsqCount": 1,
       "ncCount": 0,
       "year": 2021,
-      "constructorId": "alpine",
-      "constructorName": "Alpine",
+      "constructorId": "aston-martin",
+      "constructorName": "Aston Martin",
       "dnfRatePct": 11.36
     },
     {
@@ -956,11 +956,11 @@
       "entries": 44,
       "starts": 44,
       "dnfCount": 4,
-      "dsqCount": 1,
+      "dsqCount": 0,
       "ncCount": 0,
       "year": 2023,
-      "constructorId": "mercedes",
-      "constructorName": "Mercedes",
+      "constructorId": "haas",
+      "constructorName": "Haas",
       "dnfRatePct": 9.09
     },
     {
@@ -978,11 +978,11 @@
       "entries": 44,
       "starts": 44,
       "dnfCount": 4,
-      "dsqCount": 0,
+      "dsqCount": 1,
       "ncCount": 0,
       "year": 2023,
-      "constructorId": "haas",
-      "constructorName": "Haas",
+      "constructorId": "mercedes",
+      "constructorName": "Mercedes",
       "dnfRatePct": 9.09
     },
     {
@@ -1121,22 +1121,22 @@
       "entries": 48,
       "starts": 47,
       "dnfCount": 7,
-      "dsqCount": 1,
+      "dsqCount": 0,
       "ncCount": 0,
       "year": 2025,
-      "constructorId": "kick-sauber",
-      "constructorName": "Kick Sauber",
+      "constructorId": "williams",
+      "constructorName": "Williams",
       "dnfRatePct": 14.89
     },
     {
       "entries": 48,
       "starts": 47,
       "dnfCount": 7,
-      "dsqCount": 0,
+      "dsqCount": 1,
       "ncCount": 0,
       "year": 2025,
-      "constructorId": "williams",
-      "constructorName": "Williams",
+      "constructorId": "kick-sauber",
+      "constructorName": "Kick Sauber",
       "dnfRatePct": 14.89
     },
     {
@@ -1176,17 +1176,6 @@
       "entries": 48,
       "starts": 48,
       "dnfCount": 4,
-      "dsqCount": 2,
-      "ncCount": 0,
-      "year": 2025,
-      "constructorId": "ferrari",
-      "constructorName": "Ferrari",
-      "dnfRatePct": 8.33
-    },
-    {
-      "entries": 48,
-      "starts": 48,
-      "dnfCount": 4,
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2025,
@@ -1203,6 +1192,17 @@
       "year": 2025,
       "constructorId": "mercedes",
       "constructorName": "Mercedes",
+      "dnfRatePct": 8.33
+    },
+    {
+      "entries": 48,
+      "starts": 48,
+      "dnfCount": 4,
+      "dsqCount": 2,
+      "ncCount": 0,
+      "year": 2025,
+      "constructorId": "ferrari",
+      "constructorName": "Ferrari",
       "dnfRatePct": 8.33
     },
     {
@@ -1300,8 +1300,8 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2026,
-      "constructorId": "alpine",
-      "constructorName": "Alpine",
+      "constructorId": "red-bull",
+      "constructorName": "Red Bull",
       "dnfRatePct": 10.87
     },
     {
@@ -1311,8 +1311,8 @@
       "dsqCount": 0,
       "ncCount": 0,
       "year": 2026,
-      "constructorId": "red-bull",
-      "constructorName": "Red Bull",
+      "constructorId": "alpine",
+      "constructorName": "Alpine",
       "dnfRatePct": 10.87
     },
     {

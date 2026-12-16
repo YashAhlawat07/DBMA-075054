@@ -2,7 +2,7 @@
   "query_id": "BP1_Q1_constructor_reliability",
   "database": "F1_analytics_2015-2026",
   "collection": "race_results",
-  "executed_at": "2026-12-16",
+  "executed_at": "2026-12-17",
   "execution": "MongoDB Atlas read-only aggregation",
   "result_count": 14,
   "results": [
