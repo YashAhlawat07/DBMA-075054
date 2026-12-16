@@ -30,6 +30,6 @@ The official course page is the authority for deliverables and assessment. This 
 
 1. Reproduce all three Assignment 2 aggregation pipelines in MongoDB Compass and review the report.
 2. Complete Assignment 1's outstanding visual and clean-machine checks.
-3. Resolve the team-size issue with the instructor before finalising the team roster.
+3. Confirm contribution ownership and working milestones across the instructor-approved five-person team.
 4. Validate the proposed team-project dataset and record the source/licence and complete quality audit before building queries or a dashboard.
 5. Confirm repository access and complete LMS submission steps.
