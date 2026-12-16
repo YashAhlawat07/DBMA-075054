@@ -6,7 +6,7 @@
 **Dataset:** F1DB Formula 1 Database, release v2026.23.0  
 **Analysis period:** 2015–2026  
 **MongoDB database:** `F1_analytics_2015-2026`  
-**Execution evidence:** MongoDB Atlas, 16 December 2026
+**Execution evidence:** MongoDB Atlas, 17 December 2026
 
 ---
 
@@ -279,7 +279,7 @@ The following files are included in this assignment folder:
 | BP2 points-share query | [BP2_Q1](../queries/BP2_Q1_leading_driver_points_share.json) |
 | Actual query outputs | [outputs folder](../outputs/) |
 
-To reproduce the analysis, use the F1DB processed 2015–2026 data and import the nine collections into a MongoDB database named `F1_analytics_2015-2026`. Open each JSON pipeline in MongoDB Compass Aggregations, select the `race_results` collection, and execute the stages in order. The BP1 pipelines and BP2 pipeline use `$lookup` to retrieve constructor names from the `constructors` collection. Compare the returned documents with the saved JSON outputs. Do not publish Atlas credentials or connection strings.
+To reproduce the analysis, use the F1DB processed 2015–2026 data and import the nine collections into a MongoDB database named `F1_analytics_2015-2026`. Open each JSON pipeline in MongoDB Compass Aggregations, select the `race_results` collection, and execute the stages in order. The BP1 pipelines and BP2 pipeline use `$lookup` to retrieve constructor names from the `constructors` collection. Each query JSON file is a wrapper object containing metadata and a `pipeline` field. In MongoDB Compass **Import Pipeline from Text**, use only the array inside `pipeline`, not the outer wrapper object; alternatively, add the stages manually. Compare the returned documents with the saved JSON outputs. Do not publish Atlas credentials or connection strings.
 
 ## 7. Conclusion
 
