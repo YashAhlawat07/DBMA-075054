@@ -37,7 +37,7 @@ Legend: [x] completed with recorded evidence · [ ] open / requires student or i
 
 - [x] Preliminary team names and roll numbers recorded
 - [x] Airline Passenger Satisfaction shortlisted for evaluation
-- [ ] Resolve the five-person roster against the official 3–4 member requirement (instructor approval or roster change)
+- [x] Five-person team roster approved by the instructor; team-size compliance resolved
 - [ ] Confirm dataset source, licence/terms, scope, period, coverage and record unit
 - [ ] Complete field dictionary, types, units and null semantics
 - [ ] Check meaningful-key duplicates, reference integrity and unmatched records
