@@ -1,28 +1,65 @@
-﻿# Submission Checklist
+# Coursework Submission Checklist
 
-Legend: [x] done and evidenced · [ ] open. Deadlines are TBC — never assumed.
+**Student:** Yash Ahlawat  
+**Roll number:** 075054  
+**Institution:** FORE School of Management  
+**Programme:** PGDM (BDA)
 
-## Assignment 1
-- [x] Domain with rationale · [x] Generation script (synthetic, labelled) · [x] Raw + cleaned data
-- [x] Entity/relationship explanation, embed-vs-reference rationale · [x] Sample documents · [x] Data dictionary
-- [x] Cleaning log with before/after counts, re-validation · [x] Runnable MongoDB scripts · [x] Genuine outputs captured
-- [x] Relationship-aware queries · [x] README (+AI disclosure) · [x] Viva preparation
-- [x] Report PDF generated · [ ] Visual review of PDF · [x] Roll number added (075054) · [ ] Reproduction on a clean machine
+Legend: [x] completed with recorded evidence · [ ] open / requires student or instructor action. Deadlines are not assumed.
 
-## Assignment 2 — analysis and documentation completed; student review/submission pending
+## Assignment 1 — MongoDB Basics & Data Preparation (15 marks)
+
+- [x] Domain and rationale documented; synthetic data clearly labelled
+- [x] Reproducible generator and raw/cleaned datasets included
+- [x] Entity relationships, embed/reference choices and sample documents documented
+- [x] Data dictionary and cleaning/validation evidence included
+- [x] MongoDB setup/load, CRUD, find and relationship-aware query artefacts included
+- [x] Captured outputs and 18/18 reconciliation evidence included
+- [x] Report PDF generated; roll number included
+- [ ] Visually review the complete PDF for layout, legibility, page breaks and consistency
+- [ ] Reproduce the workflow on a clean machine and confirm setup instructions
+
+## Assignment 2 — Two Business Problems (15 marks)
+
 - [x] Different dataset from Assignment 1; source, release, licence, period and record meaning documented
 - [x] Collections, relationships, field definitions and data-quality evidence documented
-- [x] Two distinct business problems, stakeholders, metrics, thresholds and limitations documented
-- [x] Three MongoDB aggregation pipelines executed; outputs and findings recorded
-- [x] README, report, validation report and AI-use disclosure included
-- [ ] Student personally reproduces the three pipelines in MongoDB Compass and reviews the report
+- [x] Two distinct business problems, stakeholders, decisions, metrics, denominators and thresholds documented
+- [x] Three MongoDB aggregation pipelines executed against Atlas
+- [x] Actual outputs saved and findings reconciled to recorded database checks
+- [x] Report, validation report, query instructions and AI-use disclosure included
+- [x] Assignment 2 merged into main
+- [ ] Personally reproduce all three pipelines in MongoDB Compass
+- [ ] Review the report and be able to explain the dataset, null/status treatment, denominators, thresholds, findings and limitations
 - [ ] Confirm instructor access / repository visibility
 - [ ] Submit repository link through LMS
 
-## Team Project — not started (team members/roll numbers and Atlas access needed)
+## Team Project — Validated Data, Dashboard & Presentation (20 marks)
 
-## Submission and security
-- [x] `.gitignore` covers `.env`, `tools/`, `.mongo-data/`, caches · [x] No credentials used or committed (local MongoDB, no auth)
-- [ ] Repo visibility: public **or** lecturer added as collaborator (private now) — blocker B3
-- [ ] LMS link submitted before deadline (B1, B2) · [ ] Final secrets scan before making public
+- [x] Preliminary team names and roll numbers recorded
+- [x] Airline Passenger Satisfaction shortlisted for evaluation
+- [ ] Resolve the five-person roster against the official 3–4 member requirement (instructor approval or roster change)
+- [ ] Confirm dataset source, licence/terms, scope, period, coverage and record unit
+- [ ] Complete field dictionary, types, units and null semantics
+- [ ] Check meaningful-key duplicates, reference integrity and unmatched records
+- [ ] Check validity, plausibility, outliers and category consistency
+- [ ] Record raw-to-cleaned trail, transformation reasons and before/after counts
+- [ ] Confirm dataset fitness and limitations for each business problem
+- [ ] Finalise distinct problem statements, owners, stakeholders, decisions, metrics and populations
+- [ ] Build and execute MongoDB model/queries; save reproducible outputs and reconciliation evidence
+- [ ] Build Atlas Charts dashboard mapped to problem statements
+- [ ] Prepare presentation, individual contributions and live-demo fallback
+- [ ] Confirm dashboard and repository access for the instructor
 
+## Repository access, security and final submission
+
+- [x] Coursework artefacts are organised by deliverable
+- [x] AI-use disclosure is included in the relevant assignment documentation
+- [ ] Confirm repository visibility or add instructor as collaborator, as permitted
+- [ ] Run a final secrets scan; ensure no connection strings, passwords, API keys or tokens are committed
+- [ ] Confirm deadlines and LMS submission instructions
+- [ ] Submit the required repository link(s) through the LMS
+- [ ] Verify the LMS submission receipt / confirmation
+
+## Submission rule
+
+A GitHub commit, branch merge or completed README is not an LMS submission. The student must submit the required repository link through the official course process and ensure that the instructor can access the repository.
