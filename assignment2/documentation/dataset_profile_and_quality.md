@@ -6,8 +6,10 @@
 - Licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
 - Analytical period: 2015–2026 inclusive.
 - Processed subset: companion repository `YashAhlawat07/FORE-BDMA-F1-Performance-Analytics`, `data/processed/2015-2026/`.
+- MongoDB Atlas database checked: `F1_analytics_2015-2026`.
 
-## Collections and counts
+## Collections and live counts
+
 | Collection | Documents | Record meaning |
 |---|---:|---|
 | drivers | 59 | Driver reference |
@@ -21,7 +23,10 @@
 | constructor_standings | 2,599 | Constructor championship snapshot |
 | **Total** | **27,848** | |
 
+Counts were read from the live Atlas collections on 16 December 2026.
+
 ## Fields used
+
 | Field | Meaning | Type/unit | Null treatment |
 |---|---|---|---|
 | raceId | Grand Prix identifier | integer ID | Required relationship key |
@@ -32,13 +37,28 @@
 | positionNumber | Classified finish position | integer/null | Never convert null to zero |
 | points | Grand Prix points | numeric/null | Null to zero only in sum |
 
-## Checks to execute and record
-1. Confirm `race_results` count = 5,207.
-2. Check null `constructorId`, `driverId`, `year` in included records.
-3. Check duplicate `(raceId, driverId)` keys.
-4. Check every used `constructorId` matches `constructors.id`.
-5. Reconcile BP1 total starts to race-result population after excluding DNS/DNP.
-6. Reconcile BP2 grouped driver points/starts to constructor-season totals.
-7. Preserve raw/processed files and record cleaning trail; do not remove unusual observations without documented reason.
+## Executed quality checks
 
-The companion repository contains detailed source/licence notes, data dictionary, data-quality audit, import verification and relationship validation. Its status audit documents null `positionNumber` values across DNF, DNS, DSQ, DNP and NC. These statuses must not be merged. Assignment 2 output reconciliation is pending actual MongoDB execution.
+| Check | Result |
+|---|---:|
+| race_results count | 5,207 |
+| Null year / constructorId / driverId / raceId | 0 / 0 / 0 / 0 |
+| Null points | 2,647 |
+| Null positionNumber | 778 |
+| Duplicate (raceId, driverId) keys | 0 |
+| Orphan race references | 0 |
+| Orphan driver references | 0 |
+| Orphan constructor references | 0 |
+
+The 778 null `positionNumber` values reconcile to DNF 714, DNS 43, DSQ 17, DNP 2 and NC 2. These statuses remain distinct. The race-result population contains 5,207 entries and 5,162 actual starts after excluding DNS and DNP. The sum of Grand Prix points is 25,918.5 when null points are treated as zero for summation.
+
+Detailed methodology and output evidence are in [the validation report](validation_report.md). The companion repository also contains source/licence notes, data dictionary, data-quality audit, import verification and relationship validation.
+
+## Cleaning and analytical treatment
+- Preserve raw and processed files; do not silently remove unusual observations.
+- DNS and DNP are excluded from actual-start denominators.
+- DNF, DSQ and NC remain distinct outcomes.
+- Null points are treated as zero only in point summations.
+- Null finishing positions are not converted to zero.
+- Constructor IDs remain distinct across historical rebrands unless a documented mapping is justified.
+- A DNF does not establish mechanical cause or team responsibility.

@@ -22,11 +22,14 @@
 **Fields:** `year`, `constructorId`, `driverId`, `points`, `positionText`.
 
 - Driver GP points = sum of `points`, null treated as zero for summation.
-- Team GP points = sum of driver GP points in constructor-season.
-- Leading-driver share (%) = highest driver points / team points × 100.
+- Driver starts = entries excluding DNS and DNP.
+- **Participating driver = driver with at least one actual start in that constructor-season.**
+- The pipeline filters `driverStarts > 0` before counting drivers or calculating the lowest driver's points.
+- Team GP points = sum of participating drivers' GP points in constructor-season.
+- Leading-driver share (%) = highest participating driver's points / team points × 100.
 - Points gap = leading driver's points minus lowest participating driver's points.
-- Retain constructor-seasons with at least 30 starts and two participating drivers.
+- Retain constructor-seasons with at least 30 team starts and two or more participating drivers.
 
-**Pipeline:** group by season/constructor/driver → sort driver contributions → group by constructor-season → volume match → lookup constructor → project share/gap → sort.
+**Pipeline:** group by season/constructor/driver → filter drivers with actual starts → sort driver contributions → group by constructor-season → volume and driver-count match → lookup constructor → project share/gap → sort.
 
 **Caveat:** Share measures concentration, not individual driver skill or cause. Car performance, substitutions, strategy and reliability affect contributions. Sprint points are excluded.

@@ -37,6 +37,13 @@
       }
     },
     {
+      "$match": {
+        "driverStarts": {
+          "$gt": 0
+        }
+      }
+    },
+    {
       "$sort": {
         "_id.year": 1,
         "_id.constructorId": 1,
