@@ -1,0 +1,156 @@
+{
+  "query_id": "BP1_Q1_constructor_reliability",
+  "collection": "race_results",
+  "pipeline": [
+    {
+      "$group": {
+        "_id": "$constructorId",
+        "entries": {
+          "$sum": 1
+        },
+        "starts": {
+          "$sum": {
+            "$cond": [
+              {
+                "$in": [
+                  "$positionText",
+                  [
+                    "DNS",
+                    "DNP"
+                  ]
+                ]
+              },
+              0,
+              1
+            ]
+          }
+        },
+        "dnfCount": {
+          "$sum": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$positionText",
+                  "DNF"
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        },
+        "dsqCount": {
+          "$sum": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$positionText",
+                  "DSQ"
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        },
+        "ncCount": {
+          "$sum": {
+            "$cond": [
+              {
+                "$eq": [
+                  "$positionText",
+                  "NC"
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        },
+        "classifiedFinishes": {
+          "$sum": {
+            "$cond": [
+              {
+                "$ne": [
+                  "$positionNumber",
+                  null
+                ]
+              },
+              1,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "$match": {
+        "starts": {
+          "$gte": 100
+        }
+      }
+    },
+    {
+      "$lookup": {
+        "from": "constructors",
+        "localField": "_id",
+        "foreignField": "id",
+        "as": "constructor"
+      }
+    },
+    {
+      "$unwind": "$constructor"
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "constructorId": "$_id",
+        "constructorName": "$constructor.name",
+        "entries": 1,
+        "starts": 1,
+        "dnfCount": 1,
+        "dsqCount": 1,
+        "ncCount": 1,
+        "classifiedFinishes": 1,
+        "dnfRatePct": {
+          "$round": [
+            {
+              "$multiply": [
+                {
+                  "$divide": [
+                    "$dnfCount",
+                    "$starts"
+                  ]
+                },
+                100
+              ]
+            },
+            2
+          ]
+        },
+        "classifiedFinishRatePct": {
+          "$round": [
+            {
+              "$multiply": [
+                {
+                  "$divide": [
+                    "$classifiedFinishes",
+                    "$starts"
+                  ]
+                },
+                100
+              ]
+            },
+            2
+          ]
+        }
+      }
+    },
+    {
+      "$sort": {
+        "dnfRatePct": -1,
+        "starts": -1
+      }
+    }
+  ]
+}
