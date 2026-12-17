@@ -48,14 +48,3 @@ All three pipelines were re-executed against Atlas on 17 December 2026. Full ret
 
 ## Limitations
 DNF is not proof of mechanical failure. Constructor identities are not consolidated across rebrands. Leading-driver share measures points concentration, not skill or causation. Car performance, strategy, substitutions, reliability and race circumstances affect the metrics. Sprint points are excluded from BP2.
-
-## Completion and remaining student actions
-- [x] Different dataset from Assignment 1; source, release, licence and period documented
-- [x] Collections, relationships, field definitions and data-quality checks documented
-- [x] Two distinct business problems, stakeholders, metrics, denominators and thresholds documented
-- [x] Three aggregation pipelines executed against Atlas; actual outputs saved
-- [x] Findings, interpretations, recommendations and limitations documented
-- [x] Assignment 2 merged into the repository's main branch
-- [ ] Student reproduces all three pipelines in MongoDB Compass and reviews the report
-- [ ] Confirm instructor access / repository visibility
-- [ ] Submit repository link through LMS
